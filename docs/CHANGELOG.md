@@ -1,3 +1,54 @@
+## 2026-11-28 04:17 PM CST
+
+**Movies added:**
+- Bad Movie Night (Free!)
+
+**Showtime changes:**
+- Elsinore
+  - + Sidewalk Film Center + Cinema @ 2026-12-11T14:00:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-11T16:45:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-11T19:30:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-11T22:15:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-12T10:30:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-12T13:15:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-12T16:00:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-12T18:45:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-12T21:30:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-13T10:30:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-13T13:15:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-13T16:00:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-13T18:45:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-16T14:15:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-16T17:00:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-16T19:45:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-17T14:15:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-17T17:00:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-17T19:45:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-18T14:15:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-18T17:00:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-18T19:45:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-18T22:30:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-19T10:00:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-19T12:45:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-19T15:30:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-19T18:15:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-19T21:00:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-20T10:00:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-20T12:45:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-20T15:30:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-20T18:15:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-20T21:00:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-21T14:30:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-21T17:15:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-21T20:00:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-22T15:00:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-22T21:45:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-23T14:15:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-23T17:15:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-23T20:00:00 (Standard)
+- Above the Below
+  - − AMC Patton Creek 15 @ 2026-12-03T19:00:00 (Standard)
+
 ## 2026-11-28 06:32 AM CST
 
 **Movies removed:**
