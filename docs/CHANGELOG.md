@@ -1,3 +1,13 @@
+## 2026-11-29 04:20 PM CST
+
+**Showtime changes:**
+- Josephine
+  - − AMC Patton Creek 15 @ 2026-12-03T20:00:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-06T17:00:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-07T17:00:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-08T17:00:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-09T17:00:00 (Standard)
+
 ## 2026-11-29 06:45 AM CST
 
 **Movies added:**
