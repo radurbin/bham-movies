@@ -1,3 +1,181 @@
+## 2026-12-04 02:48 AM CST
+
+**Movies removed:**
+- JIMMY
+
+**Showtime changes:**
+- Ghost Soldier
+  - − AMC Summit 16 @ 2026-12-03T22:15:00 (Standard)
+- Focker In-Law
+  - − AMC Vestavia Hills 10 @ 2026-12-03T13:30:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-03T13:30:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-03T13:45:00 (Standard)
+  - − AMC Vestavia Hills 10 @ 2026-12-03T16:15:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-03T16:15:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-03T16:30:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-03T19:00:00 (Standard)
+  - − AMC Vestavia Hills 10 @ 2026-12-03T19:00:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-03T19:15:00 (Standard)
+  - − AMC Vestavia Hills 10 @ 2026-12-03T21:25:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-03T22:00:00 (Standard)
+- Fatherland
+  - − Sidewalk Film Center + Cinema @ 2026-12-03T14:30:00 (Standard)
+  - − Sidewalk Film Center + Cinema @ 2026-12-03T16:30:00 (Standard)
+- Flavia Girl Detective
+  - − AMC Summit 16 @ 2026-12-03T17:05:00 (Standard)
+- Alias Rukmini
+  - − AMC Patton Creek 15 @ 2026-12-03T18:00:00 (Standard)
+- Prince 3121 Las Vegas Live
+  - − AMC Patton Creek 15 @ 2026-12-03T19:30:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-03T19:30:00 (Standard)
+- November 1963
+  - − AMC Patton Creek 15 @ 2026-12-03T17:00:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-03T18:40:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-03T19:20:00 (Standard)
+- Paper Tiger
+  - − AMC Summit 16 @ 2026-12-03T13:00:00 (Standard)
+  - − Sidewalk Film Center + Cinema @ 2026-12-03T14:00:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-03T14:10:00 (Standard)
+  - − Sidewalk Film Center + Cinema @ 2026-12-03T16:45:00 (Standard)
+- Violent Night 2
+  - − AMC Summit 16 @ 2026-12-03T14:00:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-03T14:00:00 (Standard)
+  - − AMC Vestavia Hills 10 @ 2026-12-03T14:15:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-03T16:45:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-03T16:50:00 (Standard)
+  - − AMC Vestavia Hills 10 @ 2026-12-03T17:05:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-03T19:30:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-03T20:00:00 (Standard)
+  - − AMC Vestavia Hills 10 @ 2026-12-03T20:00:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-03T22:15:00 (Standard)
+  - − AMC Vestavia Hills 10 @ 2026-12-03T22:50:00 (Standard)
+- Drummer Boy
+  - − AMC Summit 16 @ 2026-12-03T17:25:00 (Standard)
+- The Cat in the Hat
+  - − AMC Patton Creek 15 @ 2026-12-03T13:30:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-03T13:40:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-03T16:30:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-03T16:30:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-04T14:40:00 (Standard)
+- Dune: Part Three Insider Screenings
+  - + AMC Patton Creek 15 @ 2026-12-16T18:00:00 (IMAX at AMC)
+- I Play Rocky
+  - − AMC Summit 16 @ 2026-12-03T12:00:00 (Standard)
+  - − AMC Vestavia Hills 10 @ 2026-12-03T12:15:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-03T12:45:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-03T15:15:00 (Standard)
+  - − AMC Vestavia Hills 10 @ 2026-12-03T15:25:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-03T16:00:00 (Standard)
+  - − AMC Vestavia Hills 10 @ 2026-12-03T18:15:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-03T18:20:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-03T19:10:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-03T21:25:00 (Standard)
+  - − AMC Vestavia Hills 10 @ 2026-12-03T21:45:00 (Standard)
+- Josephine
+  - − AMC Patton Creek 15 @ 2026-12-03T17:00:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-03T17:00:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-03T20:15:00 (Standard)
+- Behemoth!
+  - − AMC Vestavia Hills 10 @ 2026-12-03T14:00:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-03T14:15:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-03T14:15:00 (Standard)
+  - − AMC Vestavia Hills 10 @ 2026-12-03T17:10:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-03T17:15:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-03T17:15:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-03T19:00:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-03T20:15:00 (Standard)
+  - − AMC Vestavia Hills 10 @ 2026-12-03T20:15:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-03T21:35:00 (Standard)
+- The Hunger Games: Sunrise on the Reaping
+  - + AMC Summit 16 @ 2026-12-04T20:30:00 (Standard)
+  - − AMC Vestavia Hills 10 @ 2026-12-03T12:00:00 (RealD 3D)
+  - − AMC Summit 16 @ 2026-12-03T12:30:00 (RealD 3D)
+  - − AMC Patton Creek 15 @ 2026-12-03T13:15:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-03T13:45:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-03T14:15:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-03T15:00:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-03T15:20:00 (Standard)
+  - − AMC Vestavia Hills 10 @ 2026-12-03T15:40:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-03T16:10:00 (RealD 3D)
+  - − AMC Patton Creek 15 @ 2026-12-03T17:00:00 (RealD 3D)
+  - − AMC Summit 16 @ 2026-12-03T18:45:00 (Standard)
+  - − AMC Vestavia Hills 10 @ 2026-12-03T19:15:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-03T19:30:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-03T19:45:00 (RealD 3D)
+  - − AMC Summit 16 @ 2026-12-03T20:30:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-03T21:45:00 (Standard)
+  - − AMC Vestavia Hills 10 @ 2026-12-03T23:00:00 (Standard)
+- Elsinore
+  - − AMC Vestavia Hills 10 @ 2026-12-03T14:00:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-03T14:00:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-03T16:40:00 (Standard)
+  - − AMC Vestavia Hills 10 @ 2026-12-03T16:45:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-03T19:20:00 (Standard)
+  - − AMC Vestavia Hills 10 @ 2026-12-03T19:30:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-03T22:00:00 (Standard)
+  - − AMC Vestavia Hills 10 @ 2026-12-03T22:15:00 (Standard)
+- Club Kid
+  - − AMC Patton Creek 15 @ 2026-12-03T14:00:00 (Standard)
+  - − AMC Vestavia Hills 10 @ 2026-12-03T19:45:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-03T22:15:00 (Standard)
+  - − AMC Vestavia Hills 10 @ 2026-12-03T22:45:00 (Standard)
+- Wildwood
+  - − AMC Summit 16 @ 2026-12-03T13:55:00 (Standard)
+- The Odyssey
+  - − AMC Patton Creek 15 @ 2026-12-16T14:00:00 (IMAX at AMC)
+- Vrushakarma
+  - − AMC Patton Creek 15 @ 2026-12-03T18:40:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-03T19:40:00 (Standard)
+- Wild Horse Nine
+  - + AMC Summit 16 @ 2026-12-04T14:40:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-03T12:30:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-03T14:10:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-04T20:15:00 (Standard)
+- Hershey
+  - − AMC Summit 16 @ 2026-12-03T12:15:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-03T13:00:00 (Standard)
+  - − AMC Vestavia Hills 10 @ 2026-12-03T14:10:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-03T15:45:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-03T15:55:00 (Standard)
+  - − AMC Vestavia Hills 10 @ 2026-12-03T17:00:00 (Standard)
+- Disney's Hexed
+  - − AMC Patton Creek 15 @ 2026-12-03T13:00:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-03T13:00:00 (RealD 3D)
+  - − AMC Vestavia Hills 10 @ 2026-12-03T13:15:00 (RealD 3D)
+  - − AMC Summit 16 @ 2026-12-03T15:45:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-03T16:00:00 (Standard)
+  - − AMC Vestavia Hills 10 @ 2026-12-03T16:00:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-03T18:30:00 (RealD 3D)
+  - − AMC Vestavia Hills 10 @ 2026-12-03T18:45:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-03T18:50:00 (RealD 3D)
+  - − AMC Summit 16 @ 2026-12-03T21:15:00 (Standard)
+  - − AMC Vestavia Hills 10 @ 2026-12-03T21:30:00 (RealD 3D)
+- Ebenezer
+  - − AMC Vestavia Hills 10 @ 2026-12-03T12:20:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-03T13:20:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-03T13:20:00 (Standard)
+  - − AMC Vestavia Hills 10 @ 2026-12-03T15:20:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-03T16:20:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-03T16:20:00 (Standard)
+  - − AMC Vestavia Hills 10 @ 2026-12-03T18:30:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-03T19:15:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-03T19:50:00 (Standard)
+  - − AMC Vestavia Hills 10 @ 2026-12-03T21:40:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-03T22:05:00 (Standard)
+  - − AMC Vestavia Hills 10 @ 2026-12-04T12:30:00 (Standard)
+- The Further Mis-Adventures Of Cliff Booth
+  - − AMC Patton Creek 15 @ 2026-12-03T12:30:00 (IMAX at AMC)
+  - − AMC Patton Creek 15 @ 2026-12-03T16:10:00 (IMAX at AMC)
+  - − AMC Patton Creek 15 @ 2026-12-03T19:45:00 (IMAX at AMC)
+- Godzilla Minus Zero
+  - − AMC Patton Creek 15 @ 2026-12-03T14:45:00 (Standard)
+- Above the Below
+  - − AMC Patton Creek 15 @ 2026-12-03T16:40:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-03T19:50:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-03T22:10:00 (Standard)
+- You Can See Everything
+  - − AMC Summit 16 @ 2026-12-03T19:40:00 (Standard)
+
 ## 2026-12-03 06:09 AM CST
 
 **Movies added:**
