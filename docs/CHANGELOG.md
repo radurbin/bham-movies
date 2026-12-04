@@ -1,3 +1,14 @@
+## 2026-12-04 12:31 PM CST
+
+**Movies removed:**
+- Fatherland
+- Knitflix and Chill: The Santa Clause (1994)
+
+**Showtime changes:**
+- Paper Tiger
+  - − Sidewalk Film Center + Cinema @ 2026-12-03T19:15:00 (Standard)
+  - − Sidewalk Film Center + Cinema @ 2026-12-03T21:45:00 (Standard)
+
 ## 2026-12-04 02:48 AM CST
 
 **Movies removed:**

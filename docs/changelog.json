@@ -1,14 +1,5 @@
 [
   {
-    "date": "2026-10-27 10:36 AM CDT",
-    "movies_added": [
-      "AMC Screen Unseen: November 9",
-      "Ghost Soldier"
-    ],
-    "movies_removed": [],
-    "showtime_changes": []
-  },
-  {
     "date": "2026-10-27 03:19 PM CDT",
     "movies_added": [
       "Paging Hezbollah"
@@ -66538,6 +66529,32 @@
           {
             "theater": "AMC Summit 16",
             "datetime": "2026-12-03T19:40:00",
+            "format": "Standard"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-12-04 12:31 PM CST",
+    "movies_added": [],
+    "movies_removed": [
+      "Fatherland",
+      "Knitflix and Chill: The Santa Clause (1994)"
+    ],
+    "showtime_changes": [
+      {
+        "title": "Paper Tiger",
+        "added": [],
+        "removed": [
+          {
+            "theater": "Sidewalk Film Center + Cinema",
+            "datetime": "2026-12-03T19:15:00",
+            "format": "Standard"
+          },
+          {
+            "theater": "Sidewalk Film Center + Cinema",
+            "datetime": "2026-12-03T21:45:00",
             "format": "Standard"
           }
         ]
