@@ -1,3 +1,21 @@
+## 2026-12-05 04:31 PM CST
+
+**Showtime changes:**
+- Ink
+  - + AMC Patton Creek 15 @ 2026-12-12T12:50:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-13T16:30:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-12T11:15:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-12T14:15:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-13T17:00:00 (Standard)
+- Behemoth!
+  - + AMC Patton Creek 15 @ 2026-12-12T12:40:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-12T13:00:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-12T11:20:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-12T14:30:00 (Standard)
+- Disney's Hexed: Sensory Friendly Screening
+  - + AMC Patton Creek 15 @ 2026-12-12T12:00:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-12T11:00:00 (Standard)
+
 ## 2026-12-05 06:46 AM CST
 
 **Showtime changes:**
