@@ -1,3 +1,16 @@
+## 2026-12-04 09:12 PM CST
+
+**Showtime changes:**
+- The Hunger Games: Sunrise on the Reaping
+  - + AMC Vestavia Hills 10 @ 2026-12-04T18:30:00 (Standard)
+  - + AMC Summit 16 @ 2026-12-04T21:55:00 (RealD 3D)
+- Elsinore
+  - + AMC Vestavia Hills 10 @ 2026-12-04T22:10:00 (Standard)
+  - − AMC Vestavia Hills 10 @ 2026-12-04T18:30:00 (Standard)
+  - − AMC Vestavia Hills 10 @ 2026-12-04T21:15:00 (Standard)
+- Josephine
+  - − AMC Summit 16 @ 2026-12-04T22:05:00 (Standard)
+
 ## 2026-12-04 12:31 PM CST
 
 **Movies removed:**

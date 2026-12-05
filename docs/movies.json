@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-04T12:31:17.567575-06:00",
+    "generated_at": "2026-12-04T21:12:20.217429-06:00",
     "movie_count": 79,
     "showtime_count": 3264,
     "theaters": {
@@ -1274,7 +1274,7 @@
           ],
           "poster": "https://image.tmdb.org/t/p/w185/v9xESDLVKXw9CqzbzA7MNWs1ROT.jpg",
           "url": "https://www.themoviedb.org/movie/1372443",
-          "score": 0.703
+          "score": 0.289
         },
         {
           "tmdb_id": 1260649,
@@ -1289,7 +1289,7 @@
           ],
           "poster": "https://image.tmdb.org/t/p/w185/ntjF2gemedf3ZcWzARGt6cuZlnJ.jpg",
           "url": "https://www.themoviedb.org/movie/1260649",
-          "score": 0.447
+          "score": 0.023
         },
         {
           "tmdb_id": 1763671,
@@ -2199,7 +2199,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-17/vestaviahills/all/146138918",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -6149,7 +6149,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-18/vestaviahills/all/148833549",
           "sold_out": false,
-          "almost_sold_out": true,
+          "almost_sold_out": false,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -36102,7 +36102,7 @@
       "rotten_tomatoes": null,
       "metacritic": "70/100",
       "letterboxd_rating": 3.19,
-      "letterboxd_rating_count": 133772,
+      "letterboxd_rating_count": 133907,
       "letterboxd_url": "https://letterboxd.com/film/bad-santa/",
       "awards": "1 win & 12 nominations total",
       "language": "English",
@@ -36226,7 +36226,7 @@
       "rotten_tomatoes": null,
       "metacritic": null,
       "letterboxd_rating": 3.5,
-      "letterboxd_rating_count": 17962,
+      "letterboxd_rating_count": 23026,
       "letterboxd_url": "https://letterboxd.com/film/behemoth-2026/",
       "awards": "N/A",
       "language": "English",
@@ -40933,7 +40933,7 @@
       "rotten_tomatoes": null,
       "metacritic": "69/100",
       "letterboxd_rating": 3.14,
-      "letterboxd_rating_count": 72807,
+      "letterboxd_rating_count": 72882,
       "letterboxd_url": "https://letterboxd.com/film/bitter-christmas/",
       "awards": "3 nominations total",
       "language": "Spanish",
@@ -41201,7 +41201,7 @@
       "rotten_tomatoes": null,
       "metacritic": "84/100",
       "letterboxd_rating": 4.43,
-      "letterboxd_rating_count": 239142,
+      "letterboxd_rating_count": 243446,
       "letterboxd_url": "https://letterboxd.com/film/club-kid/",
       "awards": "2 wins & 6 nominations total",
       "language": "English",
@@ -45497,7 +45497,7 @@
       "rotten_tomatoes": null,
       "metacritic": null,
       "letterboxd_rating": 2.87,
-      "letterboxd_rating_count": 3438,
+      "letterboxd_rating_count": 3443,
       "letterboxd_url": "https://letterboxd.com/film/drummer-boy/",
       "awards": "N/A",
       "language": "N/A",
@@ -63328,7 +63328,7 @@
       "rotten_tomatoes": null,
       "metacritic": null,
       "letterboxd_rating": 3.2,
-      "letterboxd_rating_count": 139678,
+      "letterboxd_rating_count": 141242,
       "letterboxd_url": "https://letterboxd.com/film/ebenezer-2026/",
       "awards": "N/A",
       "language": "N/A",
@@ -65950,8 +65950,8 @@
       "imdb_votes": "N/A",
       "rotten_tomatoes": null,
       "metacritic": null,
-      "letterboxd_rating": 3.42,
-      "letterboxd_rating_count": 269,
+      "letterboxd_rating": 3.36,
+      "letterboxd_rating_count": 410,
       "letterboxd_url": "https://letterboxd.com/film/eetha/",
       "awards": "N/A",
       "language": "Hindi",
@@ -66369,7 +66369,7 @@
       "rotten_tomatoes": null,
       "metacritic": null,
       "letterboxd_rating": 3.9,
-      "letterboxd_rating_count": 23271,
+      "letterboxd_rating_count": 24279,
       "letterboxd_url": "https://letterboxd.com/film/elsinore/",
       "awards": "N/A",
       "language": "English",
@@ -66551,49 +66551,6 @@
         },
         {
           "source": "AMC",
-          "theater_id": 4105,
-          "theater": "AMC Vestavia Hills 10",
-          "showtime_id": 148427047,
-          "datetime": "2026-12-04T18:30:00",
-          "datetime_utc": "2026-12-05T00:30:00Z",
-          "auditorium": 6,
-          "screen_width_ft": 29.0,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-04/vestaviahills/all/148427047",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [
-            "AMC Artisan Films",
-            "Closed Caption",
-            "Audio Description",
-            "Dine-In Delivery to Seat",
-            "Heated AMC Signature Recliners",
-            "Reserved Seating"
-          ],
-          "ticket_prices": [
-            {
-              "type": "ADULT",
-              "price": 16.93,
-              "tax": 1.54
-            },
-            {
-              "type": "CHILD",
-              "price": 13.63,
-              "tax": 1.24
-            },
-            {
-              "type": "SENIOR",
-              "price": 15.28,
-              "tax": 1.39
-            }
-          ]
-        },
-        {
-          "source": "AMC",
           "theater_id": 4101,
           "theater": "AMC Summit 16",
           "showtime_id": 148381344,
@@ -66636,49 +66593,6 @@
         },
         {
           "source": "AMC",
-          "theater_id": 4105,
-          "theater": "AMC Vestavia Hills 10",
-          "showtime_id": 148427048,
-          "datetime": "2026-12-04T21:15:00",
-          "datetime_utc": "2026-12-05T03:15:00Z",
-          "auditorium": 6,
-          "screen_width_ft": 29.0,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-04/vestaviahills/all/148427048",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [
-            "AMC Artisan Films",
-            "Closed Caption",
-            "Audio Description",
-            "Dine-In Delivery to Seat",
-            "Heated AMC Signature Recliners",
-            "Reserved Seating"
-          ],
-          "ticket_prices": [
-            {
-              "type": "ADULT",
-              "price": 16.93,
-              "tax": 1.54
-            },
-            {
-              "type": "CHILD",
-              "price": 13.63,
-              "tax": 1.24
-            },
-            {
-              "type": "SENIOR",
-              "price": 15.28,
-              "tax": 1.39
-            }
-          ]
-        },
-        {
-          "source": "AMC",
           "theater_id": 4101,
           "theater": "AMC Summit 16",
           "showtime_id": 148381345,
@@ -66716,6 +66630,49 @@
               "type": "SENIOR",
               "price": 14.73,
               "tax": 1.34
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4105,
+          "theater": "AMC Vestavia Hills 10",
+          "showtime_id": 149365896,
+          "datetime": "2026-12-04T22:10:00",
+          "datetime_utc": "2026-12-05T04:10:00Z",
+          "auditorium": 6,
+          "screen_width_ft": 29.0,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-04/vestaviahills/all/149365896",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [
+            "AMC Artisan Films",
+            "Closed Caption",
+            "Audio Description",
+            "Dine-In Delivery to Seat",
+            "Heated AMC Signature Recliners",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 16.93,
+              "tax": 1.54
+            },
+            {
+              "type": "CHILD",
+              "price": 13.63,
+              "tax": 1.24
+            },
+            {
+              "type": "SENIOR",
+              "price": 15.28,
+              "tax": 1.39
             }
           ]
         },
@@ -69271,7 +69228,7 @@
       "rotten_tomatoes": null,
       "metacritic": "74/100",
       "letterboxd_rating": 3.87,
-      "letterboxd_rating_count": 3232,
+      "letterboxd_rating_count": 3234,
       "letterboxd_url": "https://letterboxd.com/film/end-of-the-century-the-story-of-the-ramones/",
       "awards": "2 nominations",
       "language": "English",
@@ -70863,8 +70820,8 @@
       "imdb_votes": "N/A",
       "rotten_tomatoes": null,
       "metacritic": null,
-      "letterboxd_rating": 3.05,
-      "letterboxd_rating_count": 114467,
+      "letterboxd_rating": 3.04,
+      "letterboxd_rating_count": 118455,
       "letterboxd_url": "https://letterboxd.com/film/focker-in-law/",
       "awards": "N/A",
       "language": "English",
@@ -73738,7 +73695,7 @@
       "rotten_tomatoes": null,
       "metacritic": null,
       "letterboxd_rating": 4.17,
-      "letterboxd_rating_count": 5053,
+      "letterboxd_rating_count": 5064,
       "letterboxd_url": "https://letterboxd.com/film/george-michael-the-faith-tour/",
       "awards": "N/A",
       "language": "English",
@@ -74672,7 +74629,7 @@
       "rotten_tomatoes": null,
       "metacritic": null,
       "letterboxd_rating": 3.97,
-      "letterboxd_rating_count": 447884,
+      "letterboxd_rating_count": 448450,
       "letterboxd_url": "https://letterboxd.com/film/godzilla-minus-zero/",
       "awards": "N/A",
       "language": "Japanese",
@@ -75280,7 +75237,7 @@
       "rotten_tomatoes": null,
       "metacritic": null,
       "letterboxd_rating": 2.58,
-      "letterboxd_rating_count": 4390,
+      "letterboxd_rating_count": 4461,
       "letterboxd_url": "https://letterboxd.com/film/hershey/",
       "awards": "N/A",
       "language": "English",
@@ -76713,7 +76670,7 @@
       "rotten_tomatoes": null,
       "metacritic": null,
       "letterboxd_rating": 3.84,
-      "letterboxd_rating_count": 125414,
+      "letterboxd_rating_count": 126793,
       "letterboxd_url": "https://letterboxd.com/film/i-play-rocky/",
       "awards": "N/A",
       "language": "English",
@@ -82326,8 +82283,8 @@
       "imdb_votes": "N/A",
       "rotten_tomatoes": null,
       "metacritic": null,
-      "letterboxd_rating": 4.05,
-      "letterboxd_rating_count": 20402,
+      "letterboxd_rating": 4.06,
+      "letterboxd_rating_count": 21236,
       "letterboxd_url": "https://letterboxd.com/film/josephine-2026/",
       "awards": "1 nomination total",
       "language": "English",
@@ -82429,47 +82386,6 @@
           "screen_width_ft": 20.0,
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-04/summit/all/148533329",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [
-            "AMC Artisan Films",
-            "Closed Caption",
-            "AMC Signature Recliners",
-            "Reserved Seating"
-          ],
-          "ticket_prices": [
-            {
-              "type": "ADULT",
-              "price": 16.38,
-              "tax": 1.49
-            },
-            {
-              "type": "CHILD",
-              "price": 13.08,
-              "tax": 1.19
-            },
-            {
-              "type": "SENIOR",
-              "price": 14.73,
-              "tax": 1.34
-            }
-          ]
-        },
-        {
-          "source": "AMC",
-          "theater_id": 4101,
-          "theater": "AMC Summit 16",
-          "showtime_id": 149247768,
-          "datetime": "2026-12-04T22:05:00",
-          "datetime_utc": "2026-12-05T04:05:00Z",
-          "auditorium": 1,
-          "screen_width_ft": 20.0,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-04/summit/all/149247768",
           "sold_out": false,
           "almost_sold_out": false,
           "cancelled": false,
@@ -92551,7 +92467,7 @@
       "rotten_tomatoes": null,
       "metacritic": "90/100",
       "letterboxd_rating": 3.7,
-      "letterboxd_rating_count": 39153,
+      "letterboxd_rating_count": 39669,
       "letterboxd_url": "https://letterboxd.com/film/minotaur-2026/",
       "awards": "2 nominations total",
       "language": "Russian",
@@ -92817,7 +92733,7 @@
       "rotten_tomatoes": null,
       "metacritic": "66/100",
       "letterboxd_rating": 3.82,
-      "letterboxd_rating_count": 620067,
+      "letterboxd_rating_count": 620246,
       "letterboxd_url": "https://letterboxd.com/film/moulin-rouge-2001/",
       "awards": "Won 2 Oscars. 89 wins & 133 nominations total",
       "language": "English, French, Spanish",
@@ -93707,9 +93623,9 @@
       "imdb_votes": "N/A",
       "rotten_tomatoes": null,
       "metacritic": null,
-      "letterboxd_rating": null,
-      "letterboxd_rating_count": null,
-      "letterboxd_url": null,
+      "letterboxd_rating": 3.08,
+      "letterboxd_rating_count": 350,
+      "letterboxd_url": "https://letterboxd.com/film/november-1963/",
       "awards": "N/A",
       "language": "English",
       "country": "United States",
@@ -94443,7 +94359,7 @@
       "rotten_tomatoes": null,
       "metacritic": "94/100",
       "letterboxd_rating": 3.98,
-      "letterboxd_rating_count": 8351,
+      "letterboxd_rating_count": 8374,
       "letterboxd_url": "https://letterboxd.com/film/once-upon-a-time-in-harlem/",
       "awards": "N/A",
       "language": "English",
@@ -94791,7 +94707,7 @@
       "rotten_tomatoes": null,
       "metacritic": "79/100",
       "letterboxd_rating": 3.4,
-      "letterboxd_rating_count": 79534,
+      "letterboxd_rating_count": 80981,
       "letterboxd_url": "https://letterboxd.com/film/paper-tiger-2026/",
       "awards": "1 win & 3 nominations total",
       "language": "English",
@@ -95651,7 +95567,7 @@
       "rotten_tomatoes": null,
       "metacritic": "77/100",
       "letterboxd_rating": 4.31,
-      "letterboxd_rating_count": 4877397,
+      "letterboxd_rating_count": 4879698,
       "letterboxd_url": "https://letterboxd.com/film/project-hail-mary/",
       "awards": "12 wins & 15 nominations total",
       "language": "English, Chinese",
@@ -96115,7 +96031,7 @@
       "rotten_tomatoes": null,
       "metacritic": "62/100",
       "letterboxd_rating": 3.48,
-      "letterboxd_rating_count": 844163,
+      "letterboxd_rating_count": 844328,
       "letterboxd_url": "https://letterboxd.com/film/romeo-juliet-1996/",
       "awards": "Nominated for 1 Oscar. 15 wins & 30 nominations total",
       "language": "English",
@@ -108042,7 +107958,7 @@
       "rotten_tomatoes": null,
       "metacritic": "47/100",
       "letterboxd_rating": 3.05,
-      "letterboxd_rating_count": 24462,
+      "letterboxd_rating_count": 24658,
       "letterboxd_url": "https://letterboxd.com/film/the-cat-in-the-hat-2026/",
       "awards": "N/A",
       "language": "English",
@@ -111510,7 +111426,7 @@
       "rotten_tomatoes": null,
       "metacritic": "85/100",
       "letterboxd_rating": 4.35,
-      "letterboxd_rating_count": 1840555,
+      "letterboxd_rating_count": 1841360,
       "letterboxd_url": "https://letterboxd.com/film/the-departed/",
       "awards": "Won 4 Oscars. 100 wins & 141 nominations total",
       "language": "English, Cantonese",
@@ -112032,8 +111948,8 @@
       "imdb_votes": "N/A",
       "rotten_tomatoes": null,
       "metacritic": "69/100",
-      "letterboxd_rating": 3.65,
-      "letterboxd_rating_count": 57901,
+      "letterboxd_rating": 3.64,
+      "letterboxd_rating_count": 59229,
       "letterboxd_url": "https://letterboxd.com/film/the-further-mis-adventures-of-cliff-booth/",
       "awards": "N/A",
       "language": "English",
@@ -112877,7 +112793,7 @@
       "rotten_tomatoes": null,
       "metacritic": "52/100",
       "letterboxd_rating": 3.64,
-      "letterboxd_rating_count": 1129082,
+      "letterboxd_rating_count": 1130800,
       "letterboxd_url": "https://letterboxd.com/film/the-holiday/",
       "awards": "2 wins & 12 nominations total",
       "language": "English",
@@ -113413,8 +113329,8 @@
       "imdb_votes": "22,802",
       "rotten_tomatoes": null,
       "metacritic": "56/100",
-      "letterboxd_rating": 3.93,
-      "letterboxd_rating_count": 1664733,
+      "letterboxd_rating": 3.92,
+      "letterboxd_rating_count": 1684030,
       "letterboxd_url": "https://letterboxd.com/film/the-hunger-games-sunrise-on-the-reaping/",
       "awards": "1 win & 3 nominations total",
       "language": "English",
@@ -113881,6 +113797,48 @@
           "source": "AMC",
           "theater_id": 4105,
           "theater": "AMC Vestavia Hills 10",
+          "showtime_id": 149365895,
+          "datetime": "2026-12-04T18:30:00",
+          "datetime_utc": "2026-12-05T00:30:00Z",
+          "auditorium": 6,
+          "screen_width_ft": 29.0,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-04/vestaviahills/all/149365895",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Dine-In Delivery to Seat",
+            "Heated AMC Signature Recliners",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 18.58,
+              "tax": 1.69
+            },
+            {
+              "type": "CHILD",
+              "price": 15.28,
+              "tax": 1.39
+            },
+            {
+              "type": "SENIOR",
+              "price": 16.93,
+              "tax": 1.54
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4105,
+          "theater": "AMC Vestavia Hills 10",
           "showtime_id": 149282074,
           "datetime": "2026-12-04T19:15:00",
           "datetime_utc": "2026-12-05T01:15:00Z",
@@ -114120,6 +114078,48 @@
               "type": "SENIOR",
               "price": 21.01,
               "tax": 1.82
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4101,
+          "theater": "AMC Summit 16",
+          "showtime_id": 149369109,
+          "datetime": "2026-12-04T21:55:00",
+          "datetime_utc": "2026-12-05T03:55:00Z",
+          "auditorium": 1,
+          "screen_width_ft": 20.0,
+          "premium_format": "RealD 3D",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-04/summit/all/149369109",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "RealD 3D",
+            "AMC Signature Recliners",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 23.53,
+              "tax": 2.14
+            },
+            {
+              "type": "CHILD",
+              "price": 20.23,
+              "tax": 1.84
+            },
+            {
+              "type": "SENIOR",
+              "price": 21.88,
+              "tax": 1.99
             }
           ]
         },
@@ -117747,7 +117747,7 @@
       "rotten_tomatoes": null,
       "metacritic": "97/100",
       "letterboxd_rating": 3.9,
-      "letterboxd_rating_count": 167609,
+      "letterboxd_rating_count": 167646,
       "letterboxd_url": "https://letterboxd.com/film/the-maltese-falcon-1941/",
       "awards": "Nominated for 3 Oscars. 8 wins & 4 nominations total",
       "language": "English",
@@ -117979,7 +117979,7 @@
       "rotten_tomatoes": null,
       "metacritic": "88/100",
       "letterboxd_rating": 4.33,
-      "letterboxd_rating_count": 4966253,
+      "letterboxd_rating_count": 4969741,
       "letterboxd_url": "https://letterboxd.com/film/the-odyssey-2026/",
       "awards": "4 wins total",
       "language": "English, Greek",
@@ -118490,7 +118490,7 @@
       "rotten_tomatoes": null,
       "metacritic": "61/100",
       "letterboxd_rating": 3.35,
-      "letterboxd_rating_count": 997473,
+      "letterboxd_rating_count": 998237,
       "letterboxd_url": "https://letterboxd.com/film/the-polar-express/",
       "awards": "Nominated for 3 Oscars. 5 wins & 26 nominations total",
       "language": "English",
@@ -118620,8 +118620,8 @@
       "imdb_votes": "N/A",
       "rotten_tomatoes": null,
       "metacritic": null,
-      "letterboxd_rating": 2.83,
-      "letterboxd_rating_count": 4112,
+      "letterboxd_rating": 2.84,
+      "letterboxd_rating_count": 6299,
       "letterboxd_url": "https://letterboxd.com/film/violent-night-2/",
       "awards": "N/A",
       "language": "English",
@@ -123755,8 +123755,8 @@
       "imdb_votes": "N/A",
       "rotten_tomatoes": null,
       "metacritic": null,
-      "letterboxd_rating": 2.83,
-      "letterboxd_rating_count": 4112,
+      "letterboxd_rating": 2.84,
+      "letterboxd_rating_count": 6299,
       "letterboxd_url": "https://letterboxd.com/film/violent-night-2/",
       "awards": "N/A",
       "language": "English",
@@ -133164,7 +133164,7 @@
       "rotten_tomatoes": null,
       "metacritic": null,
       "letterboxd_rating": 4.14,
-      "letterboxd_rating_count": 394962,
+      "letterboxd_rating_count": 396995,
       "letterboxd_url": "https://letterboxd.com/film/wild-horse-nine/",
       "awards": "N/A",
       "language": "English",
@@ -133457,7 +133457,7 @@
       "rotten_tomatoes": null,
       "metacritic": "88/100",
       "letterboxd_rating": 4.37,
-      "letterboxd_rating_count": 685025,
+      "letterboxd_rating_count": 686151,
       "letterboxd_url": "https://letterboxd.com/film/wildwood-2026/",
       "awards": "1 win total",
       "language": "English",
@@ -133993,7 +133993,7 @@
       "rotten_tomatoes": null,
       "metacritic": "98/100",
       "letterboxd_rating": 4.61,
-      "letterboxd_rating_count": 1315353,
+      "letterboxd_rating_count": 1327932,
       "letterboxd_url": "https://letterboxd.com/film/you-can-see-everything/",
       "awards": "N/A",
       "language": "English",
@@ -135913,7 +135913,7 @@
       "plot": "In the early 17th century, a soldier arrives at an isolated Protestant village in Germany claiming to be the heir to an abandoned farmstead. Even though he proves to be a good man, the villagers’ suspicions about his identity grow and they force a reckoning.",
       "poster": "https://image.tmdb.org/t/p/w342/4k3ph6BoeZr7IMiQx8ioEV8d9cJ.jpg",
       "url": "https://www.themoviedb.org/movie/1176962",
-      "popularity": 5.2
+      "popularity": 5.5
     },
     {
       "tmdb_id": 1372443,
@@ -135927,7 +135927,7 @@
       "plot": "The last player selected in the 1983 NFL draft by the New York Giants, underdog John Tuggle defies expectations on and off the field for head coach Bill Parcells, his newfound love, and his team, proving that remarkable hope and perseverance can transcend even the greatest challenges.",
       "poster": "https://image.tmdb.org/t/p/w342/v9xESDLVKXw9CqzbzA7MNWs1ROT.jpg",
       "url": "https://www.themoviedb.org/movie/1372443",
-      "popularity": 5.1
+      "popularity": 5.8
     },
     {
       "tmdb_id": 1492198,
@@ -135943,7 +135943,7 @@
       "plot": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later.",
       "poster": "https://image.tmdb.org/t/p/w342/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
       "url": "https://www.themoviedb.org/movie/1492198",
-      "popularity": 10.0
+      "popularity": 12.8
     },
     {
       "tmdb_id": 1440769,
@@ -135959,7 +135959,37 @@
       "plot": "Pulled back into the fight when the Beekeeper organization goes rogue and sets its sights on controlling the government, Clay must take on the very group that made him.",
       "poster": "https://image.tmdb.org/t/p/w342/xlutnD8qZkrZmaDVyzIRCJlrUPp.jpg",
       "url": "https://www.themoviedb.org/movie/1440769",
-      "popularity": 8.9
+      "popularity": 13.7
+    },
+    {
+      "tmdb_id": 1520592,
+      "imdb_id": "tt33085567",
+      "title": "River",
+      "release_date": "2027-01-15",
+      "runtime": 92,
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "plot": "After the death of their father, three siblings take a boat trip to spread their dad's ashes. However, they discover they have inadvertently stumbled onto the hunting grounds of a strange pair of masked killers, and must fight for their lives on a busted motorboat.",
+      "poster": "https://image.tmdb.org/t/p/w342/xe9V5utoUjyb92g5eBWbro1MSKd.jpg",
+      "url": "https://www.themoviedb.org/movie/1520592",
+      "popularity": 8.7
+    },
+    {
+      "tmdb_id": 621304,
+      "imdb_id": "tt6779038",
+      "title": "Children of Blood and Bone",
+      "release_date": "2027-01-15",
+      "runtime": 146,
+      "genres": [
+        "Fantasy",
+        "Adventure"
+      ],
+      "plot": "In the world of Orïsha, a young woman goes on a quest to reclaim the magic that was violently stolen from her people. She and her brother ally with the daughter and son of the king to fight back against his brutal rule.",
+      "poster": "https://image.tmdb.org/t/p/w342/wDKSMq8eHIA0Jox8qH5qPCq1e1j.jpg",
+      "url": "https://www.themoviedb.org/movie/621304",
+      "popularity": 7.7
     },
     {
       "tmdb_id": 1591675,
@@ -135973,22 +136003,7 @@
       "plot": "Popular, outgoing Fujino is celebrated by her classmates for her funny comics in the class newspaper. One day, her teacher asks her to share the space with Kyomoto, a truant recluse whose beautiful artwork sparks a competitive fervor in Fujino. What starts as jealousy transforms when Fujino realizes their shared passion for drawing.",
       "poster": "https://image.tmdb.org/t/p/w342/sxiJhMNTBRvQgMnB9H4VIVdQfW9.jpg",
       "url": "https://www.themoviedb.org/movie/1591675",
-      "popularity": 5.8
-    },
-    {
-      "tmdb_id": 621304,
-      "imdb_id": "tt6779038",
-      "title": "Children of Blood and Bone",
-      "release_date": "2027-01-15",
-      "runtime": 146,
-      "genres": [
-        "Fantasy",
-        "Adventure"
-      ],
-      "plot": "In the world of Orïsha, a young woman goes on a quest to reclaim the magic that was violently stolen from her people. She and her brother ally with the daughter and son of the king to fight back against his brutal rule.",
-      "poster": "https://image.tmdb.org/t/p/w342/qxUPu92DF5Bo6jcCDhnMTHFPEEc.jpg",
-      "url": "https://www.themoviedb.org/movie/621304",
-      "popularity": 4.3
+      "popularity": 6.0
     },
     {
       "tmdb_id": 1384758,
@@ -136005,7 +136020,7 @@
       "plot": "A dinosaur-and-lava-filled madcap adventure takes Manny, Sid, Diego, Ellie, Buck, acorn-obsessed Scrat – this time joined by Baby Scrat and the enormous Jurassic Scrat – and the rest of the herd to visit never before-seen corners of the treacherous Lost World.",
       "poster": "https://image.tmdb.org/t/p/w342/h90ZGL00jrbCIwRoQJ86xN8Wdov.jpg",
       "url": "https://www.themoviedb.org/movie/1384758",
-      "popularity": 12.9
+      "popularity": 16.0
     },
     {
       "tmdb_id": 1425859,
@@ -136021,7 +136036,7 @@
       "plot": "When reclusive architect Tate Gordon moves to small coastal town to complete his latest project, he encounters an alluring young woman who pulls him out of his shell, and into the center of a deadly mystery that hangs over the town.",
       "poster": "https://image.tmdb.org/t/p/w342/5hPNq5h2y8Ux6nPBRMEwZ8npVTp.jpg",
       "url": "https://www.themoviedb.org/movie/1425859",
-      "popularity": 4.4
+      "popularity": 4.1
     },
     {
       "tmdb_id": 1147572,
@@ -136037,7 +136052,7 @@
       "plot": "Two children discover a wood full of pools leading to other worlds. One takes them to a dead city beneath a dying sun, where they wake a queen who exterminated its population and accidentally bring her back to London.",
       "poster": "https://image.tmdb.org/t/p/w342/yrqR0qquy4JOfqZCsFJV7vJoOSh.jpg",
       "url": "https://www.themoviedb.org/movie/1147572",
-      "popularity": 6.7
+      "popularity": 13.0
     },
     {
       "tmdb_id": 1290000,
@@ -136052,7 +136067,7 @@
       "plot": "The relentless greed of the Fairbank family and their associates fuels betrayal and murder in the battle for succession.",
       "poster": null,
       "url": "https://www.themoviedb.org/movie/1290000",
-      "popularity": 4.5
+      "popularity": 4.3
     }
   ]
 }
