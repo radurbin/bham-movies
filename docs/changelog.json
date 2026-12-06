@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-10-28 09:29 AM CDT",
-    "movies_added": [
-      "American Sniper",
-      "Hunger Games: Sunrise on the Reaping Early Access",
-      "Hunger Games: Sunrise on the Reaping: Sensory Friendly Screening",
-      "Hunger Games: Sunrise on the Reaping"
-    ],
-    "movies_removed": [],
-    "showtime_changes": []
-  },
-  {
     "date": "2026-10-28 03:42 PM CDT",
     "movies_added": [
       "How to Rob a Bank"
@@ -64214,6 +64203,32 @@
           {
             "theater": "AMC Patton Creek 15",
             "datetime": "2026-12-05T20:00:00",
+            "format": "Standard"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06 04:31 PM CST",
+    "movies_added": [
+      "Godzilla Minus Zero/Minus Color"
+    ],
+    "movies_removed": [],
+    "showtime_changes": [
+      {
+        "title": "Disney's Hexed",
+        "added": [
+          {
+            "theater": "AMC Patton Creek 15",
+            "datetime": "2026-12-10T18:45:00",
+            "format": "Standard"
+          }
+        ],
+        "removed": [
+          {
+            "theater": "AMC Patton Creek 15",
+            "datetime": "2026-12-10T19:00:00",
             "format": "Standard"
           }
         ]

@@ -1,3 +1,13 @@
+## 2026-12-06 04:31 PM CST
+
+**Movies added:**
+- Godzilla Minus Zero/Minus Color
+
+**Showtime changes:**
+- Disney's Hexed
+  - + AMC Patton Creek 15 @ 2026-12-10T18:45:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-10T19:00:00 (Standard)
+
 ## 2026-12-06 06:43 AM CST
 
 **Showtime changes:**
