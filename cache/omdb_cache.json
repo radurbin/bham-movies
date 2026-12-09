@@ -2018,12 +2018,12 @@
   "godzilla minus zero/minus color (2026)": {
     "Response": "False",
     "Error": "Movie not found!",
-    "_fetched_at": 1796596240.7161682
+    "_fetched_at": 1796796931.3580475
   },
   "godzilla minus zero/minus color": {
     "Response": "False",
     "Error": "Movie not found!",
-    "_fetched_at": 1796596241.0375333
+    "_fetched_at": 1796796931.7070196
   },
   "puella magi madoka magica the movie -walpurgisnacht rising (2027)": {
     "Title": "Puella Magi Madoka Magica the Movie -Walpurgisnacht Rising-",
@@ -2056,7 +2056,7 @@
     "Production": "N/A",
     "Website": "N/A",
     "Response": "True",
-    "_fetched_at": 1796704941.7982252
+    "_fetched_at": 1796796932.7951832
   },
   "rayavalasa (2026)": {
     "Response": "False",
@@ -2146,5 +2146,76 @@
     "Website": "N/A",
     "Response": "True",
     "_fetched_at": 1796765879.8531609
+  },
+  "king (2026)": {
+    "Title": "Matka King",
+    "Year": "2026\u2013",
+    "Rated": "TV-14",
+    "Released": "17 Apr 2026",
+    "Runtime": "N/A",
+    "Genre": "Crime, Drama",
+    "Director": "N/A",
+    "Writer": "Abhay Koranne, Nagraj Manjule",
+    "Actors": "Vijay Varma, Sai Tamhankar, Kritika Kamra",
+    "Plot": "An enterprising cotton trader in Mumbai starts a new gambling game called Matka, taking the city by storm and democratizing a terrain previously reserved for the rich and elite.",
+    "Language": "Hindi",
+    "Country": "India",
+    "Awards": "1 win total",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNjg3ZmExNjctNGI3Yi00MWRlLWExYjMtODg5ZmE1Yjc4MTU2XkEyXkFqcGc@._V1_QL75_UY562_CR91,0,380,562_.jpg",
+    "Ratings": [
+      {
+        "Source": "Internet Movie Database",
+        "Value": "7.2/10"
+      }
+    ],
+    "Metascore": "N/A",
+    "imdbRating": "7.2",
+    "imdbVotes": "3,171",
+    "imdbID": "tt16997004",
+    "Type": "series",
+    "totalSeasons": "N/A",
+    "Response": "True",
+    "_fetched_at": 1796796932.0705492
+  },
+  "king": {
+    "Title": "The Lord of the Rings: The Return of the King",
+    "Year": "2003",
+    "Rated": "PG-13",
+    "Released": "17 Dec 2003",
+    "Runtime": "201 min",
+    "Genre": "Adventure, Drama, Fantasy",
+    "Director": "Peter Jackson",
+    "Writer": "J.R.R. Tolkien, Fran Walsh, Philippa Boyens",
+    "Actors": "Elijah Wood, Viggo Mortensen, Ian McKellen",
+    "Plot": "Gandalf and Aragorn lead the World of Men against Sauron's army to draw his gaze from Frodo and Sam as they approach Mount Doom with the One Ring.",
+    "Language": "English, Quenya, Old English, Sindarin",
+    "Country": "New Zealand, United States",
+    "Awards": "Won 11 Oscars. 215 wins & 124 nominations total",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMTZkMjBjNWMtZGI5OC00MGU0LTk4ZTItODg2NWM3NTVmNWQ4XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Ratings": [
+      {
+        "Source": "Internet Movie Database",
+        "Value": "9.0/10"
+      },
+      {
+        "Source": "Rotten Tomatoes",
+        "Value": "94%"
+      },
+      {
+        "Source": "Metacritic",
+        "Value": "94/100"
+      }
+    ],
+    "Metascore": "94",
+    "imdbRating": "9.0",
+    "imdbVotes": "2,198,979",
+    "imdbID": "tt0167260",
+    "Type": "movie",
+    "DVD": "N/A",
+    "BoxOffice": "$386,975,644",
+    "Production": "N/A",
+    "Website": "N/A",
+    "Response": "True",
+    "_fetched_at": 1796796932.4331384
   }
 }
