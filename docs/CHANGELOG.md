@@ -1,3 +1,47 @@
+## 2026-12-09 06:26 PM CST
+
+**Movies added:**
+- Artificial
+- Golmaal 5
+- Idupu Kayitham
+- Tangles
+
+**Showtime changes:**
+- Avengers: Doomsday
+  - + AMC Patton Creek 15 @ 2026-12-17T23:15:00 (RealD 3D)
+- Dune: Part Three
+  - + AMC Patton Creek 15 @ 2026-12-17T16:15:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-17T20:00:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-17T22:00:00 (Standard)
+- King
+  - + AMC Patton Creek 15 @ 2026-12-23T20:30:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-24T16:15:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-24T20:45:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-25T16:15:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-25T20:45:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-26T16:15:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-26T20:45:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-27T16:15:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-27T20:45:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-28T16:15:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-28T20:45:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-29T16:15:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-29T20:45:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-30T16:15:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-30T20:45:00 (Standard)
+- Disney's Hexed
+  - + AMC Patton Creek 15 @ 2026-12-17T13:00:00 (Standard)
+- Focker In-Law
+  - + AMC Patton Creek 15 @ 2026-12-17T13:15:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-17T16:40:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-17T19:20:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-17T22:30:00 (Standard)
+- The Hunger Games: Sunrise on the Reaping
+  - + AMC Patton Creek 15 @ 2026-12-17T13:00:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-17T16:00:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-17T19:40:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-17T22:30:00 (Standard)
+
 ## 2026-12-09 12:16 AM CST
 
 **Movies added:**
