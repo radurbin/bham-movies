@@ -620,34 +620,6 @@
     "Error": "Movie not found!",
     "_fetched_at": 1797062139.6546693
   },
-  "gremlins (2026)": {
-    "Title": "Gremlins (The Rough Cut)",
-    "Year": "2026",
-    "Rated": "N/A",
-    "Released": "30 Apr 2026",
-    "Runtime": "170 min",
-    "Genre": "Fantasy",
-    "Director": "Joe Dante",
-    "Writer": "Chris Columbus",
-    "Actors": "Zach Galligan, Jackie Joseph, Mushroom",
-    "Plot": "N/A",
-    "Language": "English",
-    "Country": "United States",
-    "Awards": "N/A",
-    "Poster": "https://m.media-amazon.com/images/M/MV5BMTI4NDUyNjEyM15BMl5BanBnXkFtZTcwOTgxMDUwMg@@._V1_QL75_UX280_CR0,24,280,280_.jpg",
-    "Ratings": [],
-    "Metascore": "N/A",
-    "imdbRating": "N/A",
-    "imdbVotes": "N/A",
-    "imdbID": "tt42487921",
-    "Type": "movie",
-    "DVD": "N/A",
-    "BoxOffice": "N/A",
-    "Production": "N/A",
-    "Website": "N/A",
-    "Response": "True",
-    "_fetched_at": 1797125959.8924515
-  },
   "love actually (hfs26 (2026)": {
     "Response": "False",
     "Error": "Movie not found!",
@@ -1459,12 +1431,12 @@
   "godzilla minus zero/minus color (2026)": {
     "Response": "False",
     "Error": "Movie not found!",
-    "_fetched_at": 1796987645.7414665
+    "_fetched_at": 1797186932.9777396
   },
   "godzilla minus zero/minus color": {
     "Response": "False",
     "Error": "Movie not found!",
-    "_fetched_at": 1796987646.0822368
+    "_fetched_at": 1797186933.3147893
   },
   "puella magi madoka magica the movie -walpurgisnacht rising (2027)": {
     "Title": "Puella Magi Madoka Magica the Movie -Walpurgisnacht Rising-",
@@ -1497,7 +1469,7 @@
     "Production": "N/A",
     "Website": "N/A",
     "Response": "True",
-    "_fetched_at": 1797062142.3947701
+    "_fetched_at": 1797186934.0227494
   },
   "rayavalasa (2026)": {
     "Response": "False",
@@ -1616,7 +1588,7 @@
     "Type": "series",
     "totalSeasons": "N/A",
     "Response": "True",
-    "_fetched_at": 1797062141.3711116
+    "_fetched_at": 1797186933.6797311
   },
   "king": {
     "Title": "The Lord of the Rings: The Return of the King",
@@ -1822,5 +1794,70 @@
     "Response": "False",
     "Error": "Movie not found!",
     "_fetched_at": 1797062143.0606062
+  },
+  "dada (2026)": {
+    "Title": "Don Dada",
+    "Year": "2026",
+    "Rated": "N/A",
+    "Released": "N/A",
+    "Runtime": "84 min",
+    "Genre": "Crime",
+    "Director": "Billy Ray Valentine",
+    "Writer": "Billy Ray Valentine",
+    "Actors": "Pat Jah Love, Cedric D. Collins, Arthur Richardson",
+    "Plot": "N/A",
+    "Language": "English",
+    "Country": "United States",
+    "Awards": "N/A",
+    "Poster": "N/A",
+    "Ratings": [],
+    "Metascore": "N/A",
+    "imdbRating": "N/A",
+    "imdbVotes": "N/A",
+    "imdbID": "tt37897165",
+    "Type": "movie",
+    "DVD": "N/A",
+    "BoxOffice": "N/A",
+    "Production": "N/A",
+    "Website": "N/A",
+    "Response": "True",
+    "_fetched_at": 1797186932.3028138
+  },
+  "dada": {
+    "Title": "Dada",
+    "Year": "2023",
+    "Rated": "N/A",
+    "Released": "10 Mar 2023",
+    "Runtime": "133 min",
+    "Genre": "Drama, Family, Romance",
+    "Director": "Ganesh K. Babu",
+    "Writer": "Ganesh K. Babu",
+    "Actors": "Kavin Raj, Aparna Das, Bhagyaraj",
+    "Plot": "A couple in love, accidentally become teenage parents. Unpleasant situations make them fall apart. Manikandan, left alone with his son, struggles as a single teenage father. Fate owns him, bringing Sindhu back into his life.",
+    "Language": "Tamil, Telugu",
+    "Country": "India",
+    "Awards": "2 wins & 3 nominations total",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BM2NjY2RhNDktMDUwOS00MGMxLWIxYmYtY2UwMmU2YzQzYjg4XkEyXkFqcGc@._V1_QL75_UY562_CR24,0,380,562_.jpg",
+    "Ratings": [
+      {
+        "Source": "Internet Movie Database",
+        "Value": "8.1/10"
+      },
+      {
+        "Source": "Rotten Tomatoes",
+        "Value": "80%"
+      }
+    ],
+    "Metascore": "N/A",
+    "imdbRating": "8.1",
+    "imdbVotes": "8,182",
+    "imdbID": "tt25405130",
+    "Type": "movie",
+    "DVD": "N/A",
+    "BoxOffice": "N/A",
+    "Production": "N/A",
+    "Website": "N/A",
+    "Response": "True",
+    "_fetched_at": 1797186932.6419382
   }
 }
