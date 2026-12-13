@@ -1,3 +1,34 @@
+## 2026-12-12 07:40 PM CST
+
+**Showtime changes:**
+- Muppet Holiday Series: The Muppet Movie (1979)
+  - − Sidewalk Film Center + Cinema @ 2026-12-12T10:00:00 (Standard)
+- Behemoth!
+  - − AMC Vestavia Hills 10 @ 2026-12-12T15:35:00 (Standard)
+- The Hunger Games: Sunrise on the Reaping
+  - + AMC Vestavia Hills 10 @ 2026-12-17T12:05:00 (Standard)
+  - + AMC Vestavia Hills 10 @ 2026-12-17T15:35:00 (Standard)
+  - − AMC Vestavia Hills 10 @ 2026-12-17T12:20:00 (Standard)
+  - − AMC Vestavia Hills 10 @ 2026-12-17T16:00:00 (Standard)
+- Elsinore
+  - − Sidewalk Film Center + Cinema @ 2026-12-11T19:30:00 (Standard)
+  - − Sidewalk Film Center + Cinema @ 2026-12-11T22:15:00 (Standard)
+  - − Sidewalk Film Center + Cinema @ 2026-12-12T10:30:00 (Standard)
+- Disney's Hexed
+  - + AMC Summit 16 @ 2026-12-13T16:25:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-13T15:15:00 (RealD 3D)
+- Spider-Man: (Brand New) Brand New Day
+  - − AMC Summit 16 @ 2026-12-13T15:55:00 (Standard)
+- ZERO A.D.: The Birth of Christ
+  - + AMC Vestavia Hills 10 @ 2026-12-12T15:40:00 (Standard)
+  - + AMC Summit 16 @ 2026-12-13T13:50:00 (Standard)
+  - + AMC Summit 16 @ 2026-12-13T15:10:00 (Standard)
+- Josephine
+  - − Sidewalk Film Center + Cinema @ 2026-12-11T19:00:00 (Standard)
+  - − Sidewalk Film Center + Cinema @ 2026-12-11T21:45:00 (Standard)
+- Wildwood
+  - − AMC Summit 16 @ 2026-12-13T13:45:00 (Standard)
+
 ## 2026-12-12 01:56 AM CST
 
 **Movies added:**

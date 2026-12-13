@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "generated_at": "2026-12-12T01:56:21.551225-06:00",
+    "generated_at": "2026-12-12T19:40:01.308489-06:00",
     "movie_count": 69,
-    "showtime_count": 3237,
+    "showtime_count": 3231,
     "theaters": {
       "AMC Patton Creek 15": 1172,
       "AMC Summit 16": 1174,
       "AMC Vestavia Hills 10": 771,
-      "Sidewalk Film Center + Cinema": 120
+      "Sidewalk Film Center + Cinema": 114
     }
   },
   "movies": [
@@ -304,7 +304,7 @@
           "title": "Werwulf",
           "release_date": "2026-12-25",
           "rating": "R",
-          "runtime": 121,
+          "runtime": 120,
           "genres": [
             "Horror"
           ],
@@ -845,7 +845,7 @@
       "rotten_tomatoes": "94%",
       "metacritic": null,
       "letterboxd_rating": 3.72,
-      "letterboxd_rating_count": 5965,
+      "letterboxd_rating_count": 6063,
       "letterboxd_url": "https://letterboxd.com/film/artificial-2026/",
       "awards": "N/A",
       "language": "English",
@@ -7912,7 +7912,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-18/summit/all/149342496",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -12093,7 +12093,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-19/vestaviahills/all/149281999",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -39969,7 +39969,7 @@
       "rotten_tomatoes": "78%",
       "metacritic": "70/100",
       "letterboxd_rating": 3.19,
-      "letterboxd_rating_count": 136811,
+      "letterboxd_rating_count": 137151,
       "letterboxd_url": "https://letterboxd.com/film/bad-santa/",
       "awards": "1 win & 12 nominations total",
       "language": "English",
@@ -40054,7 +40054,7 @@
       "rotten_tomatoes": "79%",
       "metacritic": null,
       "letterboxd_rating": 3.47,
-      "letterboxd_rating_count": 84448,
+      "letterboxd_rating_count": 88417,
       "letterboxd_url": "https://letterboxd.com/film/behemoth-2026/",
       "awards": "N/A",
       "language": "English",
@@ -40185,48 +40185,6 @@
               "type": "SENIOR",
               "price": 11.76,
               "tax": 1.07
-            }
-          ]
-        },
-        {
-          "source": "AMC",
-          "theater_id": 4105,
-          "theater": "AMC Vestavia Hills 10",
-          "showtime_id": 149541689,
-          "datetime": "2026-12-12T15:35:00",
-          "datetime_utc": "2026-12-12T21:35:00Z",
-          "auditorium": 6,
-          "screen_width_ft": 29.0,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-12/vestaviahills/all/149541689",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": true,
-          "discount_message": "20% OFF",
-          "attributes": [
-            "Closed Caption",
-            "Audio Description",
-            "Dine-In Delivery to Seat",
-            "Heated AMC Signature Recliners",
-            "Reserved Seating"
-          ],
-          "ticket_prices": [
-            {
-              "type": "ADULT",
-              "price": 13.52,
-              "tax": 1.23
-            },
-            {
-              "type": "CHILD",
-              "price": 10.88,
-              "tax": 0.99
-            },
-            {
-              "type": "SENIOR",
-              "price": 12.2,
-              "tax": 1.11
             }
           ]
         },
@@ -42176,7 +42134,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-29/pattoncreek/all/148600452",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -42243,7 +42201,7 @@
       "rotten_tomatoes": "67%",
       "metacritic": "62/100",
       "letterboxd_rating": 4.14,
-      "letterboxd_rating_count": 116237,
+      "letterboxd_rating_count": 116300,
       "letterboxd_url": "https://letterboxd.com/film/cowboy-bebop-the-movie/",
       "awards": "2 nominations total",
       "language": "Japanese, English",
@@ -43092,49 +43050,6 @@
         },
         {
           "source": "AMC",
-          "theater_id": 4101,
-          "theater": "AMC Summit 16",
-          "showtime_id": 149469385,
-          "datetime": "2026-12-13T15:15:00",
-          "datetime_utc": "2026-12-13T21:15:00Z",
-          "auditorium": 5,
-          "screen_width_ft": 20.0,
-          "premium_format": "RealD 3D",
-          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-13/summit/all/149469385",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": true,
-          "discount_message": "UP TO 15% OFF",
-          "attributes": [
-            "Closed Caption",
-            "Audio Description",
-            "Pay with Disney Rewards Redemption Card",
-            "RealD 3D",
-            "AMC Signature Recliners",
-            "Reserved Seating"
-          ],
-          "ticket_prices": [
-            {
-              "type": "ADULT",
-              "price": 18.58,
-              "tax": 1.69
-            },
-            {
-              "type": "CHILD",
-              "price": 15.94,
-              "tax": 1.45
-            },
-            {
-              "type": "SENIOR",
-              "price": 17.26,
-              "tax": 1.57
-            }
-          ]
-        },
-        {
-          "source": "AMC",
           "theater_id": 4105,
           "theater": "AMC Vestavia Hills 10",
           "showtime_id": 149488989,
@@ -43214,6 +43129,48 @@
               "type": "SENIOR",
               "price": 13.9,
               "tax": 1.21
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4101,
+          "theater": "AMC Summit 16",
+          "showtime_id": 149469385,
+          "datetime": "2026-12-13T16:25:00",
+          "datetime_utc": "2026-12-13T22:25:00Z",
+          "auditorium": 15,
+          "screen_width_ft": 20.0,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-13/summit/all/149469385",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Pay with Disney Rewards Redemption Card",
+            "AMC Signature Recliners",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 16.38,
+              "tax": 1.49
+            },
+            {
+              "type": "CHILD",
+              "price": 13.08,
+              "tax": 1.19
+            },
+            {
+              "type": "SENIOR",
+              "price": 14.73,
+              "tax": 1.34
             }
           ]
         },
@@ -45212,7 +45169,8 @@
         "Frank Herbert"
       ],
       "actors": [
-        "Timothee Chalamet"
+        "Timothee Chalamet",
+        "Zendaya"
       ],
       "imdb_id": "tt31378509",
       "imdb_rating": "N/A",
@@ -45220,7 +45178,7 @@
       "rotten_tomatoes": null,
       "metacritic": null,
       "letterboxd_rating": 3.98,
-      "letterboxd_rating_count": 7088,
+      "letterboxd_rating_count": 7440,
       "letterboxd_url": "https://letterboxd.com/film/dune-part-three/",
       "awards": "1 win & 3 nominations total",
       "language": "English",
@@ -64279,7 +64237,7 @@
       "rotten_tomatoes": null,
       "metacritic": null,
       "letterboxd_rating": 3.2,
-      "letterboxd_rating_count": 162051,
+      "letterboxd_rating_count": 164580,
       "letterboxd_url": "https://letterboxd.com/film/ebenezer-2026/",
       "awards": "N/A",
       "language": "N/A",
@@ -66747,7 +66705,7 @@
       "rotten_tomatoes": "85%",
       "metacritic": "74/100",
       "letterboxd_rating": 3.91,
-      "letterboxd_rating_count": 39022,
+      "letterboxd_rating_count": 40300,
       "letterboxd_url": "https://letterboxd.com/film/elsinore/",
       "awards": "13 wins & 26 nominations total",
       "language": "English",
@@ -66758,66 +66716,6 @@
       "trailer_url": null,
       "predictions": [],
       "showtimes": [
-        {
-          "source": "Sidewalk",
-          "theater_id": 0,
-          "theater": "Sidewalk Film Center + Cinema",
-          "showtime_id": "CxqL4tDbur",
-          "datetime": "2026-12-11T19:30:00",
-          "datetime_utc": "2026-12-12T01:30:00Z",
-          "auditorium": null,
-          "screen_width_ft": 26.25,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.sidewalkfest.com/events/Elsinore",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [],
-          "ticket_prices": []
-        },
-        {
-          "source": "Sidewalk",
-          "theater_id": 0,
-          "theater": "Sidewalk Film Center + Cinema",
-          "showtime_id": "PmABnAFQqT",
-          "datetime": "2026-12-11T22:15:00",
-          "datetime_utc": "2026-12-12T04:15:00Z",
-          "auditorium": null,
-          "screen_width_ft": 26.25,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.sidewalkfest.com/events/Elsinore",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [],
-          "ticket_prices": []
-        },
-        {
-          "source": "Sidewalk",
-          "theater_id": 0,
-          "theater": "Sidewalk Film Center + Cinema",
-          "showtime_id": "MaRwJSMFUP",
-          "datetime": "2026-12-12T10:30:00",
-          "datetime_utc": "2026-12-12T16:30:00Z",
-          "auditorium": null,
-          "screen_width_ft": 26.25,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.sidewalkfest.com/events/Elsinore",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [],
-          "ticket_prices": []
-        },
         {
           "source": "AMC",
           "theater_id": 4105,
@@ -68122,7 +68020,7 @@
       "rotten_tomatoes": "95%",
       "metacritic": "74/100",
       "letterboxd_rating": 3.87,
-      "letterboxd_rating_count": 3248,
+      "letterboxd_rating_count": 3249,
       "letterboxd_url": "https://letterboxd.com/film/end-of-the-century-the-story-of-the-ramones/",
       "awards": "2 nominations",
       "language": "English",
@@ -70644,7 +70542,7 @@
       "rotten_tomatoes": "38%",
       "metacritic": null,
       "letterboxd_rating": 3.03,
-      "letterboxd_rating_count": 164364,
+      "letterboxd_rating_count": 168259,
       "letterboxd_url": "https://letterboxd.com/film/focker-in-law/",
       "awards": "N/A",
       "language": "English",
@@ -73267,8 +73165,8 @@
       "imdb_votes": "N/A",
       "rotten_tomatoes": null,
       "metacritic": null,
-      "letterboxd_rating": 4.19,
-      "letterboxd_rating_count": 6286,
+      "letterboxd_rating": 4.2,
+      "letterboxd_rating_count": 6629,
       "letterboxd_url": "https://letterboxd.com/film/george-michael-the-faith-tour/",
       "awards": "N/A",
       "language": "English",
@@ -74461,7 +74359,7 @@
       "rotten_tomatoes": "22%",
       "metacritic": null,
       "letterboxd_rating": 2.6,
-      "letterboxd_rating_count": 5305,
+      "letterboxd_rating_count": 5353,
       "letterboxd_url": "https://letterboxd.com/film/hershey/",
       "awards": "N/A",
       "language": "English",
@@ -75402,7 +75300,7 @@
       "rotten_tomatoes": "88%",
       "metacritic": null,
       "letterboxd_rating": 3.86,
-      "letterboxd_rating_count": 148528,
+      "letterboxd_rating_count": 150558,
       "letterboxd_url": "https://letterboxd.com/film/i-play-rocky/",
       "awards": "N/A",
       "language": "English",
@@ -80145,7 +80043,7 @@
       "rotten_tomatoes": "95%",
       "metacritic": null,
       "letterboxd_rating": 4.08,
-      "letterboxd_rating_count": 34091,
+      "letterboxd_rating_count": 34841,
       "letterboxd_url": "https://letterboxd.com/film/josephine-2026/",
       "awards": "1 nomination total",
       "language": "English",
@@ -80156,46 +80054,6 @@
       "trailer_url": null,
       "predictions": [],
       "showtimes": [
-        {
-          "source": "Sidewalk",
-          "theater_id": 0,
-          "theater": "Sidewalk Film Center + Cinema",
-          "showtime_id": "SqGPJrvEQG",
-          "datetime": "2026-12-11T19:00:00",
-          "datetime_utc": "2026-12-12T01:00:00Z",
-          "auditorium": null,
-          "screen_width_ft": 26.25,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.sidewalkfest.com/events/Josephine",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [],
-          "ticket_prices": []
-        },
-        {
-          "source": "Sidewalk",
-          "theater_id": 0,
-          "theater": "Sidewalk Film Center + Cinema",
-          "showtime_id": "SIuwXjWoW0",
-          "datetime": "2026-12-11T21:45:00",
-          "datetime_utc": "2026-12-12T03:45:00Z",
-          "auditorium": null,
-          "screen_width_ft": 26.25,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.sidewalkfest.com/events/Josephine",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [],
-          "ticket_prices": []
-        },
         {
           "source": "Sidewalk",
           "theater_id": 0,
@@ -89798,7 +89656,7 @@
       "rotten_tomatoes": "96%",
       "metacritic": "90/100",
       "letterboxd_rating": 3.7,
-      "letterboxd_rating_count": 46661,
+      "letterboxd_rating_count": 47401,
       "letterboxd_url": "https://letterboxd.com/film/minotaur-2026/",
       "awards": "2 nominations total",
       "language": "Russian",
@@ -90064,7 +89922,7 @@
       "rotten_tomatoes": "75%",
       "metacritic": "66/100",
       "letterboxd_rating": 3.82,
-      "letterboxd_rating_count": 623169,
+      "letterboxd_rating_count": 623765,
       "letterboxd_url": "https://letterboxd.com/film/moulin-rouge-2001/",
       "awards": "Won 2 Oscars. 89 wins & 133 nominations total",
       "language": "English, French, Spanish",
@@ -98290,26 +98148,6 @@
           "source": "Sidewalk",
           "theater_id": 0,
           "theater": "Sidewalk Film Center + Cinema",
-          "showtime_id": "JhTY5dQx8J",
-          "datetime": "2026-12-12T10:00:00",
-          "datetime_utc": "2026-12-12T16:00:00Z",
-          "auditorium": null,
-          "screen_width_ft": 26.25,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.sidewalkfest.com/events/TheMuppetMovie",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [],
-          "ticket_prices": []
-        },
-        {
-          "source": "Sidewalk",
-          "theater_id": 0,
-          "theater": "Sidewalk Film Center + Cinema",
           "showtime_id": "5V2vUlq7Gi",
           "datetime": "2026-12-12T14:30:00",
           "datetime_utc": "2026-12-12T20:30:00Z",
@@ -98442,7 +98280,7 @@
       "rotten_tomatoes": "32%",
       "metacritic": null,
       "letterboxd_rating": 2.71,
-      "letterboxd_rating_count": 1645,
+      "letterboxd_rating_count": 1700,
       "letterboxd_url": "https://letterboxd.com/film/november-1963/",
       "awards": "N/A",
       "language": "English",
@@ -98696,7 +98534,7 @@
       "rotten_tomatoes": "95%",
       "metacritic": "77/100",
       "letterboxd_rating": 4.31,
-      "letterboxd_rating_count": 4921583,
+      "letterboxd_rating_count": 4927112,
       "letterboxd_url": "https://letterboxd.com/film/project-hail-mary/",
       "awards": "12 wins & 15 nominations total",
       "language": "English, Chinese",
@@ -101443,47 +101281,6 @@
         },
         {
           "source": "AMC",
-          "theater_id": 4101,
-          "theater": "AMC Summit 16",
-          "showtime_id": 149469582,
-          "datetime": "2026-12-13T15:55:00",
-          "datetime_utc": "2026-12-13T21:55:00Z",
-          "auditorium": 15,
-          "screen_width_ft": 20.0,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-13/summit/all/149469582",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": true,
-          "discount_message": "20% OFF",
-          "attributes": [
-            "Closed Caption",
-            "Audio Description",
-            "AMC Signature Recliners",
-            "Reserved Seating"
-          ],
-          "ticket_prices": [
-            {
-              "type": "ADULT",
-              "price": 14.4,
-              "tax": 1.31
-            },
-            {
-              "type": "CHILD",
-              "price": 11.76,
-              "tax": 1.07
-            },
-            {
-              "type": "SENIOR",
-              "price": 13.08,
-              "tax": 1.19
-            }
-          ]
-        },
-        {
-          "source": "AMC",
           "theater_id": 4103,
           "theater": "AMC Patton Creek 15",
           "showtime_id": 149407892,
@@ -102948,7 +102745,7 @@
       "rotten_tomatoes": "95%",
       "metacritic": null,
       "letterboxd_rating": 4.19,
-      "letterboxd_rating_count": 6205,
+      "letterboxd_rating_count": 6246,
       "letterboxd_url": "https://letterboxd.com/film/tangles/",
       "awards": "4 nominations total",
       "language": "English",
@@ -115521,7 +115318,7 @@
       "rotten_tomatoes": "52%",
       "metacritic": "52/100",
       "letterboxd_rating": 3.64,
-      "letterboxd_rating_count": 1163993,
+      "letterboxd_rating_count": 1169237,
       "letterboxd_url": "https://letterboxd.com/film/the-holiday/",
       "awards": "2 wins & 12 nominations total",
       "language": "English",
@@ -116262,7 +116059,7 @@
       "rotten_tomatoes": "67%",
       "metacritic": "56/100",
       "letterboxd_rating": 3.9,
-      "letterboxd_rating_count": 1933249,
+      "letterboxd_rating_count": 1956193,
       "letterboxd_url": "https://letterboxd.com/film/the-hunger-games-sunrise-on-the-reaping/",
       "awards": "1 win & 3 nominations total",
       "language": "English",
@@ -116451,7 +116248,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-12/vestaviahills/all/149489081",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -119485,8 +119282,8 @@
           "theater_id": 4105,
           "theater": "AMC Vestavia Hills 10",
           "showtime_id": 149542431,
-          "datetime": "2026-12-17T12:20:00",
-          "datetime_utc": "2026-12-17T18:20:00Z",
+          "datetime": "2026-12-17T12:05:00",
+          "datetime_utc": "2026-12-17T18:05:00Z",
           "auditorium": 5,
           "screen_width_ft": 31.7,
           "premium_format": "Standard",
@@ -119564,6 +119361,48 @@
         },
         {
           "source": "AMC",
+          "theater_id": 4105,
+          "theater": "AMC Vestavia Hills 10",
+          "showtime_id": 149542430,
+          "datetime": "2026-12-17T15:35:00",
+          "datetime_utc": "2026-12-17T21:35:00Z",
+          "auditorium": 5,
+          "screen_width_ft": 31.7,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-17/vestaviahills/all/149542430",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": true,
+          "discount_message": "20% OFF",
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Dine-In Delivery to Seat",
+            "Heated AMC Signature Recliners",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 14.84,
+              "tax": 1.35
+            },
+            {
+              "type": "CHILD",
+              "price": 12.2,
+              "tax": 1.11
+            },
+            {
+              "type": "SENIOR",
+              "price": 13.52,
+              "tax": 1.23
+            }
+          ]
+        },
+        {
+          "source": "AMC",
           "theater_id": 4103,
           "theater": "AMC Patton Creek 15",
           "showtime_id": 149526809,
@@ -119599,48 +119438,6 @@
               "type": "SENIOR",
               "price": 15.54,
               "tax": 1.35
-            }
-          ]
-        },
-        {
-          "source": "AMC",
-          "theater_id": 4105,
-          "theater": "AMC Vestavia Hills 10",
-          "showtime_id": 149542430,
-          "datetime": "2026-12-17T16:00:00",
-          "datetime_utc": "2026-12-17T22:00:00Z",
-          "auditorium": 5,
-          "screen_width_ft": 31.7,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-17/vestaviahills/all/149542430",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [
-            "Closed Caption",
-            "Audio Description",
-            "Dine-In Delivery to Seat",
-            "Heated AMC Signature Recliners",
-            "Reserved Seating"
-          ],
-          "ticket_prices": [
-            {
-              "type": "ADULT",
-              "price": 18.58,
-              "tax": 1.69
-            },
-            {
-              "type": "CHILD",
-              "price": 15.28,
-              "tax": 1.39
-            },
-            {
-              "type": "SENIOR",
-              "price": 16.93,
-              "tax": 1.54
             }
           ]
         },
@@ -119761,7 +119558,7 @@
       "rotten_tomatoes": "94%",
       "metacritic": "88/100",
       "letterboxd_rating": 4.32,
-      "letterboxd_rating_count": 5021703,
+      "letterboxd_rating_count": 5028084,
       "letterboxd_url": "https://letterboxd.com/film/the-odyssey-2026/",
       "awards": "4 wins total",
       "language": "English, Greek",
@@ -120450,7 +120247,7 @@
       "rotten_tomatoes": "55%",
       "metacritic": "61/100",
       "letterboxd_rating": 3.35,
-      "letterboxd_rating_count": 1012706,
+      "letterboxd_rating_count": 1014670,
       "letterboxd_url": "https://letterboxd.com/film/the-polar-express/",
       "awards": "Nominated for 3 Oscars. 5 wins & 26 nominations total",
       "language": "English",
@@ -120666,7 +120463,7 @@
       "rotten_tomatoes": "43%",
       "metacritic": "48/100",
       "letterboxd_rating": 2.73,
-      "letterboxd_rating_count": 29893,
+      "letterboxd_rating_count": 31604,
       "letterboxd_url": "https://letterboxd.com/film/violent-night-2/",
       "awards": "N/A",
       "language": "English",
@@ -123092,8 +122889,8 @@
       "imdb_votes": "N/A",
       "rotten_tomatoes": null,
       "metacritic": null,
-      "letterboxd_rating": 2.85,
-      "letterboxd_rating_count": 5776,
+      "letterboxd_rating": 2.84,
+      "letterboxd_rating_count": 5937,
       "letterboxd_url": "https://letterboxd.com/film/vrushakarma/",
       "awards": "N/A",
       "language": "Telugu",
@@ -132252,7 +132049,7 @@
       "rotten_tomatoes": "94%",
       "metacritic": "70/100",
       "letterboxd_rating": 3.64,
-      "letterboxd_rating_count": 298772,
+      "letterboxd_rating_count": 300789,
       "letterboxd_url": "https://letterboxd.com/film/wicker/",
       "awards": "2 wins & 1 nomination total",
       "language": "English",
@@ -132514,7 +132311,7 @@
       "rotten_tomatoes": "97%",
       "metacritic": "88/100",
       "letterboxd_rating": 4.36,
-      "letterboxd_rating_count": 723244,
+      "letterboxd_rating_count": 730417,
       "letterboxd_url": "https://letterboxd.com/film/wildwood-2026/",
       "awards": "1 win total",
       "language": "English",
@@ -132604,47 +132401,6 @@
               "type": "SENIOR",
               "price": 14.73,
               "tax": 1.34
-            }
-          ]
-        },
-        {
-          "source": "AMC",
-          "theater_id": 4101,
-          "theater": "AMC Summit 16",
-          "showtime_id": 149469314,
-          "datetime": "2026-12-13T13:45:00",
-          "datetime_utc": "2026-12-13T19:45:00Z",
-          "auditorium": 1,
-          "screen_width_ft": 20.0,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-13/summit/all/149469314",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": true,
-          "discount_message": "20% OFF",
-          "attributes": [
-            "AMC Artisan Films",
-            "Closed Caption",
-            "AMC Signature Recliners",
-            "Reserved Seating"
-          ],
-          "ticket_prices": [
-            {
-              "type": "ADULT",
-              "price": 13.08,
-              "tax": 1.19
-            },
-            {
-              "type": "CHILD",
-              "price": 10.44,
-              "tax": 0.95
-            },
-            {
-              "type": "SENIOR",
-              "price": 11.76,
-              "tax": 1.07
             }
           ]
         },
@@ -132927,7 +132683,7 @@
       "rotten_tomatoes": "97%",
       "metacritic": "98/100",
       "letterboxd_rating": 4.59,
-      "letterboxd_rating_count": 1492742,
+      "letterboxd_rating_count": 1508077,
       "letterboxd_url": "https://letterboxd.com/film/you-can-see-everything/",
       "awards": "N/A",
       "language": "English",
@@ -133328,6 +133084,48 @@
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-12/vestaviahills/all/147864846",
           "sold_out": false,
           "almost_sold_out": true,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": true,
+          "discount_message": "20% OFF",
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Dine-In Delivery to Seat",
+            "Heated AMC Signature Recliners",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 13.52,
+              "tax": 1.23
+            },
+            {
+              "type": "CHILD",
+              "price": 10.88,
+              "tax": 0.99
+            },
+            {
+              "type": "SENIOR",
+              "price": 12.2,
+              "tax": 1.11
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4105,
+          "theater": "AMC Vestavia Hills 10",
+          "showtime_id": 149551264,
+          "datetime": "2026-12-12T15:40:00",
+          "datetime_utc": "2026-12-12T21:40:00Z",
+          "auditorium": 6,
+          "screen_width_ft": 29.0,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-12/vestaviahills/all/149551264",
+          "sold_out": false,
+          "almost_sold_out": false,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -133808,6 +133606,47 @@
         },
         {
           "source": "AMC",
+          "theater_id": 4101,
+          "theater": "AMC Summit 16",
+          "showtime_id": 149556682,
+          "datetime": "2026-12-13T13:50:00",
+          "datetime_utc": "2026-12-13T19:50:00Z",
+          "auditorium": 1,
+          "screen_width_ft": 20.0,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-13/summit/all/149556682",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": true,
+          "discount_message": "20% OFF",
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "AMC Signature Recliners",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 13.08,
+              "tax": 1.19
+            },
+            {
+              "type": "CHILD",
+              "price": 10.44,
+              "tax": 0.95
+            },
+            {
+              "type": "SENIOR",
+              "price": 11.76,
+              "tax": 1.07
+            }
+          ]
+        },
+        {
+          "source": "AMC",
           "theater_id": 4105,
           "theater": "AMC Vestavia Hills 10",
           "showtime_id": 147864849,
@@ -133845,6 +133684,47 @@
               "type": "SENIOR",
               "price": 12.2,
               "tax": 1.11
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4101,
+          "theater": "AMC Summit 16",
+          "showtime_id": 149556683,
+          "datetime": "2026-12-13T15:10:00",
+          "datetime_utc": "2026-12-13T21:10:00Z",
+          "auditorium": 5,
+          "screen_width_ft": 20.0,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-13/summit/all/149556683",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": true,
+          "discount_message": "20% OFF",
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "AMC Signature Recliners",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 13.08,
+              "tax": 1.19
+            },
+            {
+              "type": "CHILD",
+              "price": 10.44,
+              "tax": 0.95
+            },
+            {
+              "type": "SENIOR",
+              "price": 11.76,
+              "tax": 1.07
             }
           ]
         },
@@ -135608,6 +135488,20 @@
       "popularity": 4.8
     },
     {
+      "tmdb_id": 1630464,
+      "imdb_id": "tt33335610",
+      "title": "Clarissa",
+      "release_date": "2027-01-22",
+      "runtime": 125,
+      "genres": [
+        "Drama"
+      ],
+      "plot": "Across a single day in Lagos, Clarissa prepares to host a high society party at her home, as her complicated past begins to consume her, in the form of now-distant friends and loves from her youth. Simultaneously, Septimus, a young soldier, is haunted by his own memories of the horrors he has witnessed and endured. As perspectives traverse past and present, across the bourgeois and those too easily forgotten by society, a delicate portrait of contemporary Nigeria emerges.",
+      "poster": "https://image.tmdb.org/t/p/w342/9qS8heXhQdLoyGsqZHHb3HkrK62.jpg",
+      "url": "https://www.themoviedb.org/movie/1630464",
+      "popularity": 5.7
+    },
+    {
       "tmdb_id": 1442761,
       "imdb_id": "tt37360759",
       "title": "Slayground",
@@ -135619,26 +135513,9 @@
         "Thriller"
       ],
       "plot": "Scare-actor \"Metal Mike\" Graves wakes up in a haunted attraction surrounded by the dead bodies of his co-workers with no memory of how they got there. As a state-wide manhunt closes in, he races to uncover the truth — even if the trail leads straight back to himself.",
-      "poster": "https://image.tmdb.org/t/p/w342/kOMgxj7xwMTgoXGrzuobJHKqPNV.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/tddu1x7RGU4GVWCsnGIeo7UHYL.jpg",
       "url": "https://www.themoviedb.org/movie/1442761",
       "popularity": 6.7
-    },
-    {
-      "tmdb_id": 1384758,
-      "imdb_id": "tt34512981",
-      "title": "Ice Age: Boiling Point",
-      "release_date": "2027-02-05",
-      "runtime": 88,
-      "genres": [
-        "Adventure",
-        "Animation",
-        "Family",
-        "Comedy"
-      ],
-      "plot": "A dinosaur-and-lava-filled madcap adventure takes Manny, Sid, Diego, Ellie, Buck, acorn-obsessed Scrat – this time joined by Baby Scrat and the enormous Jurassic Scrat – and the rest of the herd to visit never before-seen corners of the treacherous Lost World.",
-      "poster": "https://image.tmdb.org/t/p/w342/h90ZGL00jrbCIwRoQJ86xN8Wdov.jpg",
-      "url": "https://www.themoviedb.org/movie/1384758",
-      "popularity": 14.9
     },
     {
       "tmdb_id": 1425859,
@@ -135671,6 +135548,39 @@
       "poster": "https://image.tmdb.org/t/p/w342/yrqR0qquy4JOfqZCsFJV7vJoOSh.jpg",
       "url": "https://www.themoviedb.org/movie/1147572",
       "popularity": 10.1
+    },
+    {
+      "tmdb_id": 1480503,
+      "imdb_id": "tt31339071",
+      "title": "CoComelon: The Movie",
+      "release_date": "2027-02-19",
+      "runtime": null,
+      "genres": [
+        "Animation",
+        "Family",
+        "Adventure",
+        "Fantasy",
+        "Comedy"
+      ],
+      "plot": "JJ embarks on the biggest adventure of his life: Kindergarten. But when, on his first day at school, JJ discovers that his beloved stuffed bear Boba has gone missing, JJ and his friends Cody, CeCe and Nina will begin a quest that will transport them into a magical land ruled by Princess Harmony, who has created a world with one rule: No singing.",
+      "poster": "https://image.tmdb.org/t/p/w342/hLkIFdfDq0LuHDfRUzSU2DRiPW4.jpg",
+      "url": "https://www.themoviedb.org/movie/1480503",
+      "popularity": 4.0
+    },
+    {
+      "tmdb_id": 1517333,
+      "imdb_id": "tt8992304",
+      "title": "K-POP: The Debut",
+      "release_date": "2027-02-26",
+      "runtime": null,
+      "genres": [
+        "Music",
+        "Comedy"
+      ],
+      "plot": "Lizzy Lee, a young Korean-American woman, has spent her life following the path her family chose for her, but when she earns a spot in a globally televised competition to form the next K-pop girl group, she travels to Seoul, South Korea, to pursue the dream she must still keep hidden.",
+      "poster": "https://image.tmdb.org/t/p/w342/9MED2GFhwsMJvYKEc9Wt7aB0S2a.jpg",
+      "url": "https://www.themoviedb.org/movie/1517333",
+      "popularity": 4.5
     },
     {
       "tmdb_id": 1497464,
