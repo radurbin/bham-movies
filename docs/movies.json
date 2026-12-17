@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "generated_at": "2026-12-16T13:43:42.131520-06:00",
+    "generated_at": "2026-12-16T19:58:18.972545-06:00",
     "movie_count": 64,
-    "showtime_count": 3089,
+    "showtime_count": 3123,
     "theaters": {
       "AMC Patton Creek 15": 1129,
       "AMC Summit 16": 1121,
       "AMC Vestavia Hills 10": 735,
-      "Sidewalk Film Center + Cinema": 104
+      "Sidewalk Film Center + Cinema": 138
     }
   },
   "movies": [
@@ -3697,7 +3697,7 @@
           "premium_format": "PRIME 3D at AMC",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-17/vestaviahills/all/149542657",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -4204,7 +4204,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-17/summit/all/149623716",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -4413,7 +4413,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-17/pattoncreek/all/149348171",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -5469,7 +5469,7 @@
           "premium_format": "Dolby Cinema at AMC",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-17/vestaviahills/all/149542425",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -5880,6 +5880,47 @@
               "type": "SENIOR",
               "price": 19.68,
               "tax": 1.79
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149702522,
+          "datetime": "2026-12-17T22:30:00",
+          "datetime_utc": "2026-12-18T04:30:00Z",
+          "auditorium": 12,
+          "screen_width_ft": 35.0,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-17/pattoncreek/all/149702522",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Pay with Disney Rewards Redemption Card",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 20.47,
+              "tax": 1.78
+            },
+            {
+              "type": "CHILD",
+              "price": 17.18,
+              "tax": 1.49
+            },
+            {
+              "type": "SENIOR",
+              "price": 18.82,
+              "tax": 1.63
             }
           ]
         },
@@ -6360,7 +6401,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-17/vestaviahills/all/148965092",
           "sold_out": false,
-          "almost_sold_out": true,
+          "almost_sold_out": false,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -7003,7 +7044,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-18/summit/all/149342497",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -8556,7 +8597,7 @@
           "premium_format": "Dolby Cinema at AMC",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-18/vestaviahills/all/149542503",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -8979,8 +9020,8 @@
           "screen_width_ft": 33.3,
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-18/pattoncreek/all/149348174",
-          "sold_out": false,
-          "almost_sold_out": false,
+          "sold_out": true,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -9021,7 +9062,7 @@
           "premium_format": "RealD 3D",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-18/summit/all/146161747",
           "sold_out": false,
-          "almost_sold_out": true,
+          "almost_sold_out": false,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -9529,7 +9570,7 @@
           "premium_format": "RealD 3D",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-18/summit/all/149342432",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -10286,7 +10327,7 @@
           "premium_format": "PRIME 3D at AMC",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-18/vestaviahills/all/149542661",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -10886,7 +10927,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-19/summit/all/147975097",
           "sold_out": false,
-          "almost_sold_out": true,
+          "almost_sold_out": false,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -11013,7 +11054,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-19/summit/all/149342493",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -11856,7 +11897,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-19/vestaviahills/all/149282002",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -12612,7 +12653,7 @@
           "premium_format": "Dolby Cinema at AMC",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-19/vestaviahills/all/149542508",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -66819,46 +66860,6 @@
           "source": "AMC",
           "theater_id": 4103,
           "theater": "AMC Patton Creek 15",
-          "showtime_id": 149575285,
-          "datetime": "2026-12-17T22:30:00",
-          "datetime_utc": "2026-12-18T04:30:00Z",
-          "auditorium": 13,
-          "screen_width_ft": 29.8,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-17/pattoncreek/all/149575285",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [
-            "Closed Caption",
-            "Audio Description",
-            "Reserved Seating"
-          ],
-          "ticket_prices": [
-            {
-              "type": "ADULT",
-              "price": 15.54,
-              "tax": 1.35
-            },
-            {
-              "type": "CHILD",
-              "price": 12.25,
-              "tax": 1.06
-            },
-            {
-              "type": "SENIOR",
-              "price": 13.9,
-              "tax": 1.21
-            }
-          ]
-        },
-        {
-          "source": "AMC",
-          "theater_id": 4103,
-          "theater": "AMC Patton Creek 15",
           "showtime_id": 149575271,
           "datetime": "2026-12-18T09:00:00",
           "datetime_utc": "2026-12-18T15:00:00Z",
@@ -76602,48 +76603,6 @@
               "type": "SENIOR",
               "price": 13.9,
               "tax": 1.21
-            }
-          ]
-        },
-        {
-          "source": "AMC",
-          "theater_id": 4101,
-          "theater": "AMC Summit 16",
-          "showtime_id": 148939016,
-          "datetime": "2026-12-16T21:25:00",
-          "datetime_utc": "2026-12-17T03:25:00Z",
-          "auditorium": 3,
-          "screen_width_ft": 20.0,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-16/summit/all/148939016",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [
-            "AMC Artisan Films",
-            "Closed Caption",
-            "Audio Description",
-            "AMC Signature Recliners",
-            "Reserved Seating"
-          ],
-          "ticket_prices": [
-            {
-              "type": "ADULT",
-              "price": 16.38,
-              "tax": 1.49
-            },
-            {
-              "type": "CHILD",
-              "price": 13.08,
-              "tax": 1.19
-            },
-            {
-              "type": "SENIOR",
-              "price": 14.73,
-              "tax": 1.34
             }
           ]
         }
@@ -95163,26 +95122,6 @@
           "source": "Sidewalk",
           "theater_id": 0,
           "theater": "Sidewalk Film Center + Cinema",
-          "showtime_id": "yiFQ1iyiqI",
-          "datetime": "2026-12-18T16:15:00",
-          "datetime_utc": "2026-12-18T22:15:00Z",
-          "auditorium": null,
-          "screen_width_ft": 26.25,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.sidewalkfest.com/events/TheMuppetChristmasCarol",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [],
-          "ticket_prices": []
-        },
-        {
-          "source": "Sidewalk",
-          "theater_id": 0,
-          "theater": "Sidewalk Film Center + Cinema",
           "showtime_id": "rdtYkmwxQr",
           "datetime": "2026-12-19T10:30:00",
           "datetime_utc": "2026-12-19T16:30:00Z",
@@ -95203,109 +95142,9 @@
           "source": "Sidewalk",
           "theater_id": 0,
           "theater": "Sidewalk Film Center + Cinema",
-          "showtime_id": "VLyOrgiXNI",
-          "datetime": "2026-12-19T17:45:00",
-          "datetime_utc": "2026-12-19T23:45:00Z",
-          "auditorium": null,
-          "screen_width_ft": 26.25,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.sidewalkfest.com/events/TheMuppetChristmasCarol",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [],
-          "ticket_prices": []
-        },
-        {
-          "source": "Sidewalk",
-          "theater_id": 0,
-          "theater": "Sidewalk Film Center + Cinema",
           "showtime_id": "1igew1N8Ot",
           "datetime": "2026-12-20T10:30:00",
           "datetime_utc": "2026-12-20T16:30:00Z",
-          "auditorium": null,
-          "screen_width_ft": 26.25,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.sidewalkfest.com/events/TheMuppetChristmasCarol",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [],
-          "ticket_prices": []
-        },
-        {
-          "source": "Sidewalk",
-          "theater_id": 0,
-          "theater": "Sidewalk Film Center + Cinema",
-          "showtime_id": "kHDfZ458Rc",
-          "datetime": "2026-12-20T16:15:00",
-          "datetime_utc": "2026-12-20T22:15:00Z",
-          "auditorium": null,
-          "screen_width_ft": 26.25,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.sidewalkfest.com/events/TheMuppetChristmasCarol",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [],
-          "ticket_prices": []
-        },
-        {
-          "source": "Sidewalk",
-          "theater_id": 0,
-          "theater": "Sidewalk Film Center + Cinema",
-          "showtime_id": "R6f8TfMlFa",
-          "datetime": "2026-12-21T14:00:00",
-          "datetime_utc": "2026-12-21T20:00:00Z",
-          "auditorium": null,
-          "screen_width_ft": 26.25,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.sidewalkfest.com/events/TheMuppetChristmasCarol",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [],
-          "ticket_prices": []
-        },
-        {
-          "source": "Sidewalk",
-          "theater_id": 0,
-          "theater": "Sidewalk Film Center + Cinema",
-          "showtime_id": "i2nb735IKt",
-          "datetime": "2026-12-22T16:15:00",
-          "datetime_utc": "2026-12-22T22:15:00Z",
-          "auditorium": null,
-          "screen_width_ft": 26.25,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.sidewalkfest.com/events/TheMuppetChristmasCarol",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [],
-          "ticket_prices": []
-        },
-        {
-          "source": "Sidewalk",
-          "theater_id": 0,
-          "theater": "Sidewalk Film Center + Cinema",
-          "showtime_id": "3jVTOTjM6f",
-          "datetime": "2026-12-23T19:15:00",
-          "datetime_utc": "2026-12-24T01:15:00Z",
           "auditorium": null,
           "screen_width_ft": 26.25,
           "premium_format": "Standard",
@@ -107418,6 +107257,46 @@
           ]
         },
         {
+          "source": "Sidewalk",
+          "theater_id": 0,
+          "theater": "Sidewalk Film Center + Cinema",
+          "showtime_id": "KyroDhdIH0",
+          "datetime": "2026-12-25T14:00:00",
+          "datetime_utc": "2026-12-25T20:00:00Z",
+          "auditorium": null,
+          "screen_width_ft": 26.25,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.sidewalkfest.com/events/TheDebut",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [],
+          "ticket_prices": []
+        },
+        {
+          "source": "Sidewalk",
+          "theater_id": 0,
+          "theater": "Sidewalk Film Center + Cinema",
+          "showtime_id": "8GfXun0rH0",
+          "datetime": "2026-12-25T16:30:00",
+          "datetime_utc": "2026-12-25T22:30:00Z",
+          "auditorium": null,
+          "screen_width_ft": 26.25,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.sidewalkfest.com/events/TheDebut",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [],
+          "ticket_prices": []
+        },
+        {
           "source": "AMC",
           "theater_id": 4101,
           "theater": "AMC Summit 16",
@@ -107458,6 +107337,26 @@
               "tax": 1.34
             }
           ]
+        },
+        {
+          "source": "Sidewalk",
+          "theater_id": 0,
+          "theater": "Sidewalk Film Center + Cinema",
+          "showtime_id": "AAVtLCX4W9",
+          "datetime": "2026-12-25T19:00:00",
+          "datetime_utc": "2026-12-26T01:00:00Z",
+          "auditorium": null,
+          "screen_width_ft": 26.25,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.sidewalkfest.com/events/TheDebut",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [],
+          "ticket_prices": []
         },
         {
           "source": "AMC",
@@ -107544,6 +107443,26 @@
           ]
         },
         {
+          "source": "Sidewalk",
+          "theater_id": 0,
+          "theater": "Sidewalk Film Center + Cinema",
+          "showtime_id": "qKtueuQKNq",
+          "datetime": "2026-12-26T10:00:00",
+          "datetime_utc": "2026-12-26T16:00:00Z",
+          "auditorium": null,
+          "screen_width_ft": 26.25,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.sidewalkfest.com/events/TheDebut",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [],
+          "ticket_prices": []
+        },
+        {
           "source": "AMC",
           "theater_id": 4101,
           "theater": "AMC Summit 16",
@@ -107584,6 +107503,26 @@
               "tax": 1.07
             }
           ]
+        },
+        {
+          "source": "Sidewalk",
+          "theater_id": 0,
+          "theater": "Sidewalk Film Center + Cinema",
+          "showtime_id": "T602S4AJ3M",
+          "datetime": "2026-12-26T12:30:00",
+          "datetime_utc": "2026-12-26T18:30:00Z",
+          "auditorium": null,
+          "screen_width_ft": 26.25,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.sidewalkfest.com/events/TheDebut",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [],
+          "ticket_prices": []
         },
         {
           "source": "AMC",
@@ -107628,6 +107567,26 @@
           ]
         },
         {
+          "source": "Sidewalk",
+          "theater_id": 0,
+          "theater": "Sidewalk Film Center + Cinema",
+          "showtime_id": "R1iKiULXhT",
+          "datetime": "2026-12-26T15:00:00",
+          "datetime_utc": "2026-12-26T21:00:00Z",
+          "auditorium": null,
+          "screen_width_ft": 26.25,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.sidewalkfest.com/events/TheDebut",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [],
+          "ticket_prices": []
+        },
+        {
           "source": "AMC",
           "theater_id": 4101,
           "theater": "AMC Summit 16",
@@ -107668,6 +107627,26 @@
               "tax": 1.34
             }
           ]
+        },
+        {
+          "source": "Sidewalk",
+          "theater_id": 0,
+          "theater": "Sidewalk Film Center + Cinema",
+          "showtime_id": "afCWONocDi",
+          "datetime": "2026-12-26T17:30:00",
+          "datetime_utc": "2026-12-26T23:30:00Z",
+          "auditorium": null,
+          "screen_width_ft": 26.25,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.sidewalkfest.com/events/TheDebut",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [],
+          "ticket_prices": []
         },
         {
           "source": "AMC",
@@ -107712,6 +107691,26 @@
           ]
         },
         {
+          "source": "Sidewalk",
+          "theater_id": 0,
+          "theater": "Sidewalk Film Center + Cinema",
+          "showtime_id": "4PFa6Qnoa1",
+          "datetime": "2026-12-26T20:00:00",
+          "datetime_utc": "2026-12-27T02:00:00Z",
+          "auditorium": null,
+          "screen_width_ft": 26.25,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.sidewalkfest.com/events/TheDebut",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [],
+          "ticket_prices": []
+        },
+        {
           "source": "AMC",
           "theater_id": 4101,
           "theater": "AMC Summit 16",
@@ -107752,6 +107751,46 @@
               "tax": 1.34
             }
           ]
+        },
+        {
+          "source": "Sidewalk",
+          "theater_id": 0,
+          "theater": "Sidewalk Film Center + Cinema",
+          "showtime_id": "bUu4NpAo1P",
+          "datetime": "2026-12-26T22:15:00",
+          "datetime_utc": "2026-12-27T04:15:00Z",
+          "auditorium": null,
+          "screen_width_ft": 26.25,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.sidewalkfest.com/events/TheDebut",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [],
+          "ticket_prices": []
+        },
+        {
+          "source": "Sidewalk",
+          "theater_id": 0,
+          "theater": "Sidewalk Film Center + Cinema",
+          "showtime_id": "EF1Fg2MOf2",
+          "datetime": "2026-12-27T10:00:00",
+          "datetime_utc": "2026-12-27T16:00:00Z",
+          "auditorium": null,
+          "screen_width_ft": 26.25,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.sidewalkfest.com/events/TheDebut",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [],
+          "ticket_prices": []
         },
         {
           "source": "AMC",
@@ -107796,6 +107835,26 @@
           ]
         },
         {
+          "source": "Sidewalk",
+          "theater_id": 0,
+          "theater": "Sidewalk Film Center + Cinema",
+          "showtime_id": "wjbFRaoCNG",
+          "datetime": "2026-12-27T12:30:00",
+          "datetime_utc": "2026-12-27T18:30:00Z",
+          "auditorium": null,
+          "screen_width_ft": 26.25,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.sidewalkfest.com/events/TheDebut",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [],
+          "ticket_prices": []
+        },
+        {
           "source": "AMC",
           "theater_id": 4101,
           "theater": "AMC Summit 16",
@@ -107836,6 +107895,26 @@
               "tax": 1.07
             }
           ]
+        },
+        {
+          "source": "Sidewalk",
+          "theater_id": 0,
+          "theater": "Sidewalk Film Center + Cinema",
+          "showtime_id": "lQDi7t2xje",
+          "datetime": "2026-12-27T15:00:00",
+          "datetime_utc": "2026-12-27T21:00:00Z",
+          "auditorium": null,
+          "screen_width_ft": 26.25,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.sidewalkfest.com/events/TheDebut",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [],
+          "ticket_prices": []
         },
         {
           "source": "AMC",
@@ -107880,6 +107959,26 @@
           ]
         },
         {
+          "source": "Sidewalk",
+          "theater_id": 0,
+          "theater": "Sidewalk Film Center + Cinema",
+          "showtime_id": "g2SgXjdM4j",
+          "datetime": "2026-12-27T17:30:00",
+          "datetime_utc": "2026-12-27T23:30:00Z",
+          "auditorium": null,
+          "screen_width_ft": 26.25,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.sidewalkfest.com/events/TheDebut",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [],
+          "ticket_prices": []
+        },
+        {
           "source": "AMC",
           "theater_id": 4101,
           "theater": "AMC Summit 16",
@@ -107920,6 +108019,26 @@
               "tax": 1.34
             }
           ]
+        },
+        {
+          "source": "Sidewalk",
+          "theater_id": 0,
+          "theater": "Sidewalk Film Center + Cinema",
+          "showtime_id": "nLU9OSLNoO",
+          "datetime": "2026-12-27T20:00:00",
+          "datetime_utc": "2026-12-28T02:00:00Z",
+          "auditorium": null,
+          "screen_width_ft": 26.25,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.sidewalkfest.com/events/TheDebut",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [],
+          "ticket_prices": []
         },
         {
           "source": "AMC",
@@ -108048,6 +108167,46 @@
           ]
         },
         {
+          "source": "Sidewalk",
+          "theater_id": 0,
+          "theater": "Sidewalk Film Center + Cinema",
+          "showtime_id": "0vcMkPpuyK",
+          "datetime": "2026-12-28T14:00:00",
+          "datetime_utc": "2026-12-28T20:00:00Z",
+          "auditorium": null,
+          "screen_width_ft": 26.25,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.sidewalkfest.com/events/TheDebut",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [],
+          "ticket_prices": []
+        },
+        {
+          "source": "Sidewalk",
+          "theater_id": 0,
+          "theater": "Sidewalk Film Center + Cinema",
+          "showtime_id": "3VCGHxBaKH",
+          "datetime": "2026-12-28T16:30:00",
+          "datetime_utc": "2026-12-28T22:30:00Z",
+          "auditorium": null,
+          "screen_width_ft": 26.25,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.sidewalkfest.com/events/TheDebut",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [],
+          "ticket_prices": []
+        },
+        {
           "source": "AMC",
           "theater_id": 4101,
           "theater": "AMC Summit 16",
@@ -108088,6 +108247,26 @@
               "tax": 1.34
             }
           ]
+        },
+        {
+          "source": "Sidewalk",
+          "theater_id": 0,
+          "theater": "Sidewalk Film Center + Cinema",
+          "showtime_id": "ZKVdaRJIMq",
+          "datetime": "2026-12-28T19:00:00",
+          "datetime_utc": "2026-12-29T01:00:00Z",
+          "auditorium": null,
+          "screen_width_ft": 26.25,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.sidewalkfest.com/events/TheDebut",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [],
+          "ticket_prices": []
         },
         {
           "source": "AMC",
@@ -108258,6 +108437,46 @@
           ]
         },
         {
+          "source": "Sidewalk",
+          "theater_id": 0,
+          "theater": "Sidewalk Film Center + Cinema",
+          "showtime_id": "ikXoFLQrXA",
+          "datetime": "2026-12-29T14:00:00",
+          "datetime_utc": "2026-12-29T20:00:00Z",
+          "auditorium": null,
+          "screen_width_ft": 26.25,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.sidewalkfest.com/events/TheDebut",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [],
+          "ticket_prices": []
+        },
+        {
+          "source": "Sidewalk",
+          "theater_id": 0,
+          "theater": "Sidewalk Film Center + Cinema",
+          "showtime_id": "dlsa1Ry2PB",
+          "datetime": "2026-12-29T16:30:00",
+          "datetime_utc": "2026-12-29T22:30:00Z",
+          "auditorium": null,
+          "screen_width_ft": 26.25,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.sidewalkfest.com/events/TheDebut",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [],
+          "ticket_prices": []
+        },
+        {
           "source": "AMC",
           "theater_id": 4101,
           "theater": "AMC Summit 16",
@@ -108298,6 +108517,26 @@
               "tax": 1.34
             }
           ]
+        },
+        {
+          "source": "Sidewalk",
+          "theater_id": 0,
+          "theater": "Sidewalk Film Center + Cinema",
+          "showtime_id": "4h08p3TrMW",
+          "datetime": "2026-12-29T19:00:00",
+          "datetime_utc": "2026-12-30T01:00:00Z",
+          "auditorium": null,
+          "screen_width_ft": 26.25,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.sidewalkfest.com/events/TheDebut",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [],
+          "ticket_prices": []
         },
         {
           "source": "AMC",
@@ -108468,6 +108707,46 @@
           ]
         },
         {
+          "source": "Sidewalk",
+          "theater_id": 0,
+          "theater": "Sidewalk Film Center + Cinema",
+          "showtime_id": "ETYxi3jc2k",
+          "datetime": "2026-12-30T14:00:00",
+          "datetime_utc": "2026-12-30T20:00:00Z",
+          "auditorium": null,
+          "screen_width_ft": 26.25,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.sidewalkfest.com/events/TheDebut",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [],
+          "ticket_prices": []
+        },
+        {
+          "source": "Sidewalk",
+          "theater_id": 0,
+          "theater": "Sidewalk Film Center + Cinema",
+          "showtime_id": "WkQccXEEeL",
+          "datetime": "2026-12-30T16:30:00",
+          "datetime_utc": "2026-12-30T22:30:00Z",
+          "auditorium": null,
+          "screen_width_ft": 26.25,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.sidewalkfest.com/events/TheDebut",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [],
+          "ticket_prices": []
+        },
+        {
           "source": "AMC",
           "theater_id": 4101,
           "theater": "AMC Summit 16",
@@ -108508,6 +108787,26 @@
               "tax": 1.34
             }
           ]
+        },
+        {
+          "source": "Sidewalk",
+          "theater_id": 0,
+          "theater": "Sidewalk Film Center + Cinema",
+          "showtime_id": "Hyh7ioJ2cQ",
+          "datetime": "2026-12-30T19:00:00",
+          "datetime_utc": "2026-12-31T01:00:00Z",
+          "auditorium": null,
+          "screen_width_ft": 26.25,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.sidewalkfest.com/events/TheDebut",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [],
+          "ticket_prices": []
         },
         {
           "source": "AMC",
@@ -108971,6 +109270,26 @@
           ]
         },
         {
+          "source": "Sidewalk",
+          "theater_id": 0,
+          "theater": "Sidewalk Film Center + Cinema",
+          "showtime_id": "JOaj5AmGn4",
+          "datetime": "2027-01-02T10:00:00",
+          "datetime_utc": "2027-01-02T16:00:00Z",
+          "auditorium": null,
+          "screen_width_ft": 26.25,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.sidewalkfest.com/events/TheDebut",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [],
+          "ticket_prices": []
+        },
+        {
           "source": "AMC",
           "theater_id": 4101,
           "theater": "AMC Summit 16",
@@ -109011,6 +109330,26 @@
               "tax": 1.07
             }
           ]
+        },
+        {
+          "source": "Sidewalk",
+          "theater_id": 0,
+          "theater": "Sidewalk Film Center + Cinema",
+          "showtime_id": "DmAfCYcZW6",
+          "datetime": "2027-01-02T12:30:00",
+          "datetime_utc": "2027-01-02T18:30:00Z",
+          "auditorium": null,
+          "screen_width_ft": 26.25,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.sidewalkfest.com/events/TheDebut",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [],
+          "ticket_prices": []
         },
         {
           "source": "AMC",
@@ -109055,6 +109394,26 @@
           ]
         },
         {
+          "source": "Sidewalk",
+          "theater_id": 0,
+          "theater": "Sidewalk Film Center + Cinema",
+          "showtime_id": "c5WfCIuF3C",
+          "datetime": "2027-01-02T15:00:00",
+          "datetime_utc": "2027-01-02T21:00:00Z",
+          "auditorium": null,
+          "screen_width_ft": 26.25,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.sidewalkfest.com/events/TheDebut",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [],
+          "ticket_prices": []
+        },
+        {
           "source": "AMC",
           "theater_id": 4101,
           "theater": "AMC Summit 16",
@@ -109095,6 +109454,26 @@
               "tax": 1.34
             }
           ]
+        },
+        {
+          "source": "Sidewalk",
+          "theater_id": 0,
+          "theater": "Sidewalk Film Center + Cinema",
+          "showtime_id": "P7EndyrLxX",
+          "datetime": "2027-01-02T17:30:00",
+          "datetime_utc": "2027-01-02T23:30:00Z",
+          "auditorium": null,
+          "screen_width_ft": 26.25,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.sidewalkfest.com/events/TheDebut",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [],
+          "ticket_prices": []
         },
         {
           "source": "AMC",
@@ -109139,6 +109518,26 @@
           ]
         },
         {
+          "source": "Sidewalk",
+          "theater_id": 0,
+          "theater": "Sidewalk Film Center + Cinema",
+          "showtime_id": "bS3abXtZj7",
+          "datetime": "2027-01-02T20:00:00",
+          "datetime_utc": "2027-01-03T02:00:00Z",
+          "auditorium": null,
+          "screen_width_ft": 26.25,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.sidewalkfest.com/events/TheDebut",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [],
+          "ticket_prices": []
+        },
+        {
           "source": "AMC",
           "theater_id": 4101,
           "theater": "AMC Summit 16",
@@ -109179,6 +109578,26 @@
               "tax": 1.34
             }
           ]
+        },
+        {
+          "source": "Sidewalk",
+          "theater_id": 0,
+          "theater": "Sidewalk Film Center + Cinema",
+          "showtime_id": "VulZ9SABNx",
+          "datetime": "2027-01-03T10:00:00",
+          "datetime_utc": "2027-01-03T16:00:00Z",
+          "auditorium": null,
+          "screen_width_ft": 26.25,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.sidewalkfest.com/events/TheDebut",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [],
+          "ticket_prices": []
         },
         {
           "source": "AMC",
@@ -109223,6 +109642,26 @@
           ]
         },
         {
+          "source": "Sidewalk",
+          "theater_id": 0,
+          "theater": "Sidewalk Film Center + Cinema",
+          "showtime_id": "l5ncTX2gLr",
+          "datetime": "2027-01-03T12:30:00",
+          "datetime_utc": "2027-01-03T18:30:00Z",
+          "auditorium": null,
+          "screen_width_ft": 26.25,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.sidewalkfest.com/events/TheDebut",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [],
+          "ticket_prices": []
+        },
+        {
           "source": "AMC",
           "theater_id": 4101,
           "theater": "AMC Summit 16",
@@ -109263,6 +109702,26 @@
               "tax": 1.07
             }
           ]
+        },
+        {
+          "source": "Sidewalk",
+          "theater_id": 0,
+          "theater": "Sidewalk Film Center + Cinema",
+          "showtime_id": "m1QbaEUbU6",
+          "datetime": "2027-01-03T15:00:00",
+          "datetime_utc": "2027-01-03T21:00:00Z",
+          "auditorium": null,
+          "screen_width_ft": 26.25,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.sidewalkfest.com/events/TheDebut",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [],
+          "ticket_prices": []
         },
         {
           "source": "AMC",
@@ -109307,6 +109766,26 @@
           ]
         },
         {
+          "source": "Sidewalk",
+          "theater_id": 0,
+          "theater": "Sidewalk Film Center + Cinema",
+          "showtime_id": "giPIYFFjJX",
+          "datetime": "2027-01-03T17:30:00",
+          "datetime_utc": "2027-01-03T23:30:00Z",
+          "auditorium": null,
+          "screen_width_ft": 26.25,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.sidewalkfest.com/events/TheDebut",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [],
+          "ticket_prices": []
+        },
+        {
           "source": "AMC",
           "theater_id": 4101,
           "theater": "AMC Summit 16",
@@ -109347,6 +109826,26 @@
               "tax": 1.34
             }
           ]
+        },
+        {
+          "source": "Sidewalk",
+          "theater_id": 0,
+          "theater": "Sidewalk Film Center + Cinema",
+          "showtime_id": "M606hEyEBv",
+          "datetime": "2027-01-03T20:00:00",
+          "datetime_utc": "2027-01-04T02:00:00Z",
+          "auditorium": null,
+          "screen_width_ft": 26.25,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.sidewalkfest.com/events/TheDebut",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [],
+          "ticket_prices": []
         },
         {
           "source": "AMC",
@@ -109769,6 +110268,26 @@
           ]
         },
         {
+          "source": "Sidewalk",
+          "theater_id": 0,
+          "theater": "Sidewalk Film Center + Cinema",
+          "showtime_id": "xJGeWPZBiH",
+          "datetime": "2027-01-06T14:30:00",
+          "datetime_utc": "2027-01-06T20:30:00Z",
+          "auditorium": null,
+          "screen_width_ft": 26.25,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.sidewalkfest.com/events/TheDebut",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [],
+          "ticket_prices": []
+        },
+        {
           "source": "AMC",
           "theater_id": 4101,
           "theater": "AMC Summit 16",
@@ -109809,6 +110328,26 @@
               "tax": 1.34
             }
           ]
+        },
+        {
+          "source": "Sidewalk",
+          "theater_id": 0,
+          "theater": "Sidewalk Film Center + Cinema",
+          "showtime_id": "5O0m4Udl6t",
+          "datetime": "2027-01-06T17:00:00",
+          "datetime_utc": "2027-01-06T23:00:00Z",
+          "auditorium": null,
+          "screen_width_ft": 26.25,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.sidewalkfest.com/events/TheDebut",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [],
+          "ticket_prices": []
         },
         {
           "source": "AMC",
@@ -109853,6 +110392,26 @@
           ]
         },
         {
+          "source": "Sidewalk",
+          "theater_id": 0,
+          "theater": "Sidewalk Film Center + Cinema",
+          "showtime_id": "X2WuRKtQZS",
+          "datetime": "2027-01-06T19:45:00",
+          "datetime_utc": "2027-01-07T01:45:00Z",
+          "auditorium": null,
+          "screen_width_ft": 26.25,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.sidewalkfest.com/events/TheDebut",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [],
+          "ticket_prices": []
+        },
+        {
           "source": "AMC",
           "theater_id": 4101,
           "theater": "AMC Summit 16",
@@ -109893,6 +110452,86 @@
               "tax": 1.34
             }
           ]
+        },
+        {
+          "source": "Sidewalk",
+          "theater_id": 0,
+          "theater": "Sidewalk Film Center + Cinema",
+          "showtime_id": "CMC3eS8kFX",
+          "datetime": "2027-01-07T14:30:00",
+          "datetime_utc": "2027-01-07T20:30:00Z",
+          "auditorium": null,
+          "screen_width_ft": 26.25,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.sidewalkfest.com/events/TheDebut",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [],
+          "ticket_prices": []
+        },
+        {
+          "source": "Sidewalk",
+          "theater_id": 0,
+          "theater": "Sidewalk Film Center + Cinema",
+          "showtime_id": "iXvRmy0LSb",
+          "datetime": "2027-01-07T17:00:00",
+          "datetime_utc": "2027-01-07T23:00:00Z",
+          "auditorium": null,
+          "screen_width_ft": 26.25,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.sidewalkfest.com/events/TheDebut",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [],
+          "ticket_prices": []
+        },
+        {
+          "source": "Sidewalk",
+          "theater_id": 0,
+          "theater": "Sidewalk Film Center + Cinema",
+          "showtime_id": "EKLkVkeY7S",
+          "datetime": "2027-01-07T19:45:00",
+          "datetime_utc": "2027-01-08T01:45:00Z",
+          "auditorium": null,
+          "screen_width_ft": 26.25,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.sidewalkfest.com/events/TheDebut",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [],
+          "ticket_prices": []
+        },
+        {
+          "source": "Sidewalk",
+          "theater_id": 0,
+          "theater": "Sidewalk Film Center + Cinema",
+          "showtime_id": "RTSYspNfLT",
+          "datetime": "2027-01-07T22:15:00",
+          "datetime_utc": "2027-01-08T04:15:00Z",
+          "auditorium": null,
+          "screen_width_ft": 26.25,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.sidewalkfest.com/events/TheDebut",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [],
+          "ticket_prices": []
         }
       ]
     },
@@ -110656,6 +111295,47 @@
           "source": "AMC",
           "theater_id": 4101,
           "theater": "AMC Summit 16",
+          "showtime_id": 149706219,
+          "datetime": "2026-12-16T21:20:00",
+          "datetime_utc": "2026-12-17T03:20:00Z",
+          "auditorium": 3,
+          "screen_width_ft": 20.0,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-16/summit/all/149706219",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "AMC Signature Recliners",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 18.03,
+              "tax": 1.64
+            },
+            {
+              "type": "CHILD",
+              "price": 14.73,
+              "tax": 1.34
+            },
+            {
+              "type": "SENIOR",
+              "price": 16.38,
+              "tax": 1.49
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4101,
+          "theater": "AMC Summit 16",
           "showtime_id": 149469461,
           "datetime": "2026-12-16T21:45:00",
           "datetime_utc": "2026-12-17T03:45:00Z",
@@ -111112,8 +111792,8 @@
           "showtime_id": 149526832,
           "datetime": "2026-12-17T22:30:00",
           "datetime_utc": "2026-12-18T04:30:00Z",
-          "auditorium": 12,
-          "screen_width_ft": 35.0,
+          "auditorium": 13,
+          "screen_width_ft": 29.8,
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-17/pattoncreek/all/149526832",
           "sold_out": false,

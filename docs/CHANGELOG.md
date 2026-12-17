@@ -1,3 +1,63 @@
+## 2026-12-16 07:58 PM CST
+
+**Showtime changes:**
+- Ink
+  - − AMC Summit 16 @ 2026-12-16T21:25:00 (Standard)
+- Ebenezer
+  - − AMC Patton Creek 15 @ 2026-12-17T22:30:00 (Standard)
+- Avengers: Doomsday
+  - + AMC Patton Creek 15 @ 2026-12-17T22:30:00 (Standard)
+- The Debut
+  - + Sidewalk Film Center + Cinema @ 2026-12-25T14:00:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-25T16:30:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-25T19:00:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-26T10:00:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-26T12:30:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-26T15:00:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-26T17:30:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-26T20:00:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-26T22:15:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-27T10:00:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-27T12:30:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-27T15:00:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-27T17:30:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-27T20:00:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-28T14:00:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-28T16:30:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-28T19:00:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-29T14:00:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-29T16:30:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-29T19:00:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-30T14:00:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-30T16:30:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2026-12-30T19:00:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2027-01-02T10:00:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2027-01-02T12:30:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2027-01-02T15:00:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2027-01-02T17:30:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2027-01-02T20:00:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2027-01-03T10:00:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2027-01-03T12:30:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2027-01-03T15:00:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2027-01-03T17:30:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2027-01-03T20:00:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2027-01-06T14:30:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2027-01-06T17:00:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2027-01-06T19:45:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2027-01-07T14:30:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2027-01-07T17:00:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2027-01-07T19:45:00 (Standard)
+  - + Sidewalk Film Center + Cinema @ 2027-01-07T22:15:00 (Standard)
+- Pajama Party: The Muppet Christmas Carol (1992)
+  - − Sidewalk Film Center + Cinema @ 2026-12-18T16:15:00 (Standard)
+  - − Sidewalk Film Center + Cinema @ 2026-12-19T17:45:00 (Standard)
+  - − Sidewalk Film Center + Cinema @ 2026-12-20T16:15:00 (Standard)
+  - − Sidewalk Film Center + Cinema @ 2026-12-21T14:00:00 (Standard)
+  - − Sidewalk Film Center + Cinema @ 2026-12-22T16:15:00 (Standard)
+  - − Sidewalk Film Center + Cinema @ 2026-12-23T19:15:00 (Standard)
+- The Hunger Games: Sunrise on the Reaping
+  - + AMC Summit 16 @ 2026-12-16T21:20:00 (Standard)
+
 ## 2026-12-16 01:43 PM CST
 
 **Movies added:**
