@@ -1,3 +1,12 @@
+## 2026-12-17 02:06 PM CST
+
+**Movies added:**
+- Look Back
+
+**Showtime changes:**
+- Muppet Holiday Series: The Great Muppet Caper (1981)
+  - − Sidewalk Film Center + Cinema @ 2026-12-16T21:15:00 (Standard)
+
 ## 2026-12-17 04:40 AM CST
 
 **Movies removed:**
