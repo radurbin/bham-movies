@@ -1,21 +1,5 @@
 [
   {
-    "date": "2026-11-05 03:39 PM CST",
-    "movies_added": [
-      "Elsinore",
-      "Focker In-Law",
-      "The Hunger Games: Sunrise on the Reaping Early Access",
-      "The Hunger Games: Sunrise on the Reaping: Sensory Friendly Screening",
-      "The Hunger Games: Sunrise on the Reaping"
-    ],
-    "movies_removed": [
-      "Hunger Games: Sunrise on the Reaping Early Access",
-      "Hunger Games: Sunrise on the Reaping: Sensory Friendly Screening",
-      "Hunger Games: Sunrise on the Reaping"
-    ],
-    "showtime_changes": []
-  },
-  {
     "date": "2026-11-05 07:53 PM CST",
     "movies_added": [],
     "movies_removed": [],
@@ -69700,6 +69684,63 @@
           {
             "theater": "Sidewalk Film Center + Cinema",
             "datetime": "2026-12-16T21:15:00",
+            "format": "Standard"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17 07:03 PM CST",
+    "movies_added": [],
+    "movies_removed": [],
+    "showtime_changes": [
+      {
+        "title": "Minotaur",
+        "added": [],
+        "removed": [
+          {
+            "theater": "Sidewalk Film Center + Cinema",
+            "datetime": "2026-12-22T21:30:00",
+            "format": "Standard"
+          }
+        ]
+      },
+      {
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "added": [
+          {
+            "theater": "AMC Patton Creek 15",
+            "datetime": "2026-12-19T22:00:00",
+            "format": "Standard"
+          }
+        ],
+        "removed": []
+      },
+      {
+        "title": "Avengers: Doomsday",
+        "added": [
+          {
+            "theater": "AMC Vestavia Hills 10",
+            "datetime": "2026-12-18T01:00:00",
+            "format": "PRIME 3D at AMC"
+          }
+        ],
+        "removed": [
+          {
+            "theater": "AMC Patton Creek 15",
+            "datetime": "2026-12-19T22:15:00",
+            "format": "Standard"
+          }
+        ]
+      },
+      {
+        "title": "Elsinore",
+        "added": [],
+        "removed": [
+          {
+            "theater": "Sidewalk Film Center + Cinema",
+            "datetime": "2026-12-22T21:45:00",
             "format": "Standard"
           }
         ]

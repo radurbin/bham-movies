@@ -1,3 +1,16 @@
+## 2026-12-17 07:03 PM CST
+
+**Showtime changes:**
+- Minotaur
+  - − Sidewalk Film Center + Cinema @ 2026-12-22T21:30:00 (Standard)
+- The Hunger Games: Sunrise on the Reaping
+  - + AMC Patton Creek 15 @ 2026-12-19T22:00:00 (Standard)
+- Avengers: Doomsday
+  - + AMC Vestavia Hills 10 @ 2026-12-18T01:00:00 (PRIME 3D at AMC)
+  - − AMC Patton Creek 15 @ 2026-12-19T22:15:00 (Standard)
+- Elsinore
+  - − Sidewalk Film Center + Cinema @ 2026-12-22T21:45:00 (Standard)
+
 ## 2026-12-17 02:06 PM CST
 
 **Movies added:**

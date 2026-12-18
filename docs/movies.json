@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "generated_at": "2026-12-17T14:06:35.512133-06:00",
+    "generated_at": "2026-12-17T19:03:58.985668-06:00",
     "movie_count": 47,
-    "showtime_count": 2997,
+    "showtime_count": 2996,
     "theaters": {
       "AMC Summit 16": 1069,
       "AMC Patton Creek 15": 1101,
-      "AMC Vestavia Hills 10": 696,
-      "Sidewalk Film Center + Cinema": 131
+      "AMC Vestavia Hills 10": 697,
+      "Sidewalk Film Center + Cinema": 129
     }
   },
   "movies": [
@@ -3447,7 +3447,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-17/pattoncreek/all/149354916",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -3869,7 +3869,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-17/pattoncreek/all/148232211",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -3952,7 +3952,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-17/vestaviahills/all/149667139",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -4372,7 +4372,7 @@
           "premium_format": "RealD 3D",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-17/summit/all/148966452",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -4587,7 +4587,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-17/pattoncreek/all/145963158",
           "sold_out": true,
-          "almost_sold_out": true,
+          "almost_sold_out": false,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -5687,7 +5687,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-17/pattoncreek/all/148232206",
           "sold_out": true,
-          "almost_sold_out": true,
+          "almost_sold_out": false,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -5854,7 +5854,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-17/vestaviahills/all/149667140",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -6647,6 +6647,51 @@
               "type": "SENIOR",
               "price": 25.18,
               "tax": 2.29
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4105,
+          "theater": "AMC Vestavia Hills 10",
+          "showtime_id": 149720632,
+          "datetime": "2026-12-18T01:00:00",
+          "datetime_utc": "2026-12-18T07:00:00Z",
+          "auditorium": 10,
+          "screen_width_ft": 43.5,
+          "premium_format": "PRIME 3D at AMC",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-18/vestaviahills/all/149720632",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Dine-In Delivery to Seat",
+            "Pay with Disney Rewards Redemption Card",
+            "Heated AMC Signature Recliners",
+            "Infinity Vision",
+            "PRIME 3D at AMC",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 27.38,
+              "tax": 2.49
+            },
+            {
+              "type": "CHILD",
+              "price": 24.08,
+              "tax": 2.19
+            },
+            {
+              "type": "SENIOR",
+              "price": 25.73,
+              "tax": 2.34
             }
           ]
         },
@@ -8602,7 +8647,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-18/pattoncreek/all/149348187",
           "sold_out": true,
-          "almost_sold_out": true,
+          "almost_sold_out": false,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -8980,7 +9025,7 @@
           "premium_format": "RealD 3D",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-18/summit/all/146161747",
           "sold_out": false,
-          "almost_sold_out": true,
+          "almost_sold_out": false,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -10586,7 +10631,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-18/summit/all/149648757",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -14206,46 +14251,6 @@
         },
         {
           "source": "AMC",
-          "theater_id": 4103,
-          "theater": "AMC Patton Creek 15",
-          "showtime_id": 149575281,
-          "datetime": "2026-12-19T22:15:00",
-          "datetime_utc": "2026-12-20T04:15:00Z",
-          "auditorium": 12,
-          "screen_width_ft": 35.0,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-19/pattoncreek/all/149575281",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [
-            "Pay with Disney Rewards Redemption Card",
-            "English Spoken with Spanish Subtitles",
-            "Reserved Seating"
-          ],
-          "ticket_prices": [
-            {
-              "type": "ADULT",
-              "price": 20.47,
-              "tax": 1.78
-            },
-            {
-              "type": "CHILD",
-              "price": 17.18,
-              "tax": 1.49
-            },
-            {
-              "type": "SENIOR",
-              "price": 18.82,
-              "tax": 1.63
-            }
-          ]
-        },
-        {
-          "source": "AMC",
           "theater_id": 4105,
           "theater": "AMC Vestavia Hills 10",
           "showtime_id": 146138942,
@@ -15782,7 +15787,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-20/summit/all/147975082",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -67916,26 +67921,6 @@
           "source": "Sidewalk",
           "theater_id": 0,
           "theater": "Sidewalk Film Center + Cinema",
-          "showtime_id": "8hRQfkZBR1",
-          "datetime": "2026-12-22T21:45:00",
-          "datetime_utc": "2026-12-23T03:45:00Z",
-          "auditorium": null,
-          "screen_width_ft": 26.25,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.sidewalkfest.com/events/Elsinore",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [],
-          "ticket_prices": []
-        },
-        {
-          "source": "Sidewalk",
-          "theater_id": 0,
-          "theater": "Sidewalk Film Center + Cinema",
           "showtime_id": "h3Nxu9cAhc",
           "datetime": "2026-12-23T14:15:00",
           "datetime_utc": "2026-12-23T20:15:00Z",
@@ -75071,7 +75056,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/vestaviahills/all/149108262",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -84356,26 +84341,6 @@
           "showtime_id": "SjEcFJErdi",
           "datetime": "2026-12-21T21:15:00",
           "datetime_utc": "2026-12-22T03:15:00Z",
-          "auditorium": null,
-          "screen_width_ft": 26.25,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.sidewalkfest.com/events/Minotaur",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [],
-          "ticket_prices": []
-        },
-        {
-          "source": "Sidewalk",
-          "theater_id": 0,
-          "theater": "Sidewalk Film Center + Cinema",
-          "showtime_id": "rHFZHP3Fir",
-          "datetime": "2026-12-22T21:30:00",
-          "datetime_utc": "2026-12-23T03:30:00Z",
           "auditorium": null,
           "screen_width_ft": 26.25,
           "premium_format": "Standard",
@@ -108646,6 +108611,46 @@
           "screen_width_ft": 29.8,
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-19/pattoncreek/all/149575292",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 17.18,
+              "tax": 1.49
+            },
+            {
+              "type": "CHILD",
+              "price": 13.9,
+              "tax": 1.21
+            },
+            {
+              "type": "SENIOR",
+              "price": 15.54,
+              "tax": 1.35
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149719217,
+          "datetime": "2026-12-19T22:00:00",
+          "datetime_utc": "2026-12-20T04:00:00Z",
+          "auditorium": 12,
+          "screen_width_ft": 35.0,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-19/pattoncreek/all/149719217",
           "sold_out": false,
           "almost_sold_out": false,
           "cancelled": false,
