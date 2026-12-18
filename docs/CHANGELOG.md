@@ -1,3 +1,21 @@
+## 2026-12-18 02:14 PM CST
+
+**Movies removed:**
+- Muppet Holiday Series: The Muppet Movie (1979)
+
+**Showtime changes:**
+- Ebenezer
+  - − AMC Vestavia Hills 10 @ 2026-12-18T21:15:00 (Standard)
+- Avengers: Doomsday
+  - + AMC Vestavia Hills 10 @ 2026-12-18T21:15:00 (Standard)
+  - + AMC Vestavia Hills 10 @ 2026-12-18T23:10:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-18T23:15:00 (RealD 3D)
+  - + AMC Vestavia Hills 10 @ 2026-12-19T09:45:00 (Standard)
+- Violent Night 2
+  - − AMC Vestavia Hills 10 @ 2026-12-18T23:05:00 (Standard)
+- ZERO A.D.: The Birth of Christ
+  - − AMC Vestavia Hills 10 @ 2026-12-19T10:30:00 (Standard)
+
 ## 2026-12-18 04:09 AM CST
 
 **Movies removed:**
