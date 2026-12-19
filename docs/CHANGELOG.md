@@ -1,3 +1,12 @@
+## 2026-12-19 09:15 AM CST
+
+**Showtime changes:**
+- Minotaur
+  - − Sidewalk Film Center + Cinema @ 2026-12-18T21:15:00 (Standard)
+- Elsinore
+  - − Sidewalk Film Center + Cinema @ 2026-12-18T19:45:00 (Standard)
+  - − Sidewalk Film Center + Cinema @ 2026-12-18T22:30:00 (Standard)
+
 ## 2026-12-19 03:43 AM CST
 
 **Showtime changes:**

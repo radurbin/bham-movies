@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "generated_at": "2026-12-19T03:43:40.540446-06:00",
+    "generated_at": "2026-12-19T09:15:15.912997-06:00",
     "movie_count": 43,
-    "showtime_count": 2662,
+    "showtime_count": 2659,
     "theaters": {
       "AMC Summit 16": 936,
       "AMC Patton Creek 15": 996,
       "AMC Vestavia Hills 10": 613,
-      "Sidewalk Film Center + Cinema": 117
+      "Sidewalk Film Center + Cinema": 114
     }
   },
   "movies": [
@@ -6358,7 +6358,7 @@
           "premium_format": "RealD 3D",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-19/summit/all/149342429",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -56579,46 +56579,6 @@
           "source": "Sidewalk",
           "theater_id": 0,
           "theater": "Sidewalk Film Center + Cinema",
-          "showtime_id": "q25QIqqsd7",
-          "datetime": "2026-12-18T19:45:00",
-          "datetime_utc": "2026-12-19T01:45:00Z",
-          "auditorium": null,
-          "screen_width_ft": 26.25,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.sidewalkfest.com/events/Elsinore",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [],
-          "ticket_prices": []
-        },
-        {
-          "source": "Sidewalk",
-          "theater_id": 0,
-          "theater": "Sidewalk Film Center + Cinema",
-          "showtime_id": "2EPEvdqhrE",
-          "datetime": "2026-12-18T22:30:00",
-          "datetime_utc": "2026-12-19T04:30:00Z",
-          "auditorium": null,
-          "screen_width_ft": 26.25,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.sidewalkfest.com/events/Elsinore",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [],
-          "ticket_prices": []
-        },
-        {
-          "source": "Sidewalk",
-          "theater_id": 0,
-          "theater": "Sidewalk Film Center + Cinema",
           "showtime_id": "H9DBDaps9i",
           "datetime": "2026-12-19T10:00:00",
           "datetime_utc": "2026-12-19T16:00:00Z",
@@ -56966,7 +56926,7 @@
       "runtime": 100,
       "rating": "PG",
       "genres": [
-        "ADVENTURE"
+        "FAMILY"
       ],
       "poster": "posters/fing-2027.jpg",
       "backdrop": null,
@@ -72349,26 +72309,6 @@
       "trailer_url": null,
       "predictions": [],
       "showtimes": [
-        {
-          "source": "Sidewalk",
-          "theater_id": 0,
-          "theater": "Sidewalk Film Center + Cinema",
-          "showtime_id": "0BHOlPU73V",
-          "datetime": "2026-12-18T21:15:00",
-          "datetime_utc": "2026-12-19T03:15:00Z",
-          "auditorium": null,
-          "screen_width_ft": 26.25,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.sidewalkfest.com/events/Minotaur",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [],
-          "ticket_prices": []
-        },
         {
           "source": "Sidewalk",
           "theater_id": 0,
@@ -95445,7 +95385,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-19/summit/all/149648696",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -110438,6 +110378,37 @@
   ],
   "upcoming": [
     {
+      "tmdb_id": 1151265,
+      "imdb_id": "tt20259240",
+      "title": "Cloud Girl",
+      "release_date": "2027-01-08",
+      "runtime": 88,
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "plot": "The adventures of a young girl named Providence, who is entrusted with a magic quill that makes everything she writes come true. Faced with this incredible power, she has to choose between living her dreams and saving the world.",
+      "poster": "https://image.tmdb.org/t/p/w342/5cyVbwgVNFzCEfqxQ0ZikyUTCUR.jpg",
+      "url": "https://www.themoviedb.org/movie/1151265",
+      "popularity": 4.3
+    },
+    {
+      "tmdb_id": 1287365,
+      "imdb_id": "tt8613988",
+      "title": "The Liberation",
+      "release_date": "2027-01-08",
+      "runtime": 124,
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "plot": "Rita is entranced by the mesmeric Leader and renounces her family to embrace the world of the enigmatic Harmonia commune. Her daughters Ella and Jo put everything on the line to infiltrate the cult and bring their mother home. Yet, once immersed in the commune, they find themselves inexorably drawn into the Leader’s labyrinthine web of psycho-spiritual manipulation.",
+      "poster": "https://image.tmdb.org/t/p/w342/dZC9oWiakzwuh2Sce3Fdh9jz0mf.jpg",
+      "url": "https://www.themoviedb.org/movie/1287365",
+      "popularity": 4.3
+    },
+    {
       "tmdb_id": 1440769,
       "imdb_id": "tt35935357",
       "title": "The Beekeeper 2",
@@ -110658,6 +110629,22 @@
       "popularity": 8.9
     },
     {
+      "tmdb_id": 615121,
+      "imdb_id": "tt5500064",
+      "title": "The Thomas Crown Affair",
+      "release_date": "2027-03-05",
+      "runtime": 130,
+      "genres": [
+        "Crime",
+        "Romance",
+        "Thriller"
+      ],
+      "plot": "A debonair, adventuresome man believes he has pulled off the perfect multi-million dollar heist, only to match wits with an insurance investigator who will do anything to get her man.",
+      "poster": "https://image.tmdb.org/t/p/w342/sT1TQeAy1PdRfPIb6rrM2DB7DB.jpg",
+      "url": "https://www.themoviedb.org/movie/615121",
+      "popularity": 4.0
+    },
+    {
       "tmdb_id": 1297467,
       "imdb_id": "tt32492552",
       "title": "The Exorcist: Martyrs",
@@ -110703,6 +110690,20 @@
       "poster": "https://image.tmdb.org/t/p/w342/4RK77mDqTa5TOxVaVRNecfjhkAr.jpg",
       "url": "https://www.themoviedb.org/movie/1175842",
       "popularity": 5.4
+    },
+    {
+      "tmdb_id": 458896,
+      "imdb_id": "tt4540534",
+      "title": "The Nightingale",
+      "release_date": "2027-03-19",
+      "runtime": null,
+      "genres": [
+        "Drama"
+      ],
+      "plot": "Two sisters are forced to embark on separate courageous, dangerous paths in a fight for survival and freedom during World War II.",
+      "poster": "https://image.tmdb.org/t/p/w342/b6CN8AAjev9ud7z9DXCKk0ipAsm.jpg",
+      "url": "https://www.themoviedb.org/movie/458896",
+      "popularity": 4.1
     }
   ]
 }
