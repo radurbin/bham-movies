@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-11-07 01:44 PM CST",
-    "movies_added": [],
-    "movies_removed": [],
-    "showtime_changes": []
-  },
-  {
     "date": "2026-11-07 06:58 PM CST",
     "movies_added": [
       "Donga Naa Koduku"
@@ -69667,6 +69661,30 @@
           {
             "theater": "Sidewalk Film Center + Cinema",
             "datetime": "2026-12-18T22:30:00",
+            "format": "Standard"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19 01:24 PM CST",
+    "movies_added": [],
+    "movies_removed": [],
+    "showtime_changes": [
+      {
+        "title": "Focker In-Law",
+        "added": [
+          {
+            "theater": "AMC Patton Creek 15",
+            "datetime": "2026-12-19T22:30:00",
+            "format": "Standard"
+          }
+        ],
+        "removed": [
+          {
+            "theater": "AMC Patton Creek 15",
+            "datetime": "2026-12-19T22:40:00",
             "format": "Standard"
           }
         ]

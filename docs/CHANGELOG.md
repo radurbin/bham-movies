@@ -1,3 +1,10 @@
+## 2026-12-19 01:24 PM CST
+
+**Showtime changes:**
+- Focker In-Law
+  - + AMC Patton Creek 15 @ 2026-12-19T22:30:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-19T22:40:00 (Standard)
+
 ## 2026-12-19 09:15 AM CST
 
 **Showtime changes:**
