@@ -1,3 +1,17 @@
+## 2026-12-18 06:57 PM CST
+
+**Showtime changes:**
+- AMC Scream Unseen: December 21
+  - + AMC Summit 16 @ 2026-12-21T19:25:00 (Standard)
+- The Hunger Games: Sunrise on the Reaping
+  - − AMC Patton Creek 15 @ 2026-12-18T22:30:00 (Standard)
+- Avengers: Doomsday
+  - + AMC Patton Creek 15 @ 2026-12-18T23:00:00 (Standard)
+- It's a Wonderful Life 80th Anniversary
+  - − AMC Summit 16 @ 2026-12-24T16:00:00 (Standard)
+- Ebenezer
+  - − AMC Summit 16 @ 2026-12-21T19:25:00 (Standard)
+
 ## 2026-12-18 02:14 PM CST
 
 **Movies removed:**
