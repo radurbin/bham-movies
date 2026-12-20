@@ -1,3 +1,24 @@
+## 2026-12-20 01:41 PM CST
+
+**Showtime changes:**
+- King
+  - + AMC Summit 16 @ 2026-12-23T21:55:00 (Standard)
+- The Angry Birds Movie 3
+  - + AMC Summit 16 @ 2026-12-23T22:20:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-24T19:00:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-24T21:40:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-23T21:55:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-24T18:30:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-24T21:15:00 (Standard)
+- Avengers: Doomsday
+  - + AMC Patton Creek 15 @ 2026-12-24T22:15:00 (RealD 3D)
+  - − AMC Patton Creek 15 @ 2026-12-24T22:20:00 (RealD 3D)
+- Focker In-Law
+  - − AMC Summit 16 @ 2026-12-23T22:20:00 (Standard)
+- Mr. Irrelevant
+  - + AMC Patton Creek 15 @ 2026-12-24T22:20:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-24T22:30:00 (Standard)
+
 ## 2026-12-20 09:29 AM CST
 
 **Showtime changes:**
