@@ -1,126 +1,5 @@
 [
   {
-    "date": "2026-11-08 02:02 PM CST",
-    "movies_added": [],
-    "movies_removed": [],
-    "showtime_changes": [
-      {
-        "title": "Clayface",
-        "added": [
-          {
-            "theater": "AMC Patton Creek 15",
-            "datetime": "2026-11-12T14:30:00",
-            "format": "Standard"
-          },
-          {
-            "theater": "AMC Patton Creek 15",
-            "datetime": "2026-11-12T17:15:00",
-            "format": "Standard"
-          },
-          {
-            "theater": "AMC Patton Creek 15",
-            "datetime": "2026-11-12T20:15:00",
-            "format": "Standard"
-          }
-        ],
-        "removed": []
-      },
-      {
-        "title": "Wild Horse Nine",
-        "added": [
-          {
-            "theater": "AMC Patton Creek 15",
-            "datetime": "2026-11-12T13:20:00",
-            "format": "Standard"
-          }
-        ],
-        "removed": [
-          {
-            "theater": "AMC Patton Creek 15",
-            "datetime": "2026-11-12T13:15:00",
-            "format": "Standard"
-          }
-        ]
-      },
-      {
-        "title": "Sight & Sound Presents: Joshua Live!",
-        "added": [
-          {
-            "theater": "AMC Patton Creek 15",
-            "datetime": "2026-11-12T13:00:00",
-            "format": "Standard"
-          }
-        ],
-        "removed": []
-      },
-      {
-        "title": "Drummer Boy",
-        "added": [
-          {
-            "theater": "AMC Patton Creek 15",
-            "datetime": "2026-11-12T13:10:00",
-            "format": "Standard"
-          },
-          {
-            "theater": "AMC Patton Creek 15",
-            "datetime": "2026-11-12T16:20:00",
-            "format": "Standard"
-          }
-        ],
-        "removed": []
-      },
-      {
-        "title": "Heart of the Beast",
-        "added": [
-          {
-            "theater": "AMC Patton Creek 15",
-            "datetime": "2026-11-12T13:50:00",
-            "format": "Standard"
-          }
-        ],
-        "removed": []
-      },
-      {
-        "title": "Wildwood",
-        "added": [
-          {
-            "theater": "AMC Patton Creek 15",
-            "datetime": "2026-11-12T13:40:00",
-            "format": "Standard"
-          },
-          {
-            "theater": "AMC Patton Creek 15",
-            "datetime": "2026-11-12T17:00:00",
-            "format": "Standard"
-          }
-        ],
-        "removed": []
-      },
-      {
-        "title": "Ramayana",
-        "added": [
-          {
-            "theater": "AMC Patton Creek 15",
-            "datetime": "2026-11-12T20:00:00",
-            "format": "RealD 3D"
-          }
-        ],
-        "removed": []
-      },
-      {
-        "title": "JIMMY",
-        "added": [
-          {
-            "theater": "AMC Patton Creek 15",
-            "datetime": "2026-11-12T13:00:00",
-            "format": "Standard"
-          }
-        ],
-        "removed": []
-      }
-    ]
-  },
-  {
     "date": "2026-11-08 07:18 PM CST",
     "movies_added": [],
     "movies_removed": [],
@@ -70002,6 +69881,40 @@
           {
             "theater": "AMC Summit 16",
             "datetime": "2026-12-19T21:55:00",
+            "format": "Standard"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-12-20 09:29 AM CST",
+    "movies_added": [],
+    "movies_removed": [],
+    "showtime_changes": [
+      {
+        "title": "Elsinore",
+        "added": [],
+        "removed": [
+          {
+            "theater": "Sidewalk Film Center + Cinema",
+            "datetime": "2026-12-19T21:00:00",
+            "format": "Standard"
+          }
+        ]
+      },
+      {
+        "title": "Minotaur",
+        "added": [],
+        "removed": [
+          {
+            "theater": "Sidewalk Film Center + Cinema",
+            "datetime": "2026-12-19T19:45:00",
+            "format": "Standard"
+          },
+          {
+            "theater": "Sidewalk Film Center + Cinema",
+            "datetime": "2026-12-19T22:30:00",
             "format": "Standard"
           }
         ]
