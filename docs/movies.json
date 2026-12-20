@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "generated_at": "2026-12-19T13:24:34.957589-06:00",
+    "generated_at": "2026-12-19T18:14:37.484260-06:00",
     "movie_count": 43,
-    "showtime_count": 2659,
+    "showtime_count": 2649,
     "theaters": {
-      "AMC Summit 16": 936,
-      "AMC Patton Creek 15": 996,
+      "AMC Summit 16": 933,
+      "AMC Patton Creek 15": 990,
       "AMC Vestavia Hills 10": 613,
-      "Sidewalk Film Center + Cinema": 114
+      "Sidewalk Film Center + Cinema": 113
     }
   },
   "movies": [
@@ -3406,9 +3406,9 @@
         "Joe Russo"
       ],
       "writers": [
-        "Jack Kirby",
-        "Stan Lee",
-        "Stephen McFeely"
+        "Stephen McFeely",
+        "Michael Waldron",
+        "Jack Kirby"
       ],
       "actors": [
         "Chris Evans",
@@ -3416,14 +3416,14 @@
         "Robert Downey Jr."
       ],
       "imdb_id": "tt21357150",
-      "imdb_rating": "N/A",
-      "imdb_votes": "N/A",
+      "imdb_rating": "6.9",
+      "imdb_votes": "108,829",
       "rotten_tomatoes": null,
-      "metacritic": null,
+      "metacritic": "38/100",
       "letterboxd_rating": null,
       "letterboxd_rating_count": null,
       "letterboxd_url": null,
-      "awards": "2 nominations total",
+      "awards": "3 nominations total",
       "language": "English",
       "country": "United States",
       "box_office": "N/A",
@@ -4924,7 +4924,7 @@
           "premium_format": "RealD 3D",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-19/summit/all/146161895",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -5051,7 +5051,7 @@
           "screen_width_ft": 35.0,
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-19/pattoncreek/all/149348149",
-          "sold_out": false,
+          "sold_out": true,
           "almost_sold_out": false,
           "cancelled": false,
           "has_trailers": false,
@@ -5177,7 +5177,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-19/pattoncreek/all/145963149",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -5345,7 +5345,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-19/pattoncreek/all/145963379",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -5641,7 +5641,7 @@
           "screen_width_ft": 29.8,
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-19/pattoncreek/all/149575291",
-          "sold_out": false,
+          "sold_out": true,
           "almost_sold_out": false,
           "cancelled": false,
           "has_trailers": false,
@@ -5809,7 +5809,7 @@
           "screen_width_ft": 33.3,
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-19/pattoncreek/all/149348170",
-          "sold_out": false,
+          "sold_out": true,
           "almost_sold_out": false,
           "cancelled": false,
           "has_trailers": false,
@@ -5894,7 +5894,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-19/pattoncreek/all/145963231",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -6230,7 +6230,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-19/pattoncreek/all/145963380",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -6400,7 +6400,7 @@
           "screen_width_ft": 35.0,
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-19/pattoncreek/all/149348186",
-          "sold_out": false,
+          "sold_out": true,
           "almost_sold_out": false,
           "cancelled": false,
           "has_trailers": false,
@@ -6484,7 +6484,7 @@
           "screen_width_ft": 29.8,
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-19/pattoncreek/all/149575260",
-          "sold_out": false,
+          "sold_out": true,
           "almost_sold_out": false,
           "cancelled": false,
           "has_trailers": false,
@@ -6736,7 +6736,7 @@
           "premium_format": "RealD 3D",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-19/summit/all/146161893",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -6764,6 +6764,49 @@
               "type": "SENIOR",
               "price": 25.18,
               "tax": 2.29
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4105,
+          "theater": "AMC Vestavia Hills 10",
+          "showtime_id": 149736944,
+          "datetime": "2026-12-19T21:15:00",
+          "datetime_utc": "2026-12-20T03:15:00Z",
+          "auditorium": 5,
+          "screen_width_ft": 31.7,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-19/vestaviahills/all/149736944",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Dine-In Delivery to Seat",
+            "Pay with Disney Rewards Redemption Card",
+            "Heated AMC Signature Recliners",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 19.68,
+              "tax": 1.79
+            },
+            {
+              "type": "CHILD",
+              "price": 16.38,
+              "tax": 1.49
+            },
+            {
+              "type": "SENIOR",
+              "price": 18.03,
+              "tax": 1.64
             }
           ]
         },
@@ -7075,7 +7118,7 @@
           "premium_format": "PRIME 3D at AMC",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-19/vestaviahills/all/149542665",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -7314,6 +7357,91 @@
               "type": "SENIOR",
               "price": 18.82,
               "tax": 1.63
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4105,
+          "theater": "AMC Vestavia Hills 10",
+          "showtime_id": 149736945,
+          "datetime": "2026-12-19T23:00:00",
+          "datetime_utc": "2026-12-20T05:00:00Z",
+          "auditorium": 6,
+          "screen_width_ft": 29.0,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-19/vestaviahills/all/149736945",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Dine-In Delivery to Seat",
+            "Pay with Disney Rewards Redemption Card",
+            "Heated AMC Signature Recliners",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 19.68,
+              "tax": 1.79
+            },
+            {
+              "type": "CHILD",
+              "price": 16.38,
+              "tax": 1.49
+            },
+            {
+              "type": "SENIOR",
+              "price": 18.03,
+              "tax": 1.64
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4101,
+          "theater": "AMC Summit 16",
+          "showtime_id": 149738155,
+          "datetime": "2026-12-19T23:10:00",
+          "datetime_utc": "2026-12-20T05:10:00Z",
+          "auditorium": 13,
+          "screen_width_ft": 17.8,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-19/summit/all/149738155",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Pay with Disney Rewards Redemption Card",
+            "AMC Signature Recliners",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 21.33,
+              "tax": 1.94
+            },
+            {
+              "type": "CHILD",
+              "price": 18.03,
+              "tax": 1.64
+            },
+            {
+              "type": "SENIOR",
+              "price": 19.68,
+              "tax": 1.79
             }
           ]
         },
@@ -7716,7 +7844,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-20/summit/all/149342501",
           "sold_out": false,
-          "almost_sold_out": true,
+          "almost_sold_out": false,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -8011,7 +8139,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-20/summit/all/149342480",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -8386,7 +8514,7 @@
           "premium_format": "PRIME 3D at AMC",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-20/vestaviahills/all/149542668",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -8557,7 +8685,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-20/vestaviahills/all/146138934",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -9781,7 +9909,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-20/summit/all/149342482",
           "sold_out": false,
-          "almost_sold_out": true,
+          "almost_sold_out": false,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -10413,7 +10541,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-20/vestaviahills/all/148833553",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -36731,24 +36859,24 @@
         "Joe Russo"
       ],
       "writers": [
-        "Jack Kirby",
-        "Stan Lee",
-        "Stephen McFeely"
+        "Stephen McFeely",
+        "Michael Waldron",
+        "Jack Kirby"
       ],
       "actors": [
         "Robert Downey Jr.",
-        "Pedro Pascal",
+        "Chris Evans",
         "Chris Hemsworth"
       ],
       "imdb_id": "tt21357150",
-      "imdb_rating": "N/A",
-      "imdb_votes": "N/A",
+      "imdb_rating": "6.9",
+      "imdb_votes": "108,829",
       "rotten_tomatoes": null,
-      "metacritic": null,
+      "metacritic": "38/100",
       "letterboxd_rating": null,
       "letterboxd_rating_count": null,
       "letterboxd_url": null,
-      "awards": "2 nominations total",
+      "awards": "3 nominations total",
       "language": "English",
       "country": "United States",
       "box_office": "N/A",
@@ -36899,26 +37027,41 @@
       "release_year": 2027,
       "runtime": 151,
       "rating": "PG13",
-      "genres": [],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
       "poster": "posters/avengers-doomsday-sensory-friendly-screening-2027.jpg",
       "backdrop": null,
       "short_description": null,
-      "plot": null,
-      "directors": [],
-      "writers": [],
-      "actors": [],
-      "imdb_id": null,
-      "imdb_rating": null,
-      "imdb_votes": null,
+      "plot": "Heroes from three different worlds must unite when they're thrust together to confront a catastrophic danger that could destroy everything they know.",
+      "directors": [
+        "Anthony Russo",
+        "Joe Russo"
+      ],
+      "writers": [
+        "Stephen McFeely",
+        "Michael Waldron",
+        "Jack Kirby"
+      ],
+      "actors": [
+        "Robert Downey Jr.",
+        "Chris Evans",
+        "Chris Hemsworth"
+      ],
+      "imdb_id": "tt21357150",
+      "imdb_rating": "6.9",
+      "imdb_votes": "108,829",
       "rotten_tomatoes": null,
-      "metacritic": null,
+      "metacritic": "38/100",
       "letterboxd_rating": null,
       "letterboxd_rating_count": null,
       "letterboxd_url": null,
-      "awards": null,
-      "language": null,
-      "country": null,
-      "box_office": null,
+      "awards": "3 nominations total",
+      "language": "English",
+      "country": "United States",
+      "box_office": "N/A",
       "website": null,
       "movie_url": "https://www.amctheatres.com/movies/avengers-doomsday-sensory-friendly-screening-85817",
       "trailer_url": null,
@@ -37630,7 +37773,7 @@
           "screen_width_ft": 35.0,
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-29/pattoncreek/all/148600452",
-          "sold_out": false,
+          "sold_out": true,
           "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
@@ -39075,16 +39218,16 @@
         "Zendaya"
       ],
       "imdb_id": "tt31378509",
-      "imdb_rating": "N/A",
-      "imdb_votes": "N/A",
+      "imdb_rating": "7.9",
+      "imdb_votes": "38,662",
       "rotten_tomatoes": null,
-      "metacritic": null,
+      "metacritic": "67/100",
       "letterboxd_rating": null,
       "letterboxd_rating_count": null,
       "letterboxd_url": null,
-      "awards": "1 win & 3 nominations total",
+      "awards": "6 wins & 65 nominations total",
       "language": "English",
-      "country": "United States",
+      "country": "Canada, Hungary, United Arab Emirates, United States, Iceland",
       "box_office": "N/A",
       "website": null,
       "movie_url": "https://www.amctheatres.com/movies/dune-part-three-77032",
@@ -39988,7 +40131,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-19/vestaviahills/all/148049744",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -48105,8 +48248,8 @@
           "showtime_id": 148428654,
           "datetime": "2026-12-25T11:15:00",
           "datetime_utc": "2026-12-25T17:15:00Z",
-          "auditorium": 5,
-          "screen_width_ft": 38.5,
+          "auditorium": 1,
+          "screen_width_ft": 29.8,
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/pattoncreek/all/148428654",
           "sold_out": false,
@@ -48862,8 +49005,8 @@
           "showtime_id": 148428657,
           "datetime": "2026-12-26T11:15:00",
           "datetime_utc": "2026-12-26T17:15:00Z",
-          "auditorium": 5,
-          "screen_width_ft": 38.5,
+          "auditorium": 9,
+          "screen_width_ft": 29.8,
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-26/pattoncreek/all/148428657",
           "sold_out": false,
@@ -49619,8 +49762,8 @@
           "showtime_id": 148428656,
           "datetime": "2026-12-27T11:15:00",
           "datetime_utc": "2026-12-27T17:15:00Z",
-          "auditorium": 5,
-          "screen_width_ft": 38.5,
+          "auditorium": 1,
+          "screen_width_ft": 29.8,
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-27/pattoncreek/all/148428656",
           "sold_out": false,
@@ -50376,8 +50519,8 @@
           "showtime_id": 148428655,
           "datetime": "2026-12-28T11:15:00",
           "datetime_utc": "2026-12-28T17:15:00Z",
-          "auditorium": 5,
-          "screen_width_ft": 38.5,
+          "auditorium": 1,
+          "screen_width_ft": 29.8,
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-28/pattoncreek/all/148428655",
           "sold_out": false,
@@ -51133,8 +51276,8 @@
           "showtime_id": 148428653,
           "datetime": "2026-12-29T11:15:00",
           "datetime_utc": "2026-12-29T17:15:00Z",
-          "auditorium": 5,
-          "screen_width_ft": 38.5,
+          "auditorium": 1,
+          "screen_width_ft": 29.8,
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-29/pattoncreek/all/148428653",
           "sold_out": false,
@@ -51890,8 +52033,8 @@
           "showtime_id": 148428652,
           "datetime": "2026-12-30T11:15:00",
           "datetime_utc": "2026-12-30T17:15:00Z",
-          "auditorium": 5,
-          "screen_width_ft": 38.5,
+          "auditorium": 1,
+          "screen_width_ft": 29.8,
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-30/pattoncreek/all/148428652",
           "sold_out": false,
@@ -52647,8 +52790,8 @@
           "showtime_id": 148428651,
           "datetime": "2026-12-31T11:15:00",
           "datetime_utc": "2026-12-31T17:15:00Z",
-          "auditorium": 5,
-          "screen_width_ft": 38.5,
+          "auditorium": 1,
+          "screen_width_ft": 29.8,
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-31/pattoncreek/all/148428651",
           "sold_out": false,
@@ -55256,48 +55399,6 @@
         },
         {
           "source": "AMC",
-          "theater_id": 4105,
-          "theater": "AMC Vestavia Hills 10",
-          "showtime_id": 149667081,
-          "datetime": "2026-12-19T21:15:00",
-          "datetime_utc": "2026-12-20T03:15:00Z",
-          "auditorium": 5,
-          "screen_width_ft": 31.7,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-19/vestaviahills/all/149667081",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [
-            "Closed Caption",
-            "Audio Description",
-            "Dine-In Delivery to Seat",
-            "Heated AMC Signature Recliners",
-            "Reserved Seating"
-          ],
-          "ticket_prices": [
-            {
-              "type": "ADULT",
-              "price": 16.93,
-              "tax": 1.54
-            },
-            {
-              "type": "CHILD",
-              "price": 13.63,
-              "tax": 1.24
-            },
-            {
-              "type": "SENIOR",
-              "price": 15.28,
-              "tax": 1.39
-            }
-          ]
-        },
-        {
-          "source": "AMC",
           "theater_id": 4101,
           "theater": "AMC Summit 16",
           "showtime_id": 149648672,
@@ -56483,47 +56584,6 @@
               "tax": 1.39
             }
           ]
-        },
-        {
-          "source": "AMC",
-          "theater_id": 4101,
-          "theater": "AMC Summit 16",
-          "showtime_id": 149648722,
-          "datetime": "2026-12-23T21:55:00",
-          "datetime_utc": "2026-12-24T03:55:00Z",
-          "auditorium": 3,
-          "screen_width_ft": 20.0,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-23/summit/all/149648722",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [
-            "Closed Caption",
-            "Audio Description",
-            "AMC Signature Recliners",
-            "Reserved Seating"
-          ],
-          "ticket_prices": [
-            {
-              "type": "ADULT",
-              "price": 16.38,
-              "tax": 1.49
-            },
-            {
-              "type": "CHILD",
-              "price": 13.08,
-              "tax": 1.19
-            },
-            {
-              "type": "SENIOR",
-              "price": 14.73,
-              "tax": 1.34
-            }
-          ]
         }
       ]
     },
@@ -56575,26 +56635,6 @@
       "trailer_url": null,
       "predictions": [],
       "showtimes": [
-        {
-          "source": "Sidewalk",
-          "theater_id": 0,
-          "theater": "Sidewalk Film Center + Cinema",
-          "showtime_id": "H9DBDaps9i",
-          "datetime": "2026-12-19T10:00:00",
-          "datetime_utc": "2026-12-19T16:00:00Z",
-          "auditorium": null,
-          "screen_width_ft": 26.25,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.sidewalkfest.com/events/Elsinore",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [],
-          "ticket_prices": []
-        },
         {
           "source": "Sidewalk",
           "theater_id": 0,
@@ -60869,47 +60909,6 @@
               "type": "SENIOR",
               "price": 16.93,
               "tax": 1.54
-            }
-          ]
-        },
-        {
-          "source": "AMC",
-          "theater_id": 4101,
-          "theater": "AMC Summit 16",
-          "showtime_id": 149648806,
-          "datetime": "2026-12-23T20:15:00",
-          "datetime_utc": "2026-12-24T02:15:00Z",
-          "auditorium": 13,
-          "screen_width_ft": 17.8,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-23/summit/all/149648806",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [
-            "Closed Caption",
-            "Audio Description",
-            "AMC Signature Recliners",
-            "Reserved Seating"
-          ],
-          "ticket_prices": [
-            {
-              "type": "ADULT",
-              "price": 18.03,
-              "tax": 1.64
-            },
-            {
-              "type": "CHILD",
-              "price": 14.73,
-              "tax": 1.34
-            },
-            {
-              "type": "SENIOR",
-              "price": 16.38,
-              "tax": 1.49
             }
           ]
         },
@@ -70600,46 +70599,6 @@
           "source": "AMC",
           "theater_id": 4103,
           "theater": "AMC Patton Creek 15",
-          "showtime_id": 149526803,
-          "datetime": "2026-12-25T20:45:00",
-          "datetime_utc": "2026-12-26T02:45:00Z",
-          "auditorium": 4,
-          "screen_width_ft": 33.3,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/pattoncreek/all/149526803",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [
-            "Hindi Spoken with English Subtitles",
-            "International Films",
-            "Reserved Seating"
-          ],
-          "ticket_prices": [
-            {
-              "type": "ADULT",
-              "price": 15.54,
-              "tax": 1.35
-            },
-            {
-              "type": "CHILD",
-              "price": 12.25,
-              "tax": 1.06
-            },
-            {
-              "type": "SENIOR",
-              "price": 13.9,
-              "tax": 1.21
-            }
-          ]
-        },
-        {
-          "source": "AMC",
-          "theater_id": 4103,
-          "theater": "AMC Patton Creek 15",
           "showtime_id": 149526804,
           "datetime": "2026-12-26T16:15:00",
           "datetime_utc": "2026-12-26T22:15:00Z",
@@ -70647,46 +70606,6 @@
           "screen_width_ft": 33.3,
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-26/pattoncreek/all/149526804",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [
-            "Hindi Spoken with English Subtitles",
-            "International Films",
-            "Reserved Seating"
-          ],
-          "ticket_prices": [
-            {
-              "type": "ADULT",
-              "price": 15.54,
-              "tax": 1.35
-            },
-            {
-              "type": "CHILD",
-              "price": 12.25,
-              "tax": 1.06
-            },
-            {
-              "type": "SENIOR",
-              "price": 13.9,
-              "tax": 1.21
-            }
-          ]
-        },
-        {
-          "source": "AMC",
-          "theater_id": 4103,
-          "theater": "AMC Patton Creek 15",
-          "showtime_id": 149526805,
-          "datetime": "2026-12-26T20:45:00",
-          "datetime_utc": "2026-12-27T02:45:00Z",
-          "auditorium": 4,
-          "screen_width_ft": 33.3,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-26/pattoncreek/all/149526805",
           "sold_out": false,
           "almost_sold_out": false,
           "cancelled": false,
@@ -70760,46 +70679,6 @@
           "source": "AMC",
           "theater_id": 4103,
           "theater": "AMC Patton Creek 15",
-          "showtime_id": 149526796,
-          "datetime": "2026-12-27T20:45:00",
-          "datetime_utc": "2026-12-28T02:45:00Z",
-          "auditorium": 4,
-          "screen_width_ft": 33.3,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-27/pattoncreek/all/149526796",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [
-            "Hindi Spoken with English Subtitles",
-            "International Films",
-            "Reserved Seating"
-          ],
-          "ticket_prices": [
-            {
-              "type": "ADULT",
-              "price": 15.54,
-              "tax": 1.35
-            },
-            {
-              "type": "CHILD",
-              "price": 12.25,
-              "tax": 1.06
-            },
-            {
-              "type": "SENIOR",
-              "price": 13.9,
-              "tax": 1.21
-            }
-          ]
-        },
-        {
-          "source": "AMC",
-          "theater_id": 4103,
-          "theater": "AMC Patton Creek 15",
           "showtime_id": 149526797,
           "datetime": "2026-12-28T16:15:00",
           "datetime_utc": "2026-12-28T22:15:00Z",
@@ -70840,86 +70719,6 @@
           "source": "AMC",
           "theater_id": 4103,
           "theater": "AMC Patton Creek 15",
-          "showtime_id": 149526798,
-          "datetime": "2026-12-28T20:45:00",
-          "datetime_utc": "2026-12-29T02:45:00Z",
-          "auditorium": 4,
-          "screen_width_ft": 33.3,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-28/pattoncreek/all/149526798",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [
-            "Hindi Spoken with English Subtitles",
-            "International Films",
-            "Reserved Seating"
-          ],
-          "ticket_prices": [
-            {
-              "type": "ADULT",
-              "price": 15.54,
-              "tax": 1.35
-            },
-            {
-              "type": "CHILD",
-              "price": 12.25,
-              "tax": 1.06
-            },
-            {
-              "type": "SENIOR",
-              "price": 13.9,
-              "tax": 1.21
-            }
-          ]
-        },
-        {
-          "source": "AMC",
-          "theater_id": 4103,
-          "theater": "AMC Patton Creek 15",
-          "showtime_id": 149526770,
-          "datetime": "2026-12-29T16:15:00",
-          "datetime_utc": "2026-12-29T22:15:00Z",
-          "auditorium": 1,
-          "screen_width_ft": 29.8,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-29/pattoncreek/all/149526770",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [
-            "Hindi Spoken with English Subtitles",
-            "International Films",
-            "Reserved Seating"
-          ],
-          "ticket_prices": [
-            {
-              "type": "ADULT",
-              "price": 15.54,
-              "tax": 1.35
-            },
-            {
-              "type": "CHILD",
-              "price": 12.25,
-              "tax": 1.06
-            },
-            {
-              "type": "SENIOR",
-              "price": 13.9,
-              "tax": 1.21
-            }
-          ]
-        },
-        {
-          "source": "AMC",
-          "theater_id": 4103,
-          "theater": "AMC Patton Creek 15",
           "showtime_id": 149526771,
           "datetime": "2026-12-29T20:45:00",
           "datetime_utc": "2026-12-30T02:45:00Z",
@@ -70927,46 +70726,6 @@
           "screen_width_ft": 29.8,
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-29/pattoncreek/all/149526771",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [
-            "Hindi Spoken with English Subtitles",
-            "International Films",
-            "Reserved Seating"
-          ],
-          "ticket_prices": [
-            {
-              "type": "ADULT",
-              "price": 15.54,
-              "tax": 1.35
-            },
-            {
-              "type": "CHILD",
-              "price": 12.25,
-              "tax": 1.06
-            },
-            {
-              "type": "SENIOR",
-              "price": 13.9,
-              "tax": 1.21
-            }
-          ]
-        },
-        {
-          "source": "AMC",
-          "theater_id": 4103,
-          "theater": "AMC Patton Creek 15",
-          "showtime_id": 149526772,
-          "datetime": "2026-12-30T16:15:00",
-          "datetime_utc": "2026-12-30T22:15:00Z",
-          "auditorium": 1,
-          "screen_width_ft": 29.8,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-30/pattoncreek/all/149526772",
           "sold_out": false,
           "almost_sold_out": false,
           "cancelled": false,
@@ -95220,7 +94979,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-19/summit/all/149648695",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -98834,89 +98593,6 @@
         },
         {
           "source": "AMC",
-          "theater_id": 4105,
-          "theater": "AMC Vestavia Hills 10",
-          "showtime_id": 149667090,
-          "datetime": "2026-12-19T23:05:00",
-          "datetime_utc": "2026-12-20T05:05:00Z",
-          "auditorium": 6,
-          "screen_width_ft": 29.0,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-19/vestaviahills/all/149667090",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [
-            "Closed Caption",
-            "Audio Description",
-            "Dine-In Delivery to Seat",
-            "Heated AMC Signature Recliners",
-            "Reserved Seating"
-          ],
-          "ticket_prices": [
-            {
-              "type": "ADULT",
-              "price": 16.93,
-              "tax": 1.54
-            },
-            {
-              "type": "CHILD",
-              "price": 13.63,
-              "tax": 1.24
-            },
-            {
-              "type": "SENIOR",
-              "price": 15.28,
-              "tax": 1.39
-            }
-          ]
-        },
-        {
-          "source": "AMC",
-          "theater_id": 4101,
-          "theater": "AMC Summit 16",
-          "showtime_id": 149648788,
-          "datetime": "2026-12-19T23:10:00",
-          "datetime_utc": "2026-12-20T05:10:00Z",
-          "auditorium": 13,
-          "screen_width_ft": 17.8,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-19/summit/all/149648788",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [
-            "Closed Caption",
-            "Audio Description",
-            "AMC Signature Recliners",
-            "Reserved Seating"
-          ],
-          "ticket_prices": [
-            {
-              "type": "ADULT",
-              "price": 16.38,
-              "tax": 1.49
-            },
-            {
-              "type": "CHILD",
-              "price": 13.08,
-              "tax": 1.19
-            },
-            {
-              "type": "SENIOR",
-              "price": 14.73,
-              "tax": 1.34
-            }
-          ]
-        },
-        {
-          "source": "AMC",
           "theater_id": 4101,
           "theater": "AMC Summit 16",
           "showtime_id": 149648839,
@@ -99493,47 +99169,6 @@
               "type": "SENIOR",
               "price": 15.28,
               "tax": 1.39
-            }
-          ]
-        },
-        {
-          "source": "AMC",
-          "theater_id": 4101,
-          "theater": "AMC Summit 16",
-          "showtime_id": 149648807,
-          "datetime": "2026-12-23T23:00:00",
-          "datetime_utc": "2026-12-24T05:00:00Z",
-          "auditorium": 13,
-          "screen_width_ft": 17.8,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-23/summit/all/149648807",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [
-            "Closed Caption",
-            "Audio Description",
-            "AMC Signature Recliners",
-            "Reserved Seating"
-          ],
-          "ticket_prices": [
-            {
-              "type": "ADULT",
-              "price": 16.38,
-              "tax": 1.49
-            },
-            {
-              "type": "CHILD",
-              "price": 13.08,
-              "tax": 1.19
-            },
-            {
-              "type": "SENIOR",
-              "price": 14.73,
-              "tax": 1.34
             }
           ]
         },

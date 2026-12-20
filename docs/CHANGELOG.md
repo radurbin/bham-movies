@@ -1,3 +1,29 @@
+## 2026-12-19 06:14 PM CST
+
+**Showtime changes:**
+- Ebenezer
+  - − AMC Vestavia Hills 10 @ 2026-12-19T21:15:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-23T21:55:00 (Standard)
+- Violent Night 2
+  - − AMC Vestavia Hills 10 @ 2026-12-19T23:05:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-19T23:10:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-23T23:00:00 (Standard)
+- King
+  - − AMC Patton Creek 15 @ 2026-12-25T20:45:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-26T20:45:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-27T20:45:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-28T20:45:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-29T16:15:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-30T16:15:00 (Standard)
+- Focker In-Law
+  - − AMC Summit 16 @ 2026-12-23T20:15:00 (Standard)
+- Avengers: Doomsday
+  - + AMC Vestavia Hills 10 @ 2026-12-19T21:15:00 (Standard)
+  - + AMC Vestavia Hills 10 @ 2026-12-19T23:00:00 (Standard)
+  - + AMC Summit 16 @ 2026-12-19T23:10:00 (Standard)
+- Elsinore
+  - − Sidewalk Film Center + Cinema @ 2026-12-19T10:00:00 (Standard)
+
 ## 2026-12-19 01:24 PM CST
 
 **Showtime changes:**
