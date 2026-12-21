@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "generated_at": "2026-12-21T05:18:41.969868-06:00",
+    "generated_at": "2026-12-21T16:46:45.561211-06:00",
     "movie_count": 39,
-    "showtime_count": 2267,
+    "showtime_count": 2301,
     "theaters": {
       "AMC Summit 16": 789,
-      "AMC Patton Creek 15": 866,
+      "AMC Patton Creek 15": 900,
       "AMC Vestavia Hills 10": 519,
       "Sidewalk Film Center + Cinema": 93
     }
@@ -64,10 +64,9 @@
           "rating": "R",
           "runtime": 121,
           "genres": [
-            "Horror",
-            "Fantasy"
+            "Horror"
           ],
-          "poster": "https://image.tmdb.org/t/p/w185/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
+          "poster": "https://image.tmdb.org/t/p/w185/5hHGs8alszO7jNBnYed0jpqNZaL.jpg",
           "url": "https://www.themoviedb.org/movie/1421903",
           "score": 0.185
         }
@@ -3992,7 +3991,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-21/summit/all/149648717",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -4289,7 +4288,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-21/summit/all/149648818",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -4331,7 +4330,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-21/summit/all/147975079",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -4879,7 +4878,7 @@
           "premium_format": "RealD 3D",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-21/summit/all/147975039",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -4963,7 +4962,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-21/summit/all/149648719",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -5091,7 +5090,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-21/summit/all/146161924",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -5384,7 +5383,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-21/vestaviahills/all/148833555",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -5680,7 +5679,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-21/summit/all/146161808",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -5977,7 +5976,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-21/summit/all/149648819",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -11542,7 +11541,7 @@
           "premium_format": "Dolby Cinema at AMC",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-23/vestaviahills/all/149542653",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -13142,6 +13141,47 @@
           "source": "AMC",
           "theater_id": 4103,
           "theater": "AMC Patton Creek 15",
+          "showtime_id": 149750295,
+          "datetime": "2026-12-24T09:00:00",
+          "datetime_utc": "2026-12-24T15:00:00Z",
+          "auditorium": 9,
+          "screen_width_ft": 29.8,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-24/pattoncreek/all/149750295",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": true,
+          "discount_message": "20% OFF",
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Pay with Disney Rewards Redemption Card",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 15.43,
+              "tax": 1.34
+            },
+            {
+              "type": "CHILD",
+              "price": 12.8,
+              "tax": 1.11
+            },
+            {
+              "type": "SENIOR",
+              "price": 14.11,
+              "tax": 1.22
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
           "showtime_id": 145963290,
           "datetime": "2026-12-24T09:15:00",
           "datetime_utc": "2026-12-24T15:15:00Z",
@@ -13234,6 +13274,47 @@
           "screen_width_ft": 61.3,
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-24/pattoncreek/all/145963211",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": true,
+          "discount_message": "20% OFF",
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Pay with Disney Rewards Redemption Card",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 15.43,
+              "tax": 1.34
+            },
+            {
+              "type": "CHILD",
+              "price": 12.8,
+              "tax": 1.11
+            },
+            {
+              "type": "SENIOR",
+              "price": 14.11,
+              "tax": 1.22
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149750306,
+          "datetime": "2026-12-24T10:30:00",
+          "datetime_utc": "2026-12-24T16:30:00Z",
+          "auditorium": 11,
+          "screen_width_ft": 35.0,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-24/pattoncreek/all/149750306",
           "sold_out": false,
           "almost_sold_out": false,
           "cancelled": false,
@@ -13562,6 +13643,47 @@
         },
         {
           "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149750294,
+          "datetime": "2026-12-24T12:15:00",
+          "datetime_utc": "2026-12-24T18:15:00Z",
+          "auditorium": 5,
+          "screen_width_ft": 38.5,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-24/pattoncreek/all/149750294",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": true,
+          "discount_message": "20% OFF",
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Pay with Disney Rewards Redemption Card",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 15.43,
+              "tax": 1.34
+            },
+            {
+              "type": "CHILD",
+              "price": 12.8,
+              "tax": 1.11
+            },
+            {
+              "type": "SENIOR",
+              "price": 14.11,
+              "tax": 1.22
+            }
+          ]
+        },
+        {
+          "source": "AMC",
           "theater_id": 4101,
           "theater": "AMC Summit 16",
           "showtime_id": 146161795,
@@ -13741,6 +13863,47 @@
           "screen_width_ft": 61.3,
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-24/pattoncreek/all/145963212",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": true,
+          "discount_message": "20% OFF",
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Pay with Disney Rewards Redemption Card",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 15.43,
+              "tax": 1.34
+            },
+            {
+              "type": "CHILD",
+              "price": 12.8,
+              "tax": 1.11
+            },
+            {
+              "type": "SENIOR",
+              "price": 14.11,
+              "tax": 1.22
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149750305,
+          "datetime": "2026-12-24T14:15:00",
+          "datetime_utc": "2026-12-24T20:15:00Z",
+          "auditorium": 11,
+          "screen_width_ft": 35.0,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-24/pattoncreek/all/149750305",
           "sold_out": false,
           "almost_sold_out": false,
           "cancelled": false,
@@ -14065,6 +14228,47 @@
               "type": "SENIOR",
               "price": 14.4,
               "tax": 1.31
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149750293,
+          "datetime": "2026-12-24T16:15:00",
+          "datetime_utc": "2026-12-24T22:15:00Z",
+          "auditorium": 5,
+          "screen_width_ft": 38.5,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-24/pattoncreek/all/149750293",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Pay with Disney Rewards Redemption Card",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 19.37,
+              "tax": 1.68
+            },
+            {
+              "type": "CHILD",
+              "price": 16.09,
+              "tax": 1.4
+            },
+            {
+              "type": "SENIOR",
+              "price": 17.73,
+              "tax": 1.54
             }
           ]
         },
@@ -14838,8 +15042,8 @@
           "theater_id": 4103,
           "theater": "AMC Patton Creek 15",
           "showtime_id": 145963291,
-          "datetime": "2026-12-25T09:15:00",
-          "datetime_utc": "2026-12-25T15:15:00Z",
+          "datetime": "2026-12-25T09:00:00",
+          "datetime_utc": "2026-12-25T15:00:00Z",
           "auditorium": 8,
           "screen_width_ft": 61.3,
           "premium_format": "RealD 3D",
@@ -14872,6 +15076,47 @@
               "type": "SENIOR",
               "price": 19.59,
               "tax": 1.7
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149750291,
+          "datetime": "2026-12-25T09:15:00",
+          "datetime_utc": "2026-12-25T15:15:00Z",
+          "auditorium": 5,
+          "screen_width_ft": 38.5,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/pattoncreek/all/149750291",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": true,
+          "discount_message": "20% OFF",
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Pay with Disney Rewards Redemption Card",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 15.43,
+              "tax": 1.34
+            },
+            {
+              "type": "CHILD",
+              "price": 12.8,
+              "tax": 1.11
+            },
+            {
+              "type": "SENIOR",
+              "price": 14.11,
+              "tax": 1.22
             }
           ]
         },
@@ -14925,35 +15170,36 @@
           "datetime_utc": "2026-12-25T16:45:00Z",
           "auditorium": 6,
           "screen_width_ft": 47.3,
-          "premium_format": "Standard",
+          "premium_format": "RealD 3D",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/pattoncreek/all/145963126",
           "sold_out": false,
           "almost_sold_out": false,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
-          "discount_message": "20% OFF",
+          "discount_message": "UP TO 15% OFF",
           "attributes": [
             "Closed Caption",
             "Audio Description",
             "Pay with Disney Rewards Redemption Card",
+            "RealD 3D",
             "Reserved Seating"
           ],
           "ticket_prices": [
             {
               "type": "ADULT",
-              "price": 15.43,
-              "tax": 1.34
+              "price": 20.9,
+              "tax": 1.81
             },
             {
               "type": "CHILD",
-              "price": 12.8,
-              "tax": 1.11
+              "price": 18.28,
+              "tax": 1.59
             },
             {
               "type": "SENIOR",
-              "price": 14.11,
-              "tax": 1.22
+              "price": 19.59,
+              "tax": 1.7
             }
           ]
         },
@@ -15164,6 +15410,47 @@
               "type": "SENIOR",
               "price": 19.59,
               "tax": 1.7
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149750290,
+          "datetime": "2026-12-25T13:15:00",
+          "datetime_utc": "2026-12-25T19:15:00Z",
+          "auditorium": 5,
+          "screen_width_ft": 38.5,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/pattoncreek/all/149750290",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": true,
+          "discount_message": "20% OFF",
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Pay with Disney Rewards Redemption Card",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 15.43,
+              "tax": 1.34
+            },
+            {
+              "type": "CHILD",
+              "price": 12.8,
+              "tax": 1.11
+            },
+            {
+              "type": "SENIOR",
+              "price": 14.11,
+              "tax": 1.22
             }
           ]
         },
@@ -15463,6 +15750,47 @@
           "source": "AMC",
           "theater_id": 4103,
           "theater": "AMC Patton Creek 15",
+          "showtime_id": 149750289,
+          "datetime": "2026-12-25T17:15:00",
+          "datetime_utc": "2026-12-25T23:15:00Z",
+          "auditorium": 5,
+          "screen_width_ft": 38.5,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/pattoncreek/all/149750289",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Pay with Disney Rewards Redemption Card",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 19.37,
+              "tax": 1.68
+            },
+            {
+              "type": "CHILD",
+              "price": 16.09,
+              "tax": 1.4
+            },
+            {
+              "type": "SENIOR",
+              "price": 17.73,
+              "tax": 1.54
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
           "showtime_id": 145963209,
           "datetime": "2026-12-25T17:45:00",
           "datetime_utc": "2026-12-25T23:45:00Z",
@@ -15749,6 +16077,47 @@
               "type": "SENIOR",
               "price": 23.2,
               "tax": 2.01
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149750288,
+          "datetime": "2026-12-25T21:15:00",
+          "datetime_utc": "2026-12-26T03:15:00Z",
+          "auditorium": 5,
+          "screen_width_ft": 38.5,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/pattoncreek/all/149750288",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Pay with Disney Rewards Redemption Card",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 19.37,
+              "tax": 1.68
+            },
+            {
+              "type": "CHILD",
+              "price": 16.09,
+              "tax": 1.4
+            },
+            {
+              "type": "SENIOR",
+              "price": 17.73,
+              "tax": 1.54
             }
           ]
         },
@@ -16143,7 +16512,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-26/vestaviahills/all/146173147",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -29974,6 +30343,86 @@
               "tax": 1.71
             }
           ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149750277,
+          "datetime": "2026-12-24T18:10:00",
+          "datetime_utc": "2026-12-25T00:10:00Z",
+          "auditorium": 3,
+          "screen_width_ft": 35.0,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-24/pattoncreek/all/149750277",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [
+            "International Films",
+            "Reserved Seating",
+            "Telugu Spoken with English Subtitles"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 15.54,
+              "tax": 1.35
+            },
+            {
+              "type": "CHILD",
+              "price": 12.25,
+              "tax": 1.06
+            },
+            {
+              "type": "SENIOR",
+              "price": 13.9,
+              "tax": 1.21
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149750286,
+          "datetime": "2026-12-25T20:45:00",
+          "datetime_utc": "2026-12-26T02:45:00Z",
+          "auditorium": 4,
+          "screen_width_ft": 33.3,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/pattoncreek/all/149750286",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [
+            "International Films",
+            "Reserved Seating",
+            "Telugu Spoken with English Subtitles"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 15.54,
+              "tax": 1.35
+            },
+            {
+              "type": "CHILD",
+              "price": 12.25,
+              "tax": 1.06
+            },
+            {
+              "type": "SENIOR",
+              "price": 13.9,
+              "tax": 1.21
+            }
+          ]
         }
       ]
     },
@@ -30573,6 +31022,88 @@
           "screen_width_ft": 29.8,
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-23/pattoncreek/all/149582773",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": true,
+          "discount_message": "20% OFF",
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Pay with Disney Rewards Redemption Card",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 12.36,
+              "tax": 1.07
+            },
+            {
+              "type": "CHILD",
+              "price": 9.73,
+              "tax": 0.84
+            },
+            {
+              "type": "SENIOR",
+              "price": 11.05,
+              "tax": 0.96
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149750310,
+          "datetime": "2026-12-24T10:10:00",
+          "datetime_utc": "2026-12-24T16:10:00Z",
+          "auditorium": 13,
+          "screen_width_ft": 29.8,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-24/pattoncreek/all/149750310",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": true,
+          "discount_message": "20% OFF",
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Pay with Disney Rewards Redemption Card",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 12.36,
+              "tax": 1.07
+            },
+            {
+              "type": "CHILD",
+              "price": 9.73,
+              "tax": 0.84
+            },
+            {
+              "type": "SENIOR",
+              "price": 11.05,
+              "tax": 0.96
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149750271,
+          "datetime": "2026-12-25T14:30:00",
+          "datetime_utc": "2026-12-25T20:30:00Z",
+          "auditorium": 1,
+          "screen_width_ft": 29.8,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/pattoncreek/all/149750271",
           "sold_out": false,
           "almost_sold_out": false,
           "cancelled": false,
@@ -35238,47 +35769,6 @@
         },
         {
           "source": "AMC",
-          "theater_id": 4103,
-          "theater": "AMC Patton Creek 15",
-          "showtime_id": 148428658,
-          "datetime": "2026-12-24T10:15:00",
-          "datetime_utc": "2026-12-24T16:15:00Z",
-          "auditorium": 1,
-          "screen_width_ft": 29.8,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-24/pattoncreek/all/148428658",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": true,
-          "discount_message": "20% OFF",
-          "attributes": [
-            "AMC Artisan Films",
-            "Closed Caption",
-            "Audio Description",
-            "Reserved Seating"
-          ],
-          "ticket_prices": [
-            {
-              "type": "ADULT",
-              "price": 13.68,
-              "tax": 1.19
-            },
-            {
-              "type": "CHILD",
-              "price": 11.05,
-              "tax": 0.96
-            },
-            {
-              "type": "SENIOR",
-              "price": 12.36,
-              "tax": 1.07
-            }
-          ]
-        },
-        {
-          "source": "AMC",
           "theater_id": 4101,
           "theater": "AMC Summit 16",
           "showtime_id": 147975233,
@@ -35323,13 +35813,13 @@
           "source": "AMC",
           "theater_id": 4103,
           "theater": "AMC Patton Creek 15",
-          "showtime_id": 148428634,
-          "datetime": "2026-12-24T11:15:00",
-          "datetime_utc": "2026-12-24T17:15:00Z",
-          "auditorium": 3,
-          "screen_width_ft": 35.0,
+          "showtime_id": 149750266,
+          "datetime": "2026-12-24T11:00:00",
+          "datetime_utc": "2026-12-24T17:00:00Z",
+          "auditorium": 1,
+          "screen_width_ft": 29.8,
           "premium_format": "Standard",
-          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-24/pattoncreek/all/148428634",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-24/pattoncreek/all/149750266",
           "sold_out": false,
           "almost_sold_out": false,
           "cancelled": false,
@@ -35618,13 +36108,13 @@
           "source": "AMC",
           "theater_id": 4103,
           "theater": "AMC Patton Creek 15",
-          "showtime_id": 148428659,
-          "datetime": "2026-12-24T14:15:00",
-          "datetime_utc": "2026-12-24T20:15:00Z",
+          "showtime_id": 149750267,
+          "datetime": "2026-12-24T14:30:00",
+          "datetime_utc": "2026-12-24T20:30:00Z",
           "auditorium": 1,
           "screen_width_ft": 29.8,
           "premium_format": "Standard",
-          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-24/pattoncreek/all/148428659",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-24/pattoncreek/all/149750267",
           "sold_out": false,
           "almost_sold_out": false,
           "cancelled": false,
@@ -35696,47 +36186,6 @@
               "type": "SENIOR",
               "price": 19.02,
               "tax": 1.73
-            }
-          ]
-        },
-        {
-          "source": "AMC",
-          "theater_id": 4103,
-          "theater": "AMC Patton Creek 15",
-          "showtime_id": 148428635,
-          "datetime": "2026-12-24T15:15:00",
-          "datetime_utc": "2026-12-24T21:15:00Z",
-          "auditorium": 3,
-          "screen_width_ft": 35.0,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-24/pattoncreek/all/148428635",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": true,
-          "discount_message": "20% OFF",
-          "attributes": [
-            "AMC Artisan Films",
-            "Closed Caption",
-            "Audio Description",
-            "Reserved Seating"
-          ],
-          "ticket_prices": [
-            {
-              "type": "ADULT",
-              "price": 13.68,
-              "tax": 1.19
-            },
-            {
-              "type": "CHILD",
-              "price": 11.05,
-              "tax": 0.96
-            },
-            {
-              "type": "SENIOR",
-              "price": 12.36,
-              "tax": 1.07
             }
           ]
         },
@@ -35911,47 +36360,6 @@
         },
         {
           "source": "AMC",
-          "theater_id": 4103,
-          "theater": "AMC Patton Creek 15",
-          "showtime_id": 148428697,
-          "datetime": "2026-12-24T17:15:00",
-          "datetime_utc": "2026-12-24T23:15:00Z",
-          "auditorium": 11,
-          "screen_width_ft": 35.0,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-24/pattoncreek/all/148428697",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [
-            "AMC Artisan Films",
-            "Closed Caption",
-            "Audio Description",
-            "Reserved Seating"
-          ],
-          "ticket_prices": [
-            {
-              "type": "ADULT",
-              "price": 17.18,
-              "tax": 1.49
-            },
-            {
-              "type": "CHILD",
-              "price": 13.9,
-              "tax": 1.21
-            },
-            {
-              "type": "SENIOR",
-              "price": 15.54,
-              "tax": 1.35
-            }
-          ]
-        },
-        {
-          "source": "AMC",
           "theater_id": 4101,
           "theater": "AMC Summit 16",
           "showtime_id": 147975230,
@@ -35996,13 +36404,13 @@
           "source": "AMC",
           "theater_id": 4103,
           "theater": "AMC Patton Creek 15",
-          "showtime_id": 148428660,
-          "datetime": "2026-12-24T18:15:00",
-          "datetime_utc": "2026-12-25T00:15:00Z",
+          "showtime_id": 149750268,
+          "datetime": "2026-12-24T18:00:00",
+          "datetime_utc": "2026-12-25T00:00:00Z",
           "auditorium": 1,
           "screen_width_ft": 29.8,
           "premium_format": "Standard",
-          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-24/pattoncreek/all/148428660",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-24/pattoncreek/all/149750268",
           "sold_out": false,
           "almost_sold_out": false,
           "cancelled": false,
@@ -36115,47 +36523,6 @@
               "type": "SENIOR",
               "price": 16.38,
               "tax": 1.49
-            }
-          ]
-        },
-        {
-          "source": "AMC",
-          "theater_id": 4103,
-          "theater": "AMC Patton Creek 15",
-          "showtime_id": 148428636,
-          "datetime": "2026-12-24T19:00:00",
-          "datetime_utc": "2026-12-25T01:00:00Z",
-          "auditorium": 3,
-          "screen_width_ft": 35.0,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-24/pattoncreek/all/148428636",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [
-            "AMC Artisan Films",
-            "Closed Caption",
-            "Audio Description",
-            "Reserved Seating"
-          ],
-          "ticket_prices": [
-            {
-              "type": "ADULT",
-              "price": 17.18,
-              "tax": 1.49
-            },
-            {
-              "type": "CHILD",
-              "price": 13.9,
-              "tax": 1.21
-            },
-            {
-              "type": "SENIOR",
-              "price": 15.54,
-              "tax": 1.35
             }
           ]
         },
@@ -36290,13 +36657,13 @@
           "source": "AMC",
           "theater_id": 4103,
           "theater": "AMC Patton Creek 15",
-          "showtime_id": 148428698,
+          "showtime_id": 148428661,
           "datetime": "2026-12-24T21:00:00",
           "datetime_utc": "2026-12-25T03:00:00Z",
           "auditorium": 11,
           "screen_width_ft": 35.0,
           "premium_format": "Standard",
-          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-24/pattoncreek/all/148428698",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-24/pattoncreek/all/148428661",
           "sold_out": false,
           "almost_sold_out": false,
           "cancelled": false,
@@ -36417,47 +36784,6 @@
           "source": "AMC",
           "theater_id": 4103,
           "theater": "AMC Patton Creek 15",
-          "showtime_id": 148428661,
-          "datetime": "2026-12-24T22:00:00",
-          "datetime_utc": "2026-12-25T04:00:00Z",
-          "auditorium": 1,
-          "screen_width_ft": 29.8,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-24/pattoncreek/all/148428661",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [
-            "AMC Artisan Films",
-            "Closed Caption",
-            "Audio Description",
-            "Reserved Seating"
-          ],
-          "ticket_prices": [
-            {
-              "type": "ADULT",
-              "price": 17.18,
-              "tax": 1.49
-            },
-            {
-              "type": "CHILD",
-              "price": 13.9,
-              "tax": 1.21
-            },
-            {
-              "type": "SENIOR",
-              "price": 15.54,
-              "tax": 1.35
-            }
-          ]
-        },
-        {
-          "source": "AMC",
-          "theater_id": 4103,
-          "theater": "AMC Patton Creek 15",
           "showtime_id": 145963435,
           "datetime": "2026-12-25T09:00:00",
           "datetime_utc": "2026-12-25T15:00:00Z",
@@ -36500,13 +36826,13 @@
           "source": "AMC",
           "theater_id": 4103,
           "theater": "AMC Patton Creek 15",
-          "showtime_id": 148428654,
-          "datetime": "2026-12-25T11:15:00",
-          "datetime_utc": "2026-12-25T17:15:00Z",
-          "auditorium": 1,
+          "showtime_id": 149750297,
+          "datetime": "2026-12-25T10:30:00",
+          "datetime_utc": "2026-12-25T16:30:00Z",
+          "auditorium": 9,
           "screen_width_ft": 29.8,
           "premium_format": "Standard",
-          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/pattoncreek/all/148428654",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/pattoncreek/all/149750297",
           "sold_out": false,
           "almost_sold_out": false,
           "cancelled": false,
@@ -36671,8 +36997,8 @@
           "showtime_id": 148428702,
           "datetime": "2026-12-25T14:15:00",
           "datetime_utc": "2026-12-25T20:15:00Z",
-          "auditorium": 11,
-          "screen_width_ft": 35.0,
+          "auditorium": 9,
+          "screen_width_ft": 29.8,
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/pattoncreek/all/148428702",
           "sold_out": false,
@@ -37005,10 +37331,10 @@
           "theater_id": 4103,
           "theater": "AMC Patton Creek 15",
           "showtime_id": 148428638,
-          "datetime": "2026-12-25T21:00:00",
-          "datetime_utc": "2026-12-26T03:00:00Z",
-          "auditorium": 3,
-          "screen_width_ft": 35.0,
+          "datetime": "2026-12-25T20:45:00",
+          "datetime_utc": "2026-12-26T02:45:00Z",
+          "auditorium": 9,
+          "screen_width_ft": 29.8,
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/pattoncreek/all/148428638",
           "sold_out": false,
@@ -41376,47 +41702,6 @@
         },
         {
           "source": "AMC",
-          "theater_id": 4103,
-          "theater": "AMC Patton Creek 15",
-          "showtime_id": 148428648,
-          "datetime": "2026-12-31T17:15:00",
-          "datetime_utc": "2026-12-31T23:15:00Z",
-          "auditorium": 3,
-          "screen_width_ft": 35.0,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-31/pattoncreek/all/148428648",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [
-            "AMC Artisan Films",
-            "Closed Caption",
-            "Audio Description",
-            "Reserved Seating"
-          ],
-          "ticket_prices": [
-            {
-              "type": "ADULT",
-              "price": 17.18,
-              "tax": 1.49
-            },
-            {
-              "type": "CHILD",
-              "price": 13.9,
-              "tax": 1.21
-            },
-            {
-              "type": "SENIOR",
-              "price": 15.54,
-              "tax": 1.35
-            }
-          ]
-        },
-        {
-          "source": "AMC",
           "theater_id": 4101,
           "theater": "AMC Summit 16",
           "showtime_id": 147975167,
@@ -41539,47 +41824,6 @@
               "type": "SENIOR",
               "price": 16.93,
               "tax": 1.54
-            }
-          ]
-        },
-        {
-          "source": "AMC",
-          "theater_id": 4103,
-          "theater": "AMC Patton Creek 15",
-          "showtime_id": 148755910,
-          "datetime": "2026-12-31T21:00:00",
-          "datetime_utc": "2027-01-01T03:00:00Z",
-          "auditorium": 3,
-          "screen_width_ft": 35.0,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-31/pattoncreek/all/148755910",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [
-            "AMC Artisan Films",
-            "Closed Caption",
-            "Audio Description",
-            "Reserved Seating"
-          ],
-          "ticket_prices": [
-            {
-              "type": "ADULT",
-              "price": 17.18,
-              "tax": 1.49
-            },
-            {
-              "type": "CHILD",
-              "price": 13.9,
-              "tax": 1.21
-            },
-            {
-              "type": "SENIOR",
-              "price": 15.54,
-              "tax": 1.35
             }
           ]
         },
@@ -44305,6 +44549,126 @@
               "type": "SENIOR",
               "price": 15.28,
               "tax": 1.39
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149750287,
+          "datetime": "2026-12-24T09:10:00",
+          "datetime_utc": "2026-12-24T15:10:00Z",
+          "auditorium": 5,
+          "screen_width_ft": 38.5,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-24/pattoncreek/all/149750287",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": true,
+          "discount_message": "20% OFF",
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 12.36,
+              "tax": 1.07
+            },
+            {
+              "type": "CHILD",
+              "price": 9.73,
+              "tax": 0.84
+            },
+            {
+              "type": "SENIOR",
+              "price": 11.05,
+              "tax": 0.96
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149750296,
+          "datetime": "2026-12-24T12:45:00",
+          "datetime_utc": "2026-12-24T18:45:00Z",
+          "auditorium": 9,
+          "screen_width_ft": 29.8,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-24/pattoncreek/all/149750296",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": true,
+          "discount_message": "20% OFF",
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 12.36,
+              "tax": 1.07
+            },
+            {
+              "type": "CHILD",
+              "price": 9.73,
+              "tax": 0.84
+            },
+            {
+              "type": "SENIOR",
+              "price": 11.05,
+              "tax": 0.96
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149750282,
+          "datetime": "2026-12-25T10:20:00",
+          "datetime_utc": "2026-12-25T16:20:00Z",
+          "auditorium": 4,
+          "screen_width_ft": 33.3,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/pattoncreek/all/149750282",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": true,
+          "discount_message": "20% OFF",
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 12.36,
+              "tax": 1.07
+            },
+            {
+              "type": "CHILD",
+              "price": 9.73,
+              "tax": 0.84
+            },
+            {
+              "type": "SENIOR",
+              "price": 11.05,
+              "tax": 0.96
             }
           ]
         }
@@ -47961,6 +48325,86 @@
               "tax": 1.35
             }
           ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149750309,
+          "datetime": "2026-12-24T11:20:00",
+          "datetime_utc": "2026-12-24T17:20:00Z",
+          "auditorium": 12,
+          "screen_width_ft": 35.0,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-24/pattoncreek/all/149750309",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": true,
+          "discount_message": "20% OFF",
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 13.68,
+              "tax": 1.19
+            },
+            {
+              "type": "CHILD",
+              "price": 11.05,
+              "tax": 0.96
+            },
+            {
+              "type": "SENIOR",
+              "price": 12.36,
+              "tax": 1.07
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149750281,
+          "datetime": "2026-12-25T13:30:00",
+          "datetime_utc": "2026-12-25T19:30:00Z",
+          "auditorium": 4,
+          "screen_width_ft": 33.3,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/pattoncreek/all/149750281",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": true,
+          "discount_message": "20% OFF",
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 13.68,
+              "tax": 1.19
+            },
+            {
+              "type": "CHILD",
+              "price": 11.05,
+              "tax": 0.96
+            },
+            {
+              "type": "SENIOR",
+              "price": 12.36,
+              "tax": 1.07
+            }
+          ]
         }
       ]
     },
@@ -49038,6 +49482,46 @@
       "showtimes": [
         {
           "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149750279,
+          "datetime": "2026-12-24T12:00:00",
+          "datetime_utc": "2026-12-24T18:00:00Z",
+          "auditorium": 3,
+          "screen_width_ft": 35.0,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-24/pattoncreek/all/149750279",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": true,
+          "discount_message": "20% OFF",
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 13.68,
+              "tax": 1.19
+            },
+            {
+              "type": "CHILD",
+              "price": 11.05,
+              "tax": 0.96
+            },
+            {
+              "type": "SENIOR",
+              "price": 12.36,
+              "tax": 1.07
+            }
+          ]
+        },
+        {
+          "source": "AMC",
           "theater_id": 4105,
           "theater": "AMC Vestavia Hills 10",
           "showtime_id": 149010496,
@@ -49162,6 +49646,46 @@
         },
         {
           "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149750278,
+          "datetime": "2026-12-24T15:00:00",
+          "datetime_utc": "2026-12-24T21:00:00Z",
+          "auditorium": 3,
+          "screen_width_ft": 35.0,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-24/pattoncreek/all/149750278",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": true,
+          "discount_message": "20% OFF",
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 13.68,
+              "tax": 1.19
+            },
+            {
+              "type": "CHILD",
+              "price": 11.05,
+              "tax": 0.96
+            },
+            {
+              "type": "SENIOR",
+              "price": 12.36,
+              "tax": 1.07
+            }
+          ]
+        },
+        {
+          "source": "AMC",
           "theater_id": 4101,
           "theater": "AMC Summit 16",
           "showtime_id": 149114612,
@@ -49255,6 +49779,46 @@
           "screen_width_ft": 35.0,
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-24/pattoncreek/all/149002058",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 17.18,
+              "tax": 1.49
+            },
+            {
+              "type": "CHILD",
+              "price": 13.9,
+              "tax": 1.21
+            },
+            {
+              "type": "SENIOR",
+              "price": 15.54,
+              "tax": 1.35
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149750307,
+          "datetime": "2026-12-24T18:00:00",
+          "datetime_utc": "2026-12-25T00:00:00Z",
+          "auditorium": 11,
+          "screen_width_ft": 35.0,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-24/pattoncreek/all/149750307",
           "sold_out": false,
           "almost_sold_out": false,
           "cancelled": false,
@@ -49498,10 +50062,10 @@
           "theater_id": 4103,
           "theater": "AMC Patton Creek 15",
           "showtime_id": 149002067,
-          "datetime": "2026-12-24T22:30:00",
-          "datetime_utc": "2026-12-25T04:30:00Z",
-          "auditorium": 3,
-          "screen_width_ft": 35.0,
+          "datetime": "2026-12-24T22:20:00",
+          "datetime_utc": "2026-12-25T04:20:00Z",
+          "auditorium": 13,
+          "screen_width_ft": 29.8,
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-24/pattoncreek/all/149002067",
           "sold_out": false,
@@ -49542,8 +50106,49 @@
           "datetime_utc": "2026-12-25T16:10:00Z",
           "auditorium": 2,
           "screen_width_ft": 35.0,
-          "premium_format": "Standard",
+          "premium_format": "RealD 3D",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/pattoncreek/all/149002006",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": true,
+          "discount_message": "UP TO 15% OFF",
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "RealD 3D",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 20.03,
+              "tax": 1.74
+            },
+            {
+              "type": "CHILD",
+              "price": 17.4,
+              "tax": 1.51
+            },
+            {
+              "type": "SENIOR",
+              "price": 18.71,
+              "tax": 1.62
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149750301,
+          "datetime": "2026-12-25T12:00:00",
+          "datetime_utc": "2026-12-25T18:00:00Z",
+          "auditorium": 11,
+          "screen_width_ft": 35.0,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/pattoncreek/all/149750301",
           "sold_out": false,
           "almost_sold_out": false,
           "cancelled": false,
@@ -49625,7 +50230,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/vestaviahills/all/149108289",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -49666,6 +50271,46 @@
           "screen_width_ft": 35.0,
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/pattoncreek/all/149002007",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": true,
+          "discount_message": "20% OFF",
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 14.55,
+              "tax": 1.26
+            },
+            {
+              "type": "CHILD",
+              "price": 11.92,
+              "tax": 1.03
+            },
+            {
+              "type": "SENIOR",
+              "price": 13.24,
+              "tax": 1.15
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149750302,
+          "datetime": "2026-12-25T15:15:00",
+          "datetime_utc": "2026-12-25T21:15:00Z",
+          "auditorium": 11,
+          "screen_width_ft": 35.0,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/pattoncreek/all/149750302",
           "sold_out": false,
           "almost_sold_out": false,
           "cancelled": false,
@@ -49820,6 +50465,46 @@
         },
         {
           "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149750303,
+          "datetime": "2026-12-25T18:30:00",
+          "datetime_utc": "2026-12-26T00:30:00Z",
+          "auditorium": 11,
+          "screen_width_ft": 35.0,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/pattoncreek/all/149750303",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 18.28,
+              "tax": 1.59
+            },
+            {
+              "type": "CHILD",
+              "price": 14.99,
+              "tax": 1.3
+            },
+            {
+              "type": "SENIOR",
+              "price": 16.63,
+              "tax": 1.44
+            }
+          ]
+        },
+        {
+          "source": "AMC",
           "theater_id": 4105,
           "theater": "AMC Vestavia Hills 10",
           "showtime_id": 149108262,
@@ -49940,6 +50625,86 @@
               "type": "SENIOR",
               "price": 22.11,
               "tax": 1.92
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149750280,
+          "datetime": "2026-12-25T21:00:00",
+          "datetime_utc": "2026-12-26T03:00:00Z",
+          "auditorium": 3,
+          "screen_width_ft": 35.0,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/pattoncreek/all/149750280",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 18.28,
+              "tax": 1.59
+            },
+            {
+              "type": "CHILD",
+              "price": 14.99,
+              "tax": 1.3
+            },
+            {
+              "type": "SENIOR",
+              "price": 16.63,
+              "tax": 1.44
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149750304,
+          "datetime": "2026-12-25T21:40:00",
+          "datetime_utc": "2026-12-26T03:40:00Z",
+          "auditorium": 11,
+          "screen_width_ft": 35.0,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/pattoncreek/all/149750304",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 18.28,
+              "tax": 1.59
+            },
+            {
+              "type": "CHILD",
+              "price": 14.99,
+              "tax": 1.3
+            },
+            {
+              "type": "SENIOR",
+              "price": 16.63,
+              "tax": 1.44
             }
           ]
         },
@@ -59305,6 +60070,46 @@
         },
         {
           "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149002156,
+          "datetime": "2026-12-24T21:45:00",
+          "datetime_utc": "2026-12-25T03:45:00Z",
+          "auditorium": 3,
+          "screen_width_ft": 35.0,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-24/pattoncreek/all/149002156",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 15.54,
+              "tax": 1.35
+            },
+            {
+              "type": "CHILD",
+              "price": 12.25,
+              "tax": 1.06
+            },
+            {
+              "type": "SENIOR",
+              "price": 13.9,
+              "tax": 1.21
+            }
+          ]
+        },
+        {
+          "source": "AMC",
           "theater_id": 4105,
           "theater": "AMC Vestavia Hills 10",
           "showtime_id": 149010448,
@@ -59342,46 +60147,6 @@
               "type": "SENIOR",
               "price": 15.28,
               "tax": 1.39
-            }
-          ]
-        },
-        {
-          "source": "AMC",
-          "theater_id": 4103,
-          "theater": "AMC Patton Creek 15",
-          "showtime_id": 149002156,
-          "datetime": "2026-12-24T22:20:00",
-          "datetime_utc": "2026-12-25T04:20:00Z",
-          "auditorium": 13,
-          "screen_width_ft": 29.8,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-24/pattoncreek/all/149002156",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [
-            "Closed Caption",
-            "Audio Description",
-            "Reserved Seating"
-          ],
-          "ticket_prices": [
-            {
-              "type": "ADULT",
-              "price": 15.54,
-              "tax": 1.35
-            },
-            {
-              "type": "CHILD",
-              "price": 12.25,
-              "tax": 1.06
-            },
-            {
-              "type": "SENIOR",
-              "price": 13.9,
-              "tax": 1.21
             }
           ]
         },
@@ -69532,6 +70297,46 @@
           "source": "AMC",
           "theater_id": 4103,
           "theater": "AMC Patton Creek 15",
+          "showtime_id": 149750274,
+          "datetime": "2026-12-24T09:20:00",
+          "datetime_utc": "2026-12-24T15:20:00Z",
+          "auditorium": 3,
+          "screen_width_ft": 35.0,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-24/pattoncreek/all/149750274",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": true,
+          "discount_message": "20% OFF",
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 12.36,
+              "tax": 1.07
+            },
+            {
+              "type": "CHILD",
+              "price": 9.73,
+              "tax": 0.84
+            },
+            {
+              "type": "SENIOR",
+              "price": 11.05,
+              "tax": 0.96
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
           "showtime_id": 149002152,
           "datetime": "2026-12-24T11:00:00",
           "datetime_utc": "2026-12-24T17:00:00Z",
@@ -70109,6 +70914,46 @@
           "source": "AMC",
           "theater_id": 4103,
           "theater": "AMC Patton Creek 15",
+          "showtime_id": 149750308,
+          "datetime": "2026-12-25T09:20:00",
+          "datetime_utc": "2026-12-25T15:20:00Z",
+          "auditorium": 11,
+          "screen_width_ft": 35.0,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/pattoncreek/all/149750308",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": true,
+          "discount_message": "20% OFF",
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 12.36,
+              "tax": 1.07
+            },
+            {
+              "type": "CHILD",
+              "price": 9.73,
+              "tax": 0.84
+            },
+            {
+              "type": "SENIOR",
+              "price": 11.05,
+              "tax": 0.96
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
           "showtime_id": 149002139,
           "datetime": "2026-12-25T11:00:00",
           "datetime_utc": "2026-12-25T17:00:00Z",
@@ -70434,6 +71279,46 @@
         },
         {
           "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149002096,
+          "datetime": "2026-12-25T18:00:00",
+          "datetime_utc": "2026-12-26T00:00:00Z",
+          "auditorium": 9,
+          "screen_width_ft": 29.8,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/pattoncreek/all/149002096",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 15.54,
+              "tax": 1.35
+            },
+            {
+              "type": "CHILD",
+              "price": 12.25,
+              "tax": 1.06
+            },
+            {
+              "type": "SENIOR",
+              "price": 13.9,
+              "tax": 1.21
+            }
+          ]
+        },
+        {
+          "source": "AMC",
           "theater_id": 4105,
           "theater": "AMC Vestavia Hills 10",
           "showtime_id": 149108336,
@@ -70471,46 +71356,6 @@
               "type": "SENIOR",
               "price": 15.28,
               "tax": 1.39
-            }
-          ]
-        },
-        {
-          "source": "AMC",
-          "theater_id": 4103,
-          "theater": "AMC Patton Creek 15",
-          "showtime_id": 149002096,
-          "datetime": "2026-12-25T18:30:00",
-          "datetime_utc": "2026-12-26T00:30:00Z",
-          "auditorium": 9,
-          "screen_width_ft": 29.8,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/pattoncreek/all/149002096",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [
-            "Closed Caption",
-            "Audio Description",
-            "Reserved Seating"
-          ],
-          "ticket_prices": [
-            {
-              "type": "ADULT",
-              "price": 15.54,
-              "tax": 1.35
-            },
-            {
-              "type": "CHILD",
-              "price": 12.25,
-              "tax": 1.06
-            },
-            {
-              "type": "SENIOR",
-              "price": 13.9,
-              "tax": 1.21
             }
           ]
         },
@@ -70558,6 +71403,46 @@
         },
         {
           "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149002075,
+          "datetime": "2026-12-25T21:00:00",
+          "datetime_utc": "2026-12-26T03:00:00Z",
+          "auditorium": 1,
+          "screen_width_ft": 29.8,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/pattoncreek/all/149002075",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 15.54,
+              "tax": 1.35
+            },
+            {
+              "type": "CHILD",
+              "price": 12.25,
+              "tax": 1.06
+            },
+            {
+              "type": "SENIOR",
+              "price": 13.9,
+              "tax": 1.21
+            }
+          ]
+        },
+        {
+          "source": "AMC",
           "theater_id": 4105,
           "theater": "AMC Vestavia Hills 10",
           "showtime_id": 149108334,
@@ -70596,46 +71481,6 @@
               "type": "SENIOR",
               "price": 20.78,
               "tax": 1.89
-            }
-          ]
-        },
-        {
-          "source": "AMC",
-          "theater_id": 4103,
-          "theater": "AMC Patton Creek 15",
-          "showtime_id": 149002075,
-          "datetime": "2026-12-25T21:15:00",
-          "datetime_utc": "2026-12-26T03:15:00Z",
-          "auditorium": 9,
-          "screen_width_ft": 29.8,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/pattoncreek/all/149002075",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [
-            "Closed Caption",
-            "Audio Description",
-            "Reserved Seating"
-          ],
-          "ticket_prices": [
-            {
-              "type": "ADULT",
-              "price": 15.54,
-              "tax": 1.35
-            },
-            {
-              "type": "CHILD",
-              "price": 12.25,
-              "tax": 1.06
-            },
-            {
-              "type": "SENIOR",
-              "price": 13.9,
-              "tax": 1.21
             }
           ]
         },
@@ -81326,7 +82171,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-21/summit/all/149648685",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -82910,6 +83755,406 @@
               "type": "SENIOR",
               "price": 16.38,
               "tax": 1.49
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149750285,
+          "datetime": "2026-12-24T09:30:00",
+          "datetime_utc": "2026-12-24T15:30:00Z",
+          "auditorium": 4,
+          "screen_width_ft": 33.3,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-24/pattoncreek/all/149750285",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": true,
+          "discount_message": "20% OFF",
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 13.68,
+              "tax": 1.19
+            },
+            {
+              "type": "CHILD",
+              "price": 11.05,
+              "tax": 0.96
+            },
+            {
+              "type": "SENIOR",
+              "price": 12.36,
+              "tax": 1.07
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149750284,
+          "datetime": "2026-12-24T13:20:00",
+          "datetime_utc": "2026-12-24T19:20:00Z",
+          "auditorium": 4,
+          "screen_width_ft": 33.3,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-24/pattoncreek/all/149750284",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": true,
+          "discount_message": "20% OFF",
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 13.68,
+              "tax": 1.19
+            },
+            {
+              "type": "CHILD",
+              "price": 11.05,
+              "tax": 0.96
+            },
+            {
+              "type": "SENIOR",
+              "price": 12.36,
+              "tax": 1.07
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149750283,
+          "datetime": "2026-12-24T17:00:00",
+          "datetime_utc": "2026-12-24T23:00:00Z",
+          "auditorium": 4,
+          "screen_width_ft": 33.3,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-24/pattoncreek/all/149750283",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 17.18,
+              "tax": 1.49
+            },
+            {
+              "type": "CHILD",
+              "price": 13.9,
+              "tax": 1.21
+            },
+            {
+              "type": "SENIOR",
+              "price": 15.54,
+              "tax": 1.35
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149750292,
+          "datetime": "2026-12-24T19:50:00",
+          "datetime_utc": "2026-12-25T01:50:00Z",
+          "auditorium": 5,
+          "screen_width_ft": 38.5,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-24/pattoncreek/all/149750292",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 17.18,
+              "tax": 1.49
+            },
+            {
+              "type": "CHILD",
+              "price": 13.9,
+              "tax": 1.21
+            },
+            {
+              "type": "SENIOR",
+              "price": 15.54,
+              "tax": 1.35
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149750269,
+          "datetime": "2026-12-24T21:30:00",
+          "datetime_utc": "2026-12-25T03:30:00Z",
+          "auditorium": 1,
+          "screen_width_ft": 29.8,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-24/pattoncreek/all/149750269",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 17.18,
+              "tax": 1.49
+            },
+            {
+              "type": "CHILD",
+              "price": 13.9,
+              "tax": 1.21
+            },
+            {
+              "type": "SENIOR",
+              "price": 15.54,
+              "tax": 1.35
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149750276,
+          "datetime": "2026-12-25T09:40:00",
+          "datetime_utc": "2026-12-25T15:40:00Z",
+          "auditorium": 3,
+          "screen_width_ft": 35.0,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/pattoncreek/all/149750276",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": true,
+          "discount_message": "20% OFF",
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 13.68,
+              "tax": 1.19
+            },
+            {
+              "type": "CHILD",
+              "price": 11.05,
+              "tax": 0.96
+            },
+            {
+              "type": "SENIOR",
+              "price": 12.36,
+              "tax": 1.07
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149750275,
+          "datetime": "2026-12-25T13:30:00",
+          "datetime_utc": "2026-12-25T19:30:00Z",
+          "auditorium": 3,
+          "screen_width_ft": 35.0,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/pattoncreek/all/149750275",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": true,
+          "discount_message": "20% OFF",
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 13.68,
+              "tax": 1.19
+            },
+            {
+              "type": "CHILD",
+              "price": 11.05,
+              "tax": 0.96
+            },
+            {
+              "type": "SENIOR",
+              "price": 12.36,
+              "tax": 1.07
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149750270,
+          "datetime": "2026-12-25T17:20:00",
+          "datetime_utc": "2026-12-25T23:20:00Z",
+          "auditorium": 1,
+          "screen_width_ft": 29.8,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/pattoncreek/all/149750270",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 17.18,
+              "tax": 1.49
+            },
+            {
+              "type": "CHILD",
+              "price": 13.9,
+              "tax": 1.21
+            },
+            {
+              "type": "SENIOR",
+              "price": 15.54,
+              "tax": 1.35
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149750299,
+          "datetime": "2026-12-25T19:00:00",
+          "datetime_utc": "2026-12-26T01:00:00Z",
+          "auditorium": 10,
+          "screen_width_ft": 33.3,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/pattoncreek/all/149750299",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 17.18,
+              "tax": 1.49
+            },
+            {
+              "type": "CHILD",
+              "price": 13.9,
+              "tax": 1.21
+            },
+            {
+              "type": "SENIOR",
+              "price": 15.54,
+              "tax": 1.35
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149750300,
+          "datetime": "2026-12-25T22:40:00",
+          "datetime_utc": "2026-12-26T04:40:00Z",
+          "auditorium": 10,
+          "screen_width_ft": 33.3,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/pattoncreek/all/149750300",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 17.18,
+              "tax": 1.49
+            },
+            {
+              "type": "CHILD",
+              "price": 13.9,
+              "tax": 1.21
+            },
+            {
+              "type": "SENIOR",
+              "price": 15.54,
+              "tax": 1.35
             }
           ]
         }
@@ -94222,6 +95467,126 @@
               "tax": 1.34
             }
           ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149750273,
+          "datetime": "2026-12-24T10:20:00",
+          "datetime_utc": "2026-12-24T16:20:00Z",
+          "auditorium": 2,
+          "screen_width_ft": 35.0,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-24/pattoncreek/all/149750273",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": true,
+          "discount_message": "20% OFF",
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 12.36,
+              "tax": 1.07
+            },
+            {
+              "type": "CHILD",
+              "price": 9.73,
+              "tax": 0.84
+            },
+            {
+              "type": "SENIOR",
+              "price": 11.05,
+              "tax": 0.96
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149750298,
+          "datetime": "2026-12-24T19:10:00",
+          "datetime_utc": "2026-12-25T01:10:00Z",
+          "auditorium": 10,
+          "screen_width_ft": 33.3,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-24/pattoncreek/all/149750298",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 15.54,
+              "tax": 1.35
+            },
+            {
+              "type": "CHILD",
+              "price": 12.25,
+              "tax": 1.06
+            },
+            {
+              "type": "SENIOR",
+              "price": 13.9,
+              "tax": 1.21
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149750272,
+          "datetime": "2026-12-25T11:30:00",
+          "datetime_utc": "2026-12-25T17:30:00Z",
+          "auditorium": 1,
+          "screen_width_ft": 29.8,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/pattoncreek/all/149750272",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": true,
+          "discount_message": "20% OFF",
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 12.36,
+              "tax": 1.07
+            },
+            {
+              "type": "CHILD",
+              "price": 9.73,
+              "tax": 0.84
+            },
+            {
+              "type": "SENIOR",
+              "price": 11.05,
+              "tax": 0.96
+            }
+          ]
         }
       ]
     }
@@ -94497,6 +95862,22 @@
       "popularity": 9.0
     },
     {
+      "tmdb_id": 615121,
+      "imdb_id": "tt5500064",
+      "title": "The Thomas Crown Affair",
+      "release_date": "2027-03-05",
+      "runtime": 130,
+      "genres": [
+        "Crime",
+        "Romance",
+        "Thriller"
+      ],
+      "plot": "A debonair, adventuresome man believes he has pulled off the perfect multi-million dollar heist, only to match wits with an insurance investigator who will do anything to get her man.",
+      "poster": "https://image.tmdb.org/t/p/w342/sT1TQeAy1PdRfPIb6rrM2DB7DB.jpg",
+      "url": "https://www.themoviedb.org/movie/615121",
+      "popularity": 4.1
+    },
+    {
       "tmdb_id": 1297467,
       "imdb_id": "tt32492552",
       "title": "The Exorcist: Martyrs",
@@ -94506,7 +95887,7 @@
         "Horror"
       ],
       "plot": "Thirteen years ago, New York City detective Julie Miller ended the terror reign of satanic serial killer Father Sunday. The case made her a hero, and she has thrown herself into her work ever since. Now a new killer scrawls her name in an altar boy's blood on the walls of a church crypt, dragging her back into the darkness she believed she had buried with him.",
-      "poster": "https://image.tmdb.org/t/p/w342/nituVk6sSSyOk1Q3SWjs5DmefVU.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/it66YNhwNZkKzUlPcMTx6voKq4a.jpg",
       "url": "https://www.themoviedb.org/movie/1297467",
       "popularity": 7.4
     },

@@ -1,3 +1,90 @@
+## 2026-12-21 04:46 PM CST
+
+**Showtime changes:**
+- Mr. Irrelevant
+  - + AMC Patton Creek 15 @ 2026-12-24T21:45:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-24T22:20:00 (Standard)
+- Ebenezer
+  - + AMC Patton Creek 15 @ 2026-12-24T09:10:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-24T12:45:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-25T10:20:00 (Standard)
+- Disney's Hexed
+  - + AMC Patton Creek 15 @ 2026-12-24T10:10:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-25T14:30:00 (Standard)
+- Jumanji: Open World
+  - + AMC Patton Creek 15 @ 2026-12-24T12:00:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-24T15:00:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-24T18:00:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-24T22:20:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-25T10:10:00 (RealD 3D)
+  - + AMC Patton Creek 15 @ 2026-12-25T12:00:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-25T15:15:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-25T18:30:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-25T21:00:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-25T21:40:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-24T22:30:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-25T10:10:00 (Standard)
+- Dada
+  - + AMC Patton Creek 15 @ 2026-12-24T18:10:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-25T20:45:00 (Standard)
+- Avengers: Doomsday
+  - + AMC Patton Creek 15 @ 2026-12-24T09:00:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-24T10:30:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-24T12:15:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-24T14:15:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-24T16:15:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-25T09:00:00 (RealD 3D)
+  - + AMC Patton Creek 15 @ 2026-12-25T09:15:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-25T10:45:00 (RealD 3D)
+  - + AMC Patton Creek 15 @ 2026-12-25T13:15:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-25T17:15:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-25T21:15:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-25T09:15:00 (RealD 3D)
+  - − AMC Patton Creek 15 @ 2026-12-25T10:45:00 (Standard)
+- The Hunger Games: Sunrise on the Reaping
+  - + AMC Patton Creek 15 @ 2026-12-24T09:30:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-24T13:20:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-24T17:00:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-24T19:50:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-24T21:30:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-25T09:40:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-25T13:30:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-25T17:20:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-25T19:00:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-25T22:40:00 (Standard)
+- ZERO A.D.: The Birth of Christ
+  - + AMC Patton Creek 15 @ 2026-12-24T10:20:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-24T19:10:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-25T11:30:00 (Standard)
+- Focker In-Law
+  - + AMC Patton Creek 15 @ 2026-12-24T11:20:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-25T13:30:00 (Standard)
+- Dune: Part Three
+  - + AMC Patton Creek 15 @ 2026-12-24T11:00:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-24T14:30:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-24T18:00:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-25T10:30:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-25T20:45:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-24T10:15:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-24T11:15:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-24T14:15:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-24T15:15:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-24T17:15:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-24T18:15:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-24T19:00:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-24T22:00:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-25T11:15:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-25T21:00:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-31T17:15:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-31T21:00:00 (Standard)
+- The Angry Birds Movie 3
+  - + AMC Patton Creek 15 @ 2026-12-24T09:20:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-25T09:20:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-25T18:00:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-25T21:00:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-25T18:30:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-25T21:15:00 (Standard)
+
 ## 2026-12-21 05:18 AM CST
 
 **Movies removed:**
