@@ -1,3 +1,9 @@
+## 2026-12-20 06:50 PM CST
+
+**Showtime changes:**
+- Elsinore
+  - − Sidewalk Film Center + Cinema @ 2026-12-20T10:00:00 (Standard)
+
 ## 2026-12-20 01:41 PM CST
 
 **Showtime changes:**

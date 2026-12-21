@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "generated_at": "2026-12-20T13:41:52.870630-06:00",
+    "generated_at": "2026-12-20T18:50:22.019467-06:00",
     "movie_count": 43,
-    "showtime_count": 2457,
+    "showtime_count": 2456,
     "theaters": {
       "AMC Summit 16": 861,
       "AMC Patton Creek 15": 928,
       "AMC Vestavia Hills 10": 565,
-      "Sidewalk Film Center + Cinema": 103
+      "Sidewalk Film Center + Cinema": 102
     }
   },
   "movies": [
@@ -5258,7 +5258,7 @@
           "screen_width_ft": 33.3,
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-20/pattoncreek/all/149348190",
-          "sold_out": false,
+          "sold_out": true,
           "almost_sold_out": false,
           "cancelled": false,
           "has_trailers": false,
@@ -5511,7 +5511,7 @@
           "screen_width_ft": 33.3,
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-20/pattoncreek/all/149348180",
-          "sold_out": false,
+          "sold_out": true,
           "almost_sold_out": false,
           "cancelled": false,
           "has_trailers": false,
@@ -12980,7 +12980,7 @@
           "premium_format": "Dolby Cinema at AMC",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-22/vestaviahills/all/149542648",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -35441,7 +35441,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-20/summit/all/147975216",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -39184,7 +39184,7 @@
           "screen_width_ft": 43.5,
           "premium_format": "Dolby Cinema at AMC",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-22/vestaviahills/all/149542651",
-          "sold_out": true,
+          "sold_out": false,
           "almost_sold_out": false,
           "cancelled": false,
           "has_trailers": false,
@@ -50352,26 +50352,6 @@
       "trailer_url": null,
       "predictions": [],
       "showtimes": [
-        {
-          "source": "Sidewalk",
-          "theater_id": 0,
-          "theater": "Sidewalk Film Center + Cinema",
-          "showtime_id": "woemVmOKPD",
-          "datetime": "2026-12-20T10:00:00",
-          "datetime_utc": "2026-12-20T16:00:00Z",
-          "auditorium": null,
-          "screen_width_ft": 26.25,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.sidewalkfest.com/events/Elsinore",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [],
-          "ticket_prices": []
-        },
         {
           "source": "Sidewalk",
           "theater_id": 0,
