@@ -1,3 +1,40 @@
+## 2026-12-23 02:58 PM CST
+
+**Showtime changes:**
+- The Angry Birds Movie 3
+  - + AMC Summit 16 @ 2026-12-23T21:50:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-23T20:45:00 (RealD 3D)
+  - − AMC Summit 16 @ 2026-12-23T22:20:00 (Standard)
+- Dada
+  - + AMC Summit 16 @ 2026-12-23T22:20:00 (Standard)
+- Bunker
+  - + AMC Patton Creek 15 @ 2027-01-14T15:30:00 (Standard)
+  - + AMC Patton Creek 15 @ 2027-01-14T18:40:00 (Standard)
+  - + AMC Patton Creek 15 @ 2027-01-15T13:30:00 (Standard)
+  - + AMC Patton Creek 15 @ 2027-01-15T16:30:00 (Standard)
+  - + AMC Patton Creek 15 @ 2027-01-15T19:30:00 (Standard)
+  - + AMC Patton Creek 15 @ 2027-01-15T22:30:00 (Standard)
+  - + AMC Patton Creek 15 @ 2027-01-16T13:30:00 (Standard)
+  - + AMC Patton Creek 15 @ 2027-01-16T16:30:00 (Standard)
+  - + AMC Patton Creek 15 @ 2027-01-16T19:30:00 (Standard)
+  - + AMC Patton Creek 15 @ 2027-01-16T22:30:00 (Standard)
+  - + AMC Patton Creek 15 @ 2027-01-17T13:30:00 (Standard)
+  - + AMC Patton Creek 15 @ 2027-01-17T16:30:00 (Standard)
+  - + AMC Patton Creek 15 @ 2027-01-17T19:30:00 (Standard)
+  - + AMC Patton Creek 15 @ 2027-01-17T22:30:00 (Standard)
+  - + AMC Patton Creek 15 @ 2027-01-18T14:15:00 (Standard)
+  - + AMC Patton Creek 15 @ 2027-01-18T17:15:00 (Standard)
+  - + AMC Patton Creek 15 @ 2027-01-18T20:15:00 (Standard)
+  - + AMC Patton Creek 15 @ 2027-01-19T14:15:00 (Standard)
+  - + AMC Patton Creek 15 @ 2027-01-19T17:15:00 (Standard)
+  - + AMC Patton Creek 15 @ 2027-01-19T20:15:00 (Standard)
+  - + AMC Patton Creek 15 @ 2027-01-20T14:15:00 (Standard)
+  - + AMC Patton Creek 15 @ 2027-01-20T17:15:00 (Standard)
+  - + AMC Patton Creek 15 @ 2027-01-20T20:15:00 (Standard)
+- I Play Rocky
+  - + AMC Summit 16 @ 2026-12-23T20:30:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-23T21:50:00 (Standard)
+
 ## 2026-12-23 05:01 AM CST
 
 **Movies added:**
