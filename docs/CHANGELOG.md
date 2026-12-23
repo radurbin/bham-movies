@@ -1,3 +1,10 @@
+## 2026-12-22 07:51 PM CST
+
+**Movies added:**
+- Book + Film Club January: The Story of Network
+- Ringu & Ju-On: The Grudge Double Feature
+- Sidewalk Film 101: Rashomon (1950)
+
 ## 2026-12-22 03:09 PM CST
 
 **Showtime changes:**
