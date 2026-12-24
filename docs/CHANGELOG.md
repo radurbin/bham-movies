@@ -1,3 +1,20 @@
+## 2026-12-23 08:01 PM CST
+
+**Showtime changes:**
+- Avengers: Doomsday
+  - + AMC Patton Creek 15 @ 2026-12-31T21:15:00 (Standard)
+  - + AMC Patton Creek 15 @ 2026-12-31T21:50:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-31T21:30:00 (Standard)
+- King
+  - + AMC Summit 16 @ 2026-12-23T22:30:00 (Standard)
+- Jumanji: Open World
+  - + AMC Patton Creek 15 @ 2026-12-31T21:30:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-31T21:45:00 (Standard)
+- Dune: Part Three
+  - + AMC Patton Creek 15 @ 2026-12-31T21:00:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-23T22:30:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-31T21:15:00 (Standard)
+
 ## 2026-12-23 02:58 PM CST
 
 **Showtime changes:**

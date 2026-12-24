@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "generated_at": "2026-12-23T14:58:00.859912-06:00",
+    "generated_at": "2026-12-23T20:01:35.192229-06:00",
     "movie_count": 42,
-    "showtime_count": 2558,
+    "showtime_count": 2559,
     "theaters": {
       "AMC Summit 16": 910,
-      "AMC Patton Creek 15": 984,
+      "AMC Patton Creek 15": 985,
       "AMC Vestavia Hills 10": 578,
       "Sidewalk Film Center + Cinema": 86
     }
@@ -4614,7 +4614,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-23/summit/all/146161916",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -4740,7 +4740,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-23/summit/all/147975075",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -5289,7 +5289,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-23/summit/all/146161917",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -7141,7 +7141,7 @@
           "premium_format": "Dolby Cinema at AMC",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-24/vestaviahills/all/149542809",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -22417,12 +22417,53 @@
           "theater_id": 4103,
           "theater": "AMC Patton Creek 15",
           "showtime_id": 148755911,
-          "datetime": "2026-12-31T21:30:00",
-          "datetime_utc": "2027-01-01T03:30:00Z",
+          "datetime": "2026-12-31T21:15:00",
+          "datetime_utc": "2027-01-01T03:15:00Z",
           "auditorium": 7,
           "screen_width_ft": 61.3,
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-31/pattoncreek/all/148755911",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Pay with Disney Rewards Redemption Card",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 18.28,
+              "tax": 1.59
+            },
+            {
+              "type": "CHILD",
+              "price": 14.99,
+              "tax": 1.3
+            },
+            {
+              "type": "SENIOR",
+              "price": 16.63,
+              "tax": 1.44
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149906451,
+          "datetime": "2026-12-31T21:50:00",
+          "datetime_utc": "2027-01-01T03:50:00Z",
+          "auditorium": 3,
+          "screen_width_ft": 35.0,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-31/pattoncreek/all/149906451",
           "sold_out": false,
           "almost_sold_out": false,
           "cancelled": false,
@@ -34147,48 +34188,6 @@
         },
         {
           "source": "AMC",
-          "theater_id": 4101,
-          "theater": "AMC Summit 16",
-          "showtime_id": 147975134,
-          "datetime": "2026-12-23T22:30:00",
-          "datetime_utc": "2026-12-24T04:30:00Z",
-          "auditorium": 5,
-          "screen_width_ft": 20.0,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-23/summit/all/147975134",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [
-            "AMC Artisan Films",
-            "Closed Caption",
-            "Audio Description",
-            "AMC Signature Recliners",
-            "Reserved Seating"
-          ],
-          "ticket_prices": [
-            {
-              "type": "ADULT",
-              "price": 18.03,
-              "tax": 1.64
-            },
-            {
-              "type": "CHILD",
-              "price": 14.73,
-              "tax": 1.34
-            },
-            {
-              "type": "SENIOR",
-              "price": 16.38,
-              "tax": 1.49
-            }
-          ]
-        },
-        {
-          "source": "AMC",
           "theater_id": 4105,
           "theater": "AMC Vestavia Hills 10",
           "showtime_id": 149542655,
@@ -42169,8 +42168,8 @@
           "theater_id": 4103,
           "theater": "AMC Patton Creek 15",
           "showtime_id": 149763791,
-          "datetime": "2026-12-31T21:15:00",
-          "datetime_utc": "2027-01-01T03:15:00Z",
+          "datetime": "2026-12-31T21:00:00",
+          "datetime_utc": "2027-01-01T03:00:00Z",
           "auditorium": 5,
           "screen_width_ft": 38.5,
           "premium_format": "Standard",
@@ -58881,8 +58880,8 @@
           "theater_id": 4103,
           "theater": "AMC Patton Creek 15",
           "showtime_id": 149002071,
-          "datetime": "2026-12-31T21:45:00",
-          "datetime_utc": "2027-01-01T03:45:00Z",
+          "datetime": "2026-12-31T21:30:00",
+          "datetime_utc": "2027-01-01T03:30:00Z",
           "auditorium": 4,
           "screen_width_ft": 33.3,
           "premium_format": "Standard",
@@ -63176,6 +63175,47 @@
           "screen_width_ft": 20.0,
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-23/summit/all/149740426",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [
+            "Hindi Spoken with English Subtitles",
+            "International Films",
+            "AMC Signature Recliners",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 16.38,
+              "tax": 1.49
+            },
+            {
+              "type": "CHILD",
+              "price": 13.08,
+              "tax": 1.19
+            },
+            {
+              "type": "SENIOR",
+              "price": 14.73,
+              "tax": 1.34
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4101,
+          "theater": "AMC Summit 16",
+          "showtime_id": 149906246,
+          "datetime": "2026-12-23T22:30:00",
+          "datetime_utc": "2026-12-24T04:30:00Z",
+          "auditorium": 5,
+          "screen_width_ft": 20.0,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-23/summit/all/149906246",
           "sold_out": false,
           "almost_sold_out": false,
           "cancelled": false,
@@ -105489,7 +105529,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-23/summit/all/149648828",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -106469,7 +106509,7 @@
       "plot": "Follows Alma, a young girl who writes to Santa asking for help after her town loses Christmas spirit. Two misfit elves are sent undercover as humans to help restore the town's holiday joy.",
       "poster": null,
       "url": "https://www.themoviedb.org/movie/1634124",
-      "popularity": 6.0
+      "popularity": 5.9
     },
     {
       "tmdb_id": 1287365,
@@ -106516,7 +106556,7 @@
       "plot": "Pulled back into the fight when the Beekeeper organization goes rogue and sets its sights on controlling the government, Clay must take on the very group that made him.",
       "poster": "https://image.tmdb.org/t/p/w342/xlutnD8qZkrZmaDVyzIRCJlrUPp.jpg",
       "url": "https://www.themoviedb.org/movie/1440769",
-      "popularity": 16.1
+      "popularity": 17.1
     },
     {
       "tmdb_id": 621304,
@@ -106547,7 +106587,7 @@
       "plot": "After the death of their father, three siblings take a boat trip to spread their dad's ashes. However, they discover they have inadvertently stumbled onto the hunting grounds of a strange pair of masked killers, and must fight for their lives on a busted motorboat.",
       "poster": "https://image.tmdb.org/t/p/w342/xe9V5utoUjyb92g5eBWbro1MSKd.jpg",
       "url": "https://www.themoviedb.org/movie/1520592",
-      "popularity": 5.9
+      "popularity": 6.8
     },
     {
       "tmdb_id": 1630464,
@@ -106561,7 +106601,7 @@
       "plot": "Across a single day in Lagos, Clarissa prepares to host a high society party at her home, as her complicated past begins to consume her, in the form of now-distant friends and loves from her youth. Simultaneously, Septimus, a young soldier, is haunted by his own memories of the horrors he has witnessed and endured. As perspectives traverse past and present, across the bourgeois and those too easily forgotten by society, a delicate portrait of contemporary Nigeria emerges.",
       "poster": "https://image.tmdb.org/t/p/w342/nQefxlLdKtbyG5BG4buMB4khvhL.jpg",
       "url": "https://www.themoviedb.org/movie/1630464",
-      "popularity": 5.5
+      "popularity": 5.2
     },
     {
       "tmdb_id": 1124006,
@@ -106610,7 +106650,7 @@
       "plot": "A dinosaur-and-lava-filled madcap adventure takes Manny, Sid, Diego, Ellie, Buck, acorn-obsessed Scrat – this time joined by Baby Scrat and the enormous Jurassic Scrat – and the rest of the herd to visit never before-seen corners of the treacherous Lost World.",
       "poster": "https://image.tmdb.org/t/p/w342/h90ZGL00jrbCIwRoQJ86xN8Wdov.jpg",
       "url": "https://www.themoviedb.org/movie/1384758",
-      "popularity": 13.8
+      "popularity": 13.3
     },
     {
       "tmdb_id": 1425859,
@@ -106626,7 +106666,7 @@
       "plot": "When reclusive architect Tate Gordon moves to small coastal town to complete his latest project, he encounters an alluring young woman who pulls him out of his shell, and into the center of a deadly mystery that hangs over the town.",
       "poster": "https://image.tmdb.org/t/p/w342/5hPNq5h2y8Ux6nPBRMEwZ8npVTp.jpg",
       "url": "https://www.themoviedb.org/movie/1425859",
-      "popularity": 7.3
+      "popularity": 7.8
     },
     {
       "tmdb_id": 1340208,
@@ -106673,7 +106713,7 @@
       "plot": "Two children discover a wood full of pools leading to other worlds. One takes them to a dead city beneath a dying sun, where they wake a queen who exterminated its population and accidentally bring her back to London.",
       "poster": "https://image.tmdb.org/t/p/w342/DuNa7LRXtUKaokpMUYTQX77lE7.jpg",
       "url": "https://www.themoviedb.org/movie/1147572",
-      "popularity": 16.0
+      "popularity": 15.1
     },
     {
       "tmdb_id": 1480503,
@@ -106706,7 +106746,7 @@
       "plot": "Lizzy Lee, a young Korean-American woman, has spent her life following the path her family chose for her, but when she earns a spot in a globally televised competition to form the next K-pop girl group, she travels to Seoul, South Korea, to pursue the dream she must still keep hidden.",
       "poster": "https://image.tmdb.org/t/p/w342/9MED2GFhwsMJvYKEc9Wt7aB0S2a.jpg",
       "url": "https://www.themoviedb.org/movie/1517333",
-      "popularity": 6.6
+      "popularity": 6.1
     },
     {
       "tmdb_id": 1497464,
@@ -106723,7 +106763,7 @@
       "plot": "After years of maneuvering the canal-ridden, superstitious city of Venice, Italy, a scrappy black cat named Nero begins to question whether he’s lived the right lives. Indebted to Rocco, a ruthless local feline mob boss, Nero finds himself in a quandary and is forced to forge a truly unexpected friendship that may finally lead him to his purpose—unless Venice gets the better of him first.",
       "poster": "https://image.tmdb.org/t/p/w342/jNDWZ8hV7LHATIhaA3pDV5iWWcZ.jpg",
       "url": "https://www.themoviedb.org/movie/1497464",
-      "popularity": 7.9
+      "popularity": 8.2
     },
     {
       "tmdb_id": 1297467,
@@ -106738,7 +106778,7 @@
       "plot": "Thirteen years ago, New York City detective Julie Miller ended the terror reign of satanic serial killer Father Sunday. The case made her a hero, and she has thrown herself into her work ever since. Now a new killer scrawls her name in an altar boy's blood on the walls of a church crypt, dragging her back into the darkness she believed she had buried with him.",
       "poster": "https://image.tmdb.org/t/p/w342/po4sBLwLy5gFmJaVWumsOf3KU5a.jpg",
       "url": "https://www.themoviedb.org/movie/1297467",
-      "popularity": 12.8
+      "popularity": 11.6
     },
     {
       "tmdb_id": 1401586,
@@ -106755,7 +106795,7 @@
       "plot": "Just when life in Green Hills seems back to normal, a mysterious hammer-wielding hedgehog named Amy arrives to deliver a warning; Sonic's arch nemesis Dr. Robotnik is alive and planning to rewrite history in order to rule the world. Now it's up to Sonic and his friends, along with Shadow, to embark on a high-speed thrill ride through time to stop Robotnik and his seemingly unstoppable new creation.",
       "poster": "https://image.tmdb.org/t/p/w342/6YdRrbMRRiyEFYM4Nq6J6nYOGlA.jpg",
       "url": "https://www.themoviedb.org/movie/1401586",
-      "popularity": 20.7
+      "popularity": 20.1
     },
     {
       "tmdb_id": 458896,
