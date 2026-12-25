@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "generated_at": "2026-12-25T05:12:29.862485-06:00",
-    "movie_count": 34,
-    "showtime_count": 2400,
+    "generated_at": "2026-12-25T14:58:43.759119-06:00",
+    "movie_count": 35,
+    "showtime_count": 2406,
     "theaters": {
       "AMC Summit 16": 966,
-      "AMC Patton Creek 15": 858,
+      "AMC Patton Creek 15": 864,
       "AMC Vestavia Hills 10": 497,
       "Sidewalk Film Center + Cinema": 79
     }
@@ -3641,7 +3641,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/vestaviahills/all/149848967",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -3684,7 +3684,7 @@
           "premium_format": "RealD 3D",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/summit/all/149766990",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -3727,7 +3727,7 @@
           "premium_format": "Dolby Cinema at AMC",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/vestaviahills/all/149848913",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -3897,7 +3897,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/summit/all/149767051",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -4105,7 +4105,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/vestaviahills/all/146173099",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -4189,7 +4189,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/summit/all/146161790",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -4231,7 +4231,7 @@
           "premium_format": "PRIME at AMC",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/vestaviahills/all/149849033",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -4740,7 +4740,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/summit/all/146161791",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -30693,48 +30693,6 @@
           "source": "AMC",
           "theater_id": 4101,
           "theater": "AMC Summit 16",
-          "showtime_id": 149767095,
-          "datetime": "2026-12-25T21:45:00",
-          "datetime_utc": "2026-12-26T03:45:00Z",
-          "auditorium": 12,
-          "screen_width_ft": 20.0,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/summit/all/149767095",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [
-            "AMC Artisan Films",
-            "Closed Caption",
-            "Audio Description",
-            "AMC Signature Recliners",
-            "Reserved Seating"
-          ],
-          "ticket_prices": [
-            {
-              "type": "ADULT",
-              "price": 19.13,
-              "tax": 1.74
-            },
-            {
-              "type": "CHILD",
-              "price": 15.83,
-              "tax": 1.44
-            },
-            {
-              "type": "SENIOR",
-              "price": 17.48,
-              "tax": 1.59
-            }
-          ]
-        },
-        {
-          "source": "AMC",
-          "theater_id": 4101,
-          "theater": "AMC Summit 16",
           "showtime_id": 147975144,
           "datetime": "2026-12-25T22:45:00",
           "datetime_utc": "2026-12-26T04:45:00Z",
@@ -43608,7 +43566,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/summit/all/149767052",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -43649,7 +43607,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/summit/all/149767053",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -44862,6 +44820,301 @@
       ]
     },
     {
+      "sort_index": "january 12 vidudala",
+      "source": "AMC",
+      "movie_id": 85274,
+      "title": "January 12 Vidudala",
+      "release_year": 2027,
+      "runtime": 150,
+      "rating": "NR",
+      "genres": [
+        "COMEDY"
+      ],
+      "poster": "posters/january-12-vidudala-2027.jpg",
+      "backdrop": null,
+      "short_description": null,
+      "plot": "Two Army officers and best friends, Venkat Reddy and Bal Reddy are very efficient in handling crises situation regarding national defense. when Bal Reddy returns to his native village, he encounters unexpected rift in within a family divided by tradition, identity, and pride. Venkat reddy steps in to heal the growing rift, but faces unimaginable difficulties in process.\nThis setup against the vibrant backdrop of Rayalaseema, the story blends action, romance, humor, and family drama sacrifice, and the enduring power of love, friendship,",
+      "directors": [
+        "Anil Ravipudi"
+      ],
+      "writers": [],
+      "actors": [
+        "Keerthy Suresh",
+        "Nandamuri Kalyan Ram",
+        "Venkatesh Daggubati"
+      ],
+      "imdb_id": "tt41149696",
+      "imdb_rating": "N/A",
+      "imdb_votes": "N/A",
+      "rotten_tomatoes": null,
+      "metacritic": null,
+      "letterboxd_rating": null,
+      "letterboxd_rating_count": null,
+      "letterboxd_url": null,
+      "awards": "N/A",
+      "language": "Telugu",
+      "country": "India",
+      "box_office": "N/A",
+      "website": null,
+      "movie_url": "https://www.amctheatres.com/movies/january-12-vidudala-85274",
+      "trailer_url": null,
+      "predictions": [],
+      "showtimes": [
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149698442,
+          "datetime": "2027-01-11T13:30:00",
+          "datetime_utc": "2027-01-11T19:30:00Z",
+          "auditorium": 5,
+          "screen_width_ft": 38.5,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2027-01-11/pattoncreek/all/149698442",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [
+            "International Films",
+            "Excluded from A-List",
+            "No Passes",
+            "Reserved Seating",
+            "Telugu Spoken with English Subtitles"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 12.36,
+              "tax": 1.07
+            },
+            {
+              "type": "CHILD",
+              "price": 9.73,
+              "tax": 0.84
+            },
+            {
+              "type": "SENIOR",
+              "price": 11.05,
+              "tax": 0.96
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149698443,
+          "datetime": "2027-01-11T17:00:00",
+          "datetime_utc": "2027-01-11T23:00:00Z",
+          "auditorium": 5,
+          "screen_width_ft": 38.5,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2027-01-11/pattoncreek/all/149698443",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [
+            "International Films",
+            "Excluded from A-List",
+            "No Passes",
+            "Reserved Seating",
+            "Telugu Spoken with English Subtitles"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 15.54,
+              "tax": 1.35
+            },
+            {
+              "type": "CHILD",
+              "price": 12.25,
+              "tax": 1.06
+            },
+            {
+              "type": "SENIOR",
+              "price": 13.9,
+              "tax": 1.21
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149698444,
+          "datetime": "2027-01-11T20:30:00",
+          "datetime_utc": "2027-01-12T02:30:00Z",
+          "auditorium": 5,
+          "screen_width_ft": 38.5,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2027-01-11/pattoncreek/all/149698444",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [
+            "International Films",
+            "Excluded from A-List",
+            "No Passes",
+            "Reserved Seating",
+            "Telugu Spoken with English Subtitles"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 15.54,
+              "tax": 1.35
+            },
+            {
+              "type": "CHILD",
+              "price": 12.25,
+              "tax": 1.06
+            },
+            {
+              "type": "SENIOR",
+              "price": 13.9,
+              "tax": 1.21
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149698445,
+          "datetime": "2027-01-12T20:30:00",
+          "datetime_utc": "2027-01-13T02:30:00Z",
+          "auditorium": 5,
+          "screen_width_ft": 38.5,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2027-01-12/pattoncreek/all/149698445",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [
+            "International Films",
+            "Excluded from A-List",
+            "No Passes",
+            "Reserved Seating",
+            "Telugu Spoken with English Subtitles"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 15.54,
+              "tax": 1.35
+            },
+            {
+              "type": "CHILD",
+              "price": 12.25,
+              "tax": 1.06
+            },
+            {
+              "type": "SENIOR",
+              "price": 13.9,
+              "tax": 1.21
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149698446,
+          "datetime": "2027-01-13T20:30:00",
+          "datetime_utc": "2027-01-14T02:30:00Z",
+          "auditorium": 5,
+          "screen_width_ft": 38.5,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2027-01-13/pattoncreek/all/149698446",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [
+            "International Films",
+            "Excluded from A-List",
+            "No Passes",
+            "Reserved Seating",
+            "Telugu Spoken with English Subtitles"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 15.54,
+              "tax": 1.35
+            },
+            {
+              "type": "CHILD",
+              "price": 12.25,
+              "tax": 1.06
+            },
+            {
+              "type": "SENIOR",
+              "price": 13.9,
+              "tax": 1.21
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149698447,
+          "datetime": "2027-01-14T20:15:00",
+          "datetime_utc": "2027-01-15T02:15:00Z",
+          "auditorium": 11,
+          "screen_width_ft": 35.0,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2027-01-14/pattoncreek/all/149698447",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [
+            "International Films",
+            "Excluded from A-List",
+            "No Passes",
+            "Reserved Seating",
+            "Telugu Spoken with English Subtitles"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 15.54,
+              "tax": 1.35
+            },
+            {
+              "type": "CHILD",
+              "price": 12.25,
+              "tax": 1.06
+            },
+            {
+              "type": "SENIOR",
+              "price": 13.9,
+              "tax": 1.21
+            }
+          ]
+        }
+      ]
+    },
+    {
       "sort_index": "jumanji: open world",
       "source": "AMC",
       "movie_id": 78614,
@@ -45206,7 +45459,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/summit/all/149766983",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -45329,7 +45582,7 @@
           "premium_format": "RealD 3D",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/summit/all/149114618",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -45659,7 +45912,7 @@
           "premium_format": "PRIME at AMC",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/vestaviahills/all/149849031",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -45809,6 +46062,42 @@
               "type": "SENIOR",
               "price": 16.63,
               "tax": 1.44
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4101,
+          "theater": "AMC Summit 16",
+          "showtime_id": 149927171,
+          "datetime": "2026-12-25T21:45:00",
+          "datetime_utc": "2026-12-26T03:45:00Z",
+          "auditorium": 12,
+          "screen_width_ft": 20.0,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/summit/all/149927171",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 19.13,
+              "tax": 1.74
+            },
+            {
+              "type": "CHILD",
+              "price": 15.83,
+              "tax": 1.44
+            },
+            {
+              "type": "SENIOR",
+              "price": 17.48,
+              "tax": 1.59
             }
           ]
         },
@@ -60174,7 +60463,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/summit/all/149114682",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -60335,8 +60624,8 @@
           "screen_width_ft": 29.8,
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/pattoncreek/all/149002159",
-          "sold_out": false,
-          "almost_sold_out": false,
+          "sold_out": true,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -83776,7 +84065,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/summit/all/149766973",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -83899,7 +84188,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/summit/all/149766972",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -90148,7 +90437,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/summit/all/148939025",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -90460,7 +90749,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/summit/all/148939022",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -90502,7 +90791,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/vestaviahills/all/148964241",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -99774,6 +100063,22 @@
       "popularity": 7.9
     },
     {
+      "tmdb_id": 1466228,
+      "imdb_id": "tt36593129",
+      "title": "The Comeback King",
+      "release_date": "2027-02-05",
+      "runtime": 129,
+      "genres": [
+        "Comedy",
+        "Western",
+        "Romance"
+      ],
+      "plot": "A country western star named Aubrey must return to college to earn his long-abandoned degree after a false rumor that he cheated on his girlfriend throws his career into free fall.",
+      "poster": "https://image.tmdb.org/t/p/w342/dHMQSBUsIh3epsx9MbFzG6RfsGK.jpg",
+      "url": "https://www.themoviedb.org/movie/1466228",
+      "popularity": 4.6
+    },
+    {
       "tmdb_id": 1147572,
       "imdb_id": "tt9077514",
       "title": "Narnia: The Magician's Nephew",
@@ -99788,6 +100093,21 @@
       "poster": "https://image.tmdb.org/t/p/w342/DuNa7LRXtUKaokpMUYTQX77lE7.jpg",
       "url": "https://www.themoviedb.org/movie/1147572",
       "popularity": 14.0
+    },
+    {
+      "tmdb_id": 1321883,
+      "imdb_id": "tt33042320",
+      "title": "In a Violent Nature: Part 2",
+      "release_date": "2027-02-12",
+      "runtime": 88,
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "plot": "Johnny heads to a summer camp, where he crosses paths with a young, outcast camper who is forced to spend the night with his counselor sister and her friends at their annual end-of-season party",
+      "poster": "https://image.tmdb.org/t/p/w342/scxO00Kj3JglUyKYODEywmRM9fx.jpg",
+      "url": "https://www.themoviedb.org/movie/1321883",
+      "popularity": 4.3
     },
     {
       "tmdb_id": 1517333,
@@ -99820,6 +100140,22 @@
       "poster": "https://image.tmdb.org/t/p/w342/jNDWZ8hV7LHATIhaA3pDV5iWWcZ.jpg",
       "url": "https://www.themoviedb.org/movie/1497464",
       "popularity": 8.2
+    },
+    {
+      "tmdb_id": 1473439,
+      "imdb_id": "tt36753615",
+      "title": "Bad Lieutenant: Tokyo",
+      "release_date": "2027-03-05",
+      "runtime": 108,
+      "genres": [
+        "Thriller",
+        "Crime",
+        "Action"
+      ],
+      "plot": "A corrupt gambler in the Metropolitan Police Force finds himself thrown into a tangled case after an enigmatic FBI agent arrives in Tokyo to investigate the disappearance of a politician’s daughter.",
+      "poster": "https://image.tmdb.org/t/p/w342/gGa1VwPGiYEhEx8fLBUb7uTMVzs.jpg",
+      "url": "https://www.themoviedb.org/movie/1473439",
+      "popularity": 4.0
     },
     {
       "tmdb_id": 1297467,
@@ -99863,7 +100199,7 @@
         "Drama"
       ],
       "plot": "Two sisters are forced to embark on separate courageous, dangerous paths in a fight for survival and freedom during World War II.",
-      "poster": "https://image.tmdb.org/t/p/w342/b6CN8AAjev9ud7z9DXCKk0ipAsm.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/riRTpweWJjbeTjxHxnwFUBRQUp7.jpg",
       "url": "https://www.themoviedb.org/movie/458896",
       "popularity": 4.1
     }

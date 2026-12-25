@@ -1,3 +1,14 @@
+## 2026-12-25 02:58 PM CST
+
+**Movies added:**
+- January 12 Vidudala
+
+**Showtime changes:**
+- Jumanji: Open World
+  - + AMC Summit 16 @ 2026-12-25T21:45:00 (Standard)
+- Dune: Part Three
+  - − AMC Summit 16 @ 2026-12-25T21:45:00 (Standard)
+
 ## 2026-12-25 05:12 AM CST
 
 **Movies removed:**
