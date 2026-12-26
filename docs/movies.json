@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "generated_at": "2026-12-25T14:58:43.759119-06:00",
-    "movie_count": 35,
-    "showtime_count": 2406,
+    "generated_at": "2026-12-25T19:54:09.257947-06:00",
+    "movie_count": 38,
+    "showtime_count": 2409,
     "theaters": {
       "AMC Summit 16": 966,
       "AMC Patton Creek 15": 864,
       "AMC Vestavia Hills 10": 497,
-      "Sidewalk Film Center + Cinema": 79
+      "Sidewalk Film Center + Cinema": 82
     }
   },
   "movies": [
@@ -3980,7 +3980,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/summit/all/149767101",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -4319,7 +4319,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/summit/all/149767031",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -4485,7 +4485,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/summit/all/149767100",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -4570,7 +4570,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/vestaviahills/all/146173097",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -4695,7 +4695,7 @@
           "premium_format": "Dolby Cinema at AMC",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/vestaviahills/all/149848910",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -5926,7 +5926,7 @@
           "premium_format": "Dolby Cinema at AMC",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-26/vestaviahills/all/149848918",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -26140,6 +26140,137 @@
       ]
     },
     {
+      "sort_index": "book + film club april: just mercy",
+      "source": "Sidewalk",
+      "movie_id": null,
+      "title": "Book + Film Club April: Just Mercy",
+      "release_year": 2019,
+      "runtime": 137,
+      "rating": "PG-13",
+      "genres": [],
+      "poster": "posters/book-film-club-april-just-mercy-2019.jpg",
+      "backdrop": null,
+      "short_description": null,
+      "plot": "Sidewalk’s Book + Film Club unites movie and book lovers for a monthly film screening and discussion about famous films and the people who make them. Each session is $35 and the includes book, film screening, and discussion. Select the $15 option for access to the film screening and post film discussion. Dates, descriptions, and registration deadlines below.",
+      "directors": [
+        "Destin Daniel Cretton"
+      ],
+      "writers": [],
+      "actors": [
+        "Michael B. Jordan",
+        "Brie Larson",
+        "Jamie Foxx",
+        "O'Shea Jackson Jr.",
+        "Rafe Spall",
+        "Rob Morgan"
+      ],
+      "imdb_id": null,
+      "imdb_rating": null,
+      "imdb_votes": null,
+      "rotten_tomatoes": null,
+      "metacritic": null,
+      "letterboxd_rating": null,
+      "letterboxd_rating_count": null,
+      "letterboxd_url": null,
+      "awards": null,
+      "language": null,
+      "country": null,
+      "box_office": null,
+      "website": null,
+      "movie_url": "https://www.sidewalkfest.com/events/JustMercy",
+      "trailer_url": null,
+      "predictions": [],
+      "showtimes": [
+        {
+          "source": "Sidewalk",
+          "theater_id": 0,
+          "theater": "Sidewalk Film Center + Cinema",
+          "showtime_id": "92orY7y3ep",
+          "datetime": "2027-04-28T18:00:00",
+          "datetime_utc": "2027-04-28T23:00:00Z",
+          "auditorium": null,
+          "screen_width_ft": 26.25,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.sidewalkfest.com/events/JustMercy",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [],
+          "ticket_prices": []
+        }
+      ]
+    },
+    {
+      "sort_index": "book + film club february: costuming in black panther",
+      "source": "Sidewalk",
+      "movie_id": null,
+      "title": "Book + Film Club February: Costuming in Black Panther",
+      "release_year": 2018,
+      "runtime": 135,
+      "rating": "PG-13",
+      "genres": [],
+      "poster": "posters/book-film-club-february-costuming-in-black-panther-2018.jpg",
+      "backdrop": null,
+      "short_description": null,
+      "plot": "Sidewalk’s Book + Film Club unites movie and book lovers for a monthly film screening and discussion about famous films and the people who make them. Each session is $35 and the includes book, film screening, and discussion. Select the $15 option for access to the film screening and post film discussion. Dates, descriptions, and registration deadlines below.",
+      "directors": [
+        "Ryan Coogler"
+      ],
+      "writers": [
+        "Ryan Coogler",
+        "Joe Robert Cole"
+      ],
+      "actors": [
+        "Chadwick Boseman",
+        "Michael B. Jordan",
+        "Lupita Nyong'o",
+        "Danai Gurira",
+        "Martin Freeman",
+        "Daniel Kaluuya"
+      ],
+      "imdb_id": null,
+      "imdb_rating": null,
+      "imdb_votes": null,
+      "rotten_tomatoes": null,
+      "metacritic": null,
+      "letterboxd_rating": null,
+      "letterboxd_rating_count": null,
+      "letterboxd_url": null,
+      "awards": null,
+      "language": null,
+      "country": null,
+      "box_office": null,
+      "website": null,
+      "movie_url": "https://www.sidewalkfest.com/events/BlackPanther",
+      "trailer_url": null,
+      "predictions": [],
+      "showtimes": [
+        {
+          "source": "Sidewalk",
+          "theater_id": 0,
+          "theater": "Sidewalk Film Center + Cinema",
+          "showtime_id": "m8qZpt7Rqh",
+          "datetime": "2027-02-24T18:00:00",
+          "datetime_utc": "2027-02-25T00:00:00Z",
+          "auditorium": null,
+          "screen_width_ft": 26.25,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.sidewalkfest.com/events/BlackPanther",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [],
+          "ticket_prices": []
+        }
+      ]
+    },
+    {
       "sort_index": "book + film club january: the story of network",
       "source": "Sidewalk",
       "movie_id": null,
@@ -26194,6 +26325,73 @@
           "screen_width_ft": 26.25,
           "premium_format": "Standard",
           "purchase_url": "https://www.sidewalkfest.com/events/Network",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [],
+          "ticket_prices": []
+        }
+      ]
+    },
+    {
+      "sort_index": "book + film club march: agnes varda's complicated passion",
+      "source": "Sidewalk",
+      "movie_id": null,
+      "title": "Book + Film Club March: Agnes Varda's Complicated Passion",
+      "release_year": 2008,
+      "runtime": 110,
+      "rating": "Not Rated",
+      "genres": [],
+      "poster": "posters/book-film-club-march-agnes-vardas-complicated-passion-2008.jpg",
+      "backdrop": null,
+      "short_description": null,
+      "plot": "Sidewalk’s Book + Film Club unites movie and book lovers for a monthly film screening and discussion about famous films and the people who make them. Each session is $35 and the includes book, film screening, and discussion. Select the $15 option for access to the film screening and post film discussion. Dates, descriptions, and registration deadlines below.",
+      "directors": [
+        "Agnès Varda"
+      ],
+      "writers": [
+        "Agnès Varda",
+        "Didier Rouget"
+      ],
+      "actors": [
+        "Agnès Varda",
+        "André Lubrano",
+        "Blaise Fournier",
+        "Vincent Fournier",
+        "Andrée Vilar",
+        "Stéphane Vilar"
+      ],
+      "imdb_id": null,
+      "imdb_rating": null,
+      "imdb_votes": null,
+      "rotten_tomatoes": null,
+      "metacritic": null,
+      "letterboxd_rating": null,
+      "letterboxd_rating_count": null,
+      "letterboxd_url": null,
+      "awards": null,
+      "language": null,
+      "country": null,
+      "box_office": null,
+      "website": null,
+      "movie_url": "https://www.sidewalkfest.com/events/TheBeachesofAgns",
+      "trailer_url": null,
+      "predictions": [],
+      "showtimes": [
+        {
+          "source": "Sidewalk",
+          "theater_id": 0,
+          "theater": "Sidewalk Film Center + Cinema",
+          "showtime_id": "BZh1QRoMhE",
+          "datetime": "2027-03-31T19:00:00",
+          "datetime_utc": "2027-04-01T00:00:00Z",
+          "auditorium": null,
+          "screen_width_ft": 26.25,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.sidewalkfest.com/events/TheBeachesofAgns",
           "sold_out": false,
           "almost_sold_out": false,
           "cancelled": false,
@@ -30449,7 +30647,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/summit/all/149767140",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -45500,7 +45698,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/pattoncreek/all/149750302",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -45706,7 +45904,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/summit/all/149766984",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -45747,7 +45945,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/pattoncreek/all/149750303",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -46082,7 +46280,12 @@
           "has_trailers": false,
           "discount_matinee": false,
           "discount_message": null,
-          "attributes": [],
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "AMC Signature Recliners",
+            "Reserved Seating"
+          ],
           "ticket_prices": [
             {
               "type": "ADULT",
@@ -71605,7 +71808,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/vestaviahills/all/149108328",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -71647,7 +71850,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/summit/all/149114441",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -90479,7 +90682,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/vestaviahills/all/148964244",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -90791,7 +90994,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-25/vestaviahills/all/148964241",
           "sold_out": false,
-          "almost_sold_out": true,
+          "almost_sold_out": false,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -99918,7 +100121,7 @@
       "plot": "Rita is entranced by the mesmeric Leader and renounces her family to embrace the world of the enigmatic Harmonia commune. Her daughters Ella and Jo put everything on the line to infiltrate the cult and bring their mother home. Yet, once immersed in the commune, they find themselves inexorably drawn into the Leader’s labyrinthine web of psycho-spiritual manipulation.",
       "poster": "https://image.tmdb.org/t/p/w342/dZC9oWiakzwuh2Sce3Fdh9jz0mf.jpg",
       "url": "https://www.themoviedb.org/movie/1287365",
-      "popularity": 6.0
+      "popularity": 6.1
     },
     {
       "tmdb_id": 1151265,
@@ -99950,7 +100153,7 @@
       "plot": "Pulled back into the fight when the Beekeeper organization goes rogue and sets its sights on controlling the government, Clay must take on the very group that made him.",
       "poster": "https://image.tmdb.org/t/p/w342/xlutnD8qZkrZmaDVyzIRCJlrUPp.jpg",
       "url": "https://www.themoviedb.org/movie/1440769",
-      "popularity": 18.3
+      "popularity": 20.7
     },
     {
       "tmdb_id": 621304,
@@ -99966,7 +100169,7 @@
       "plot": "In the world of Orïsha, a young woman goes on a quest to reclaim the magic that was violently stolen from her people. She and her brother ally with the daughter and son of the king to fight back against his brutal rule.",
       "poster": "https://image.tmdb.org/t/p/w342/2Sh2uCJNwlaMxYqBO0Yu8Yd5DeE.jpg",
       "url": "https://www.themoviedb.org/movie/621304",
-      "popularity": 8.6
+      "popularity": 10.3
     },
     {
       "tmdb_id": 1520592,
@@ -99981,21 +100184,7 @@
       "plot": "After the death of their father, three siblings take a boat trip to spread their dad's ashes. However, they discover they have inadvertently stumbled onto the hunting grounds of a strange pair of masked killers, and must fight for their lives on a busted motorboat.",
       "poster": "https://image.tmdb.org/t/p/w342/xe9V5utoUjyb92g5eBWbro1MSKd.jpg",
       "url": "https://www.themoviedb.org/movie/1520592",
-      "popularity": 6.7
-    },
-    {
-      "tmdb_id": 1630464,
-      "imdb_id": "tt33335610",
-      "title": "Clarissa",
-      "release_date": "2027-01-22",
-      "runtime": 125,
-      "genres": [
-        "Drama"
-      ],
-      "plot": "Across a single day in Lagos, Clarissa prepares to host a high society party at her home, as her complicated past begins to consume her, in the form of now-distant friends and loves from her youth. Simultaneously, Septimus, a young soldier, is haunted by his own memories of the horrors he has witnessed and endured. As perspectives traverse past and present, across the bourgeois and those too easily forgotten by society, a delicate portrait of contemporary Nigeria emerges.",
-      "poster": "https://image.tmdb.org/t/p/w342/nQefxlLdKtbyG5BG4buMB4khvhL.jpg",
-      "url": "https://www.themoviedb.org/movie/1630464",
-      "popularity": 5.0
+      "popularity": 7.2
     },
     {
       "tmdb_id": 1124006,
@@ -100011,7 +100200,21 @@
       "plot": "Yuri Orlov, the world's most famous arms dealer, discovers that he has a son, Anton who is trying to outdo his father by raising an army of mercenaries to fight in America's Middle Eastern conflicts, triggering a father-son rivalry.",
       "poster": "https://image.tmdb.org/t/p/w342/4hcXS1P9oZtchKgRfAOjDA2MyP1.jpg",
       "url": "https://www.themoviedb.org/movie/1124006",
-      "popularity": 4.3
+      "popularity": 5.5
+    },
+    {
+      "tmdb_id": 1630464,
+      "imdb_id": "tt33335610",
+      "title": "Clarissa",
+      "release_date": "2027-01-22",
+      "runtime": 125,
+      "genres": [
+        "Drama"
+      ],
+      "plot": "Across a single day in Lagos, Clarissa prepares to host a high society party at her home, as her complicated past begins to consume her, in the form of now-distant friends and loves from her youth. Simultaneously, Septimus, a young soldier, is haunted by his own memories of the horrors he has witnessed and endured. As perspectives traverse past and present, across the bourgeois and those too easily forgotten by society, a delicate portrait of contemporary Nigeria emerges.",
+      "poster": "https://image.tmdb.org/t/p/w342/nQefxlLdKtbyG5BG4buMB4khvhL.jpg",
+      "url": "https://www.themoviedb.org/movie/1630464",
+      "popularity": 5.3
     },
     {
       "tmdb_id": 1442761,
@@ -100027,7 +100230,7 @@
       "plot": "Scare-actor \"Metal Mike\" Graves wakes up in a haunted attraction surrounded by the dead bodies of his co-workers with no memory of how they got there. As a state-wide manhunt closes in, he races to uncover the truth — even if the trail leads straight back to himself.",
       "poster": "https://image.tmdb.org/t/p/w342/tddu1x7RGU4GVWCsnGIeo7UHYL.jpg",
       "url": "https://www.themoviedb.org/movie/1442761",
-      "popularity": 5.4
+      "popularity": 7.3
     },
     {
       "tmdb_id": 1384758,
@@ -100044,7 +100247,7 @@
       "plot": "A dinosaur-and-lava-filled madcap adventure takes Manny, Sid, Diego, Ellie, Buck, acorn-obsessed Scrat – this time joined by Baby Scrat and the enormous Jurassic Scrat – and the rest of the herd to visit never before-seen corners of the treacherous Lost World.",
       "poster": "https://image.tmdb.org/t/p/w342/h90ZGL00jrbCIwRoQJ86xN8Wdov.jpg",
       "url": "https://www.themoviedb.org/movie/1384758",
-      "popularity": 13.6
+      "popularity": 15.2
     },
     {
       "tmdb_id": 1425859,
@@ -100060,7 +100263,7 @@
       "plot": "When reclusive architect Tate Gordon moves to small coastal town to complete his latest project, he encounters an alluring young woman who pulls him out of his shell, and into the center of a deadly mystery that hangs over the town.",
       "poster": "https://image.tmdb.org/t/p/w342/5hPNq5h2y8Ux6nPBRMEwZ8npVTp.jpg",
       "url": "https://www.themoviedb.org/movie/1425859",
-      "popularity": 7.9
+      "popularity": 10.6
     },
     {
       "tmdb_id": 1466228,
@@ -100076,7 +100279,7 @@
       "plot": "A country western star named Aubrey must return to college to earn his long-abandoned degree after a false rumor that he cheated on his girlfriend throws his career into free fall.",
       "poster": "https://image.tmdb.org/t/p/w342/dHMQSBUsIh3epsx9MbFzG6RfsGK.jpg",
       "url": "https://www.themoviedb.org/movie/1466228",
-      "popularity": 4.6
+      "popularity": 6.2
     },
     {
       "tmdb_id": 1147572,
@@ -100092,7 +100295,7 @@
       "plot": "Two children discover a wood full of pools leading to other worlds. One takes them to a dead city beneath a dying sun, where they wake a queen who exterminated its population and accidentally bring her back to London.",
       "poster": "https://image.tmdb.org/t/p/w342/DuNa7LRXtUKaokpMUYTQX77lE7.jpg",
       "url": "https://www.themoviedb.org/movie/1147572",
-      "popularity": 14.0
+      "popularity": 16.6
     },
     {
       "tmdb_id": 1321883,
@@ -100122,7 +100325,7 @@
       "plot": "Lizzy Lee, a young Korean-American woman, has spent her life following the path her family chose for her, but when she earns a spot in a globally televised competition to form the next K-pop girl group, she travels to Seoul, South Korea, to pursue the dream she must still keep hidden.",
       "poster": "https://image.tmdb.org/t/p/w342/9MED2GFhwsMJvYKEc9Wt7aB0S2a.jpg",
       "url": "https://www.themoviedb.org/movie/1517333",
-      "popularity": 5.3
+      "popularity": 5.1
     },
     {
       "tmdb_id": 1497464,
@@ -100139,7 +100342,7 @@
       "plot": "After years of maneuvering the canal-ridden, superstitious city of Venice, Italy, a scrappy black cat named Nero begins to question whether he’s lived the right lives. Indebted to Rocco, a ruthless local feline mob boss, Nero finds himself in a quandary and is forced to forge a truly unexpected friendship that may finally lead him to his purpose—unless Venice gets the better of him first.",
       "poster": "https://image.tmdb.org/t/p/w342/jNDWZ8hV7LHATIhaA3pDV5iWWcZ.jpg",
       "url": "https://www.themoviedb.org/movie/1497464",
-      "popularity": 8.2
+      "popularity": 9.6
     },
     {
       "tmdb_id": 1473439,
@@ -100170,7 +100373,7 @@
       "plot": "Thirteen years ago, New York City detective Julie Miller ended the terror reign of satanic serial killer Father Sunday. The case made her a hero, and she has thrown herself into her work ever since. Now a new killer scrawls her name in an altar boy's blood on the walls of a church crypt, dragging her back into the darkness she believed she had buried with him.",
       "poster": "https://image.tmdb.org/t/p/w342/po4sBLwLy5gFmJaVWumsOf3KU5a.jpg",
       "url": "https://www.themoviedb.org/movie/1297467",
-      "popularity": 11.8
+      "popularity": 11.9
     },
     {
       "tmdb_id": 1401586,
@@ -100187,7 +100390,7 @@
       "plot": "Just when life in Green Hills seems back to normal, a mysterious hammer-wielding hedgehog named Amy arrives to deliver a warning; Sonic's arch nemesis Dr. Robotnik is alive and planning to rewrite history in order to rule the world. Now it's up to Sonic and his friends, along with Shadow, to embark on a high-speed thrill ride through time to stop Robotnik and his seemingly unstoppable new creation.",
       "poster": "https://image.tmdb.org/t/p/w342/fszzCq8FHAw0Z5aTu9EuRtcpDuP.jpg",
       "url": "https://www.themoviedb.org/movie/1401586",
-      "popularity": 20.4
+      "popularity": 20.8
     },
     {
       "tmdb_id": 458896,

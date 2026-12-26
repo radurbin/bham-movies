@@ -1,3 +1,10 @@
+## 2026-12-25 07:54 PM CST
+
+**Movies added:**
+- Book + Film Club April: Just Mercy
+- Book + Film Club February: Costuming in Black Panther
+- Book + Film Club March: Agnes Varda's Complicated Passion
+
 ## 2026-12-25 02:58 PM CST
 
 **Movies added:**
