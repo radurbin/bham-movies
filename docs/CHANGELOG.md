@@ -1,3 +1,11 @@
+## 2026-12-27 02:15 PM CST
+
+**Showtime changes:**
+- The Debut
+  - − Sidewalk Film Center + Cinema @ 2026-12-26T22:15:00 (Standard)
+- Werwulf
+  - − Sidewalk Film Center + Cinema @ 2026-12-26T21:15:00 (Standard)
+
 ## 2026-12-27 04:47 AM CST
 
 **Showtime changes:**
