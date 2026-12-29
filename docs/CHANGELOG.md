@@ -1,3 +1,59 @@
+## 2026-12-29 03:58 PM CST
+
+**Movies added:**
+- AMC Screen Unseen: January 11
+- Mysaa
+- The Liberation
+
+**Showtime changes:**
+- Dune: Part Three
+  - + AMC Patton Creek 15 @ 2026-12-31T21:15:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-31T21:00:00 (Standard)
+- Avengers: Doomsday
+  - + AMC Patton Creek 15 @ 2026-12-31T20:45:00 (RealD 3D)
+  - + AMC Patton Creek 15 @ 2026-12-31T22:00:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-31T21:15:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-31T21:50:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-31T22:15:00 (RealD 3D)
+- The Hunger Games: Sunrise on the Reaping
+  - + AMC Patton Creek 15 @ 2027-01-06T13:10:00 (Standard)
+  - + AMC Patton Creek 15 @ 2027-01-06T17:15:00 (Standard)
+  - − AMC Patton Creek 15 @ 2027-01-06T12:40:00 (Standard)
+  - − AMC Patton Creek 15 @ 2027-01-06T16:20:00 (Standard)
+- Billy Knight
+  - − AMC Patton Creek 15 @ 2027-01-07T19:00:00 (Standard)
+  - − AMC Patton Creek 15 @ 2027-01-09T16:45:00 (Standard)
+  - − AMC Patton Creek 15 @ 2027-01-10T16:45:00 (Standard)
+  - − AMC Patton Creek 15 @ 2027-01-11T16:45:00 (Standard)
+  - − AMC Patton Creek 15 @ 2027-01-12T16:45:00 (Standard)
+  - − AMC Patton Creek 15 @ 2027-01-13T16:45:00 (Standard)
+- Irandu Vaanam
+  - + AMC Patton Creek 15 @ 2027-01-05T13:50:00 (Standard)
+  - + AMC Patton Creek 15 @ 2027-01-06T15:30:00 (Standard)
+  - − AMC Patton Creek 15 @ 2027-01-05T14:00:00 (Standard)
+  - − AMC Patton Creek 15 @ 2027-01-06T15:00:00 (Standard)
+- Ebenezer
+  - + AMC Patton Creek 15 @ 2026-12-31T20:40:00 (Standard)
+- Mr. Irrelevant
+  - + AMC Patton Creek 15 @ 2027-01-05T17:30:00 (Standard)
+  - + AMC Patton Creek 15 @ 2027-01-06T16:50:00 (Standard)
+  - + AMC Patton Creek 15 @ 2027-01-06T18:50:00 (Standard)
+  - + AMC Patton Creek 15 @ 2027-01-06T21:45:00 (Standard)
+  - − AMC Patton Creek 15 @ 2027-01-05T17:20:00 (Standard)
+  - − AMC Patton Creek 15 @ 2027-01-06T17:20:00 (Standard)
+  - − AMC Patton Creek 15 @ 2027-01-06T19:00:00 (Standard)
+  - − AMC Patton Creek 15 @ 2027-01-06T21:50:00 (Standard)
+- King
+  - + AMC Patton Creek 15 @ 2027-01-03T21:10:00 (Standard)
+  - − AMC Patton Creek 15 @ 2027-01-03T21:20:00 (Standard)
+- The Angry Birds Movie 3
+  - + AMC Patton Creek 15 @ 2027-01-06T12:50:00 (Standard)
+  - + AMC Patton Creek 15 @ 2027-01-06T16:10:00 (Standard)
+  - + AMC Patton Creek 15 @ 2027-01-06T19:10:00 (Standard)
+  - − AMC Patton Creek 15 @ 2027-01-06T12:30:00 (Standard)
+  - − AMC Patton Creek 15 @ 2027-01-06T16:15:00 (Standard)
+  - − AMC Patton Creek 15 @ 2027-01-06T19:40:00 (Standard)
+
 ## 2026-12-29 05:48 AM CST
 
 **Movies added:**
