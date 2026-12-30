@@ -1,3 +1,14 @@
+## 2026-12-29 08:22 PM CST
+
+**Showtime changes:**
+- The Angry Birds Movie 3
+  - + AMC Patton Creek 15 @ 2026-12-31T21:00:00 (Standard)
+- Mysaa
+  - + AMC Patton Creek 15 @ 2026-12-31T19:00:00 (Standard)
+  - − AMC Patton Creek 15 @ 2026-12-31T18:30:00 (Standard)
+- Ebenezer
+  - − AMC Patton Creek 15 @ 2026-12-31T20:40:00 (Standard)
+
 ## 2026-12-29 03:58 PM CST
 
 **Movies added:**

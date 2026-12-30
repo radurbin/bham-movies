@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-29T15:58:09.928061-06:00",
+    "generated_at": "2026-12-29T20:22:49.521876-06:00",
     "movie_count": 45,
     "showtime_count": 1959,
     "theaters": {
@@ -32357,46 +32357,6 @@
           "source": "AMC",
           "theater_id": 4103,
           "theater": "AMC Patton Creek 15",
-          "showtime_id": 149957804,
-          "datetime": "2026-12-31T20:40:00",
-          "datetime_utc": "2027-01-01T02:40:00Z",
-          "auditorium": 9,
-          "screen_width_ft": 29.8,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-31/pattoncreek/all/149957804",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [
-            "Closed Caption",
-            "Audio Description",
-            "Reserved Seating"
-          ],
-          "ticket_prices": [
-            {
-              "type": "ADULT",
-              "price": 15.54,
-              "tax": 1.35
-            },
-            {
-              "type": "CHILD",
-              "price": 12.25,
-              "tax": 1.06
-            },
-            {
-              "type": "SENIOR",
-              "price": 13.9,
-              "tax": 1.21
-            }
-          ]
-        },
-        {
-          "source": "AMC",
-          "theater_id": 4103,
-          "theater": "AMC Patton Creek 15",
           "showtime_id": 149942675,
           "datetime": "2027-01-01T11:30:00",
           "datetime_utc": "2027-01-01T17:30:00Z",
@@ -35294,8 +35254,9 @@
         "John Hamburg"
       ],
       "writers": [
-        "Greg Glienna",
-        "John Hamburg"
+        "John Hamburg",
+        "Ilana Glazer",
+        "Austen Earl"
       ],
       "actors": [
         "Ariana Grande",
@@ -35303,17 +35264,17 @@
         "Robert De Niro"
       ],
       "imdb_id": "tt34966140",
-      "imdb_rating": "N/A",
-      "imdb_votes": "N/A",
+      "imdb_rating": "6.3",
+      "imdb_votes": "12,856",
       "rotten_tomatoes": "38%",
-      "metacritic": null,
+      "metacritic": "39/100",
       "letterboxd_rating": null,
       "letterboxd_rating_count": null,
       "letterboxd_url": null,
-      "awards": "N/A",
-      "language": "English",
-      "country": "United States",
-      "box_office": "N/A",
+      "awards": "1 nomination total",
+      "language": "English, German, Yiddish, Hebrew",
+      "country": "United States, Canada",
+      "box_office": "$73,193,955",
       "website": null,
       "movie_url": "https://www.amctheatres.com/movies/focker-in-law-79564",
       "trailer_url": null,
@@ -37803,17 +37764,17 @@
         "Kevin Hart"
       ],
       "imdb_id": "tt26735127",
-      "imdb_rating": "N/A",
-      "imdb_votes": "N/A",
+      "imdb_rating": "6.2",
+      "imdb_votes": "6,558",
       "rotten_tomatoes": null,
-      "metacritic": null,
+      "metacritic": "43/100",
       "letterboxd_rating": null,
       "letterboxd_rating_count": null,
       "letterboxd_url": null,
       "awards": "N/A",
       "language": "English",
       "country": "United States",
-      "box_office": "N/A",
+      "box_office": "$55,612,087",
       "website": null,
       "movie_url": "https://www.amctheatres.com/movies/jumanji-open-world-78614",
       "trailer_url": null,
@@ -38326,7 +38287,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-29/summit/all/149767069",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -47434,27 +47395,41 @@
       "title": "Jumanji: Open World: Sensory Friendly Screening",
       "release_year": 2027,
       "runtime": 126,
-      "rating": null,
-      "genres": [],
+      "rating": "PG-13",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
       "poster": "posters/jumanji-open-world-sensory-friendly-screening-2027.jpg",
       "backdrop": null,
       "short_description": null,
-      "plot": null,
-      "directors": [],
-      "writers": [],
-      "actors": [],
-      "imdb_id": null,
-      "imdb_rating": null,
-      "imdb_votes": null,
+      "plot": "The players have escaped the ever-changing jungles of Jumanji, but this time the game breaks free of its console, unleashing chaos into our world.",
+      "directors": [
+        "Jake Kasdan"
+      ],
+      "writers": [
+        "Jake Kasdan",
+        "Jeff Pinkner",
+        "Scott Rosenberg"
+      ],
+      "actors": [
+        "Dwayne Johnson",
+        "Kevin Hart",
+        "Jack Black"
+      ],
+      "imdb_id": "tt26735127",
+      "imdb_rating": "6.2",
+      "imdb_votes": "6,558",
       "rotten_tomatoes": null,
-      "metacritic": null,
+      "metacritic": "43/100",
       "letterboxd_rating": null,
       "letterboxd_rating_count": null,
       "letterboxd_url": null,
-      "awards": null,
-      "language": null,
-      "country": null,
-      "box_office": null,
+      "awards": "N/A",
+      "language": "English",
+      "country": "United States",
+      "box_office": "$55,612,087",
       "website": null,
       "movie_url": "https://www.amctheatres.com/movies/jumanji-open-world-sensory-friendly-screening-85778",
       "trailer_url": null,
@@ -55177,8 +55152,8 @@
           "theater_id": 4103,
           "theater": "AMC Patton Creek 15",
           "showtime_id": 149942704,
-          "datetime": "2026-12-31T18:30:00",
-          "datetime_utc": "2027-01-01T00:30:00Z",
+          "datetime": "2026-12-31T19:00:00",
+          "datetime_utc": "2027-01-01T01:00:00Z",
           "auditorium": 6,
           "screen_width_ft": 47.3,
           "premium_format": "Standard",
@@ -61326,6 +61301,46 @@
               "type": "SENIOR",
               "price": 20.23,
               "tax": 1.84
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4103,
+          "theater": "AMC Patton Creek 15",
+          "showtime_id": 149965484,
+          "datetime": "2026-12-31T21:00:00",
+          "datetime_utc": "2027-01-01T03:00:00Z",
+          "auditorium": 9,
+          "screen_width_ft": 29.8,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-31/pattoncreek/all/149965484",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 15.54,
+              "tax": 1.35
+            },
+            {
+              "type": "CHILD",
+              "price": 12.25,
+              "tax": 1.06
+            },
+            {
+              "type": "SENIOR",
+              "price": 13.9,
+              "tax": 1.21
             }
           ]
         },
@@ -69324,17 +69339,17 @@
         "Ralph Fiennes"
       ],
       "imdb_id": "tt32558705",
-      "imdb_rating": "7.6",
-      "imdb_votes": "22,802",
+      "imdb_rating": "7.3",
+      "imdb_votes": "78,717",
       "rotten_tomatoes": "67%",
-      "metacritic": "56/100",
+      "metacritic": "55/100",
       "letterboxd_rating": null,
       "letterboxd_rating_count": null,
       "letterboxd_url": null,
-      "awards": "1 win & 3 nominations total",
+      "awards": "1 win & 8 nominations total",
       "language": "English",
       "country": "United States",
-      "box_office": "$120,000,000",
+      "box_office": "$312,733,944",
       "website": null,
       "movie_url": "https://www.amctheatres.com/movies/hunger-games-sunrise-on-the-reaping-77249",
       "trailer_url": null,
@@ -73759,7 +73774,7 @@
       "genres": [
         "DRAMA"
       ],
-      "poster": null,
+      "poster": "posters/the-liberation-2027.jpg",
       "backdrop": null,
       "short_description": null,
       "plot": "Rita (Coon), a woman in midlife haunted by the weight of her past, encounters magnetic young spiritual leader Ricki (James) and leaves her family to follow her to an all-female commune. But when her daughters Ella (Ramsey) and Jo (Young) arrive unexpectedly and become drawn into the group's seductive world, Rita is forced to choose between the family she left behind and the life she believes can save her.",
@@ -75397,17 +75412,17 @@
         "Aaron Taylor-Johnson"
       ],
       "imdb_id": "tt35514120",
-      "imdb_rating": "N/A",
-      "imdb_votes": "N/A",
+      "imdb_rating": "7.6",
+      "imdb_votes": "6,982",
       "rotten_tomatoes": null,
-      "metacritic": null,
+      "metacritic": "66/100",
       "letterboxd_rating": null,
       "letterboxd_rating_count": null,
       "letterboxd_url": null,
-      "awards": "N/A",
-      "language": "Old English, English",
+      "awards": "10 nominations total",
+      "language": "English, Middle English",
       "country": "United Kingdom, United States",
-      "box_office": "N/A",
+      "box_office": "$20,051,890",
       "website": null,
       "movie_url": "https://www.amctheatres.com/movies/werwulf-79305",
       "trailer_url": null,
