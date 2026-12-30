@@ -1,3 +1,22 @@
+## 2026-12-30 03:43 PM CST
+
+**Movies added:**
+- Cloud Girl
+- VISA - Vintara Saradaga
+
+**Showtime changes:**
+- Dada
+  - − AMC Summit 16 @ 2026-12-30T19:10:00 (Standard)
+- Irandu Vaanam
+  - + AMC Summit 16 @ 2026-12-30T19:10:00 (Standard)
+- Mr. Irrelevant
+  - + AMC Patton Creek 15 @ 2027-01-07T21:40:00 (Standard)
+- Pendulum
+  - + AMC Patton Creek 15 @ 2027-01-07T13:00:00 (Standard)
+  - + AMC Patton Creek 15 @ 2027-01-07T16:00:00 (Standard)
+  - + AMC Patton Creek 15 @ 2027-01-07T19:10:00 (Standard)
+  - + AMC Patton Creek 15 @ 2027-01-07T22:00:00 (Standard)
+
 ## 2026-12-30 05:24 AM CST
 
 **Movies removed:**
