@@ -1,3 +1,20 @@
+## 2026-12-30 08:00 PM CST
+
+**Showtime changes:**
+- King
+  - − AMC Summit 16 @ 2026-12-30T22:05:00 (Standard)
+- Focker In-Law
+  - + AMC Summit 16 @ 2026-12-30T19:35:00 (Standard)
+- Irandu Vaanam
+  - + AMC Summit 16 @ 2026-12-30T22:00:00 (Standard)
+  - + AMC Summit 16 @ 2026-12-31T19:15:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-30T19:10:00 (Standard)
+- The Hunger Games: Sunrise on the Reaping
+  - + AMC Summit 16 @ 2026-12-30T22:15:00 (Standard)
+  - − AMC Summit 16 @ 2026-12-30T22:50:00 (Standard)
+- Avengers: Doomsday
+  - − AMC Summit 16 @ 2026-12-31T19:15:00 (RealD 3D)
+
 ## 2026-12-30 03:43 PM CST
 
 **Movies added:**

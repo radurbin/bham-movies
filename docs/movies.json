@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-30T15:43:29.098178-06:00",
+    "generated_at": "2026-12-30T20:00:51.143381-06:00",
     "movie_count": 46,
     "showtime_count": 1798,
     "theaters": {
@@ -85,7 +85,7 @@
           ],
           "poster": "https://image.tmdb.org/t/p/w185/g8rTLIm36lKW47zc8WKijA4XcQG.jpg",
           "url": "https://www.themoviedb.org/movie/1075981",
-          "score": 0.007
+          "score": 0.006
         }
       ],
       "showtimes": [
@@ -4434,7 +4434,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-30/summit/all/149767082",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -4898,7 +4898,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-30/summit/all/149767083",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -6873,49 +6873,6 @@
               "type": "SENIOR",
               "price": 16.63,
               "tax": 1.44
-            }
-          ]
-        },
-        {
-          "source": "AMC",
-          "theater_id": 4101,
-          "theater": "AMC Summit 16",
-          "showtime_id": 146161846,
-          "datetime": "2026-12-31T19:15:00",
-          "datetime_utc": "2027-01-01T01:15:00Z",
-          "auditorium": 10,
-          "screen_width_ft": 28.7,
-          "premium_format": "RealD 3D",
-          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-31/summit/all/146161846",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [
-            "Closed Caption",
-            "Audio Description",
-            "Pay with Disney Rewards Redemption Card",
-            "RealD 3D",
-            "AMC Signature Recliners",
-            "Reserved Seating"
-          ],
-          "ticket_prices": [
-            {
-              "type": "ADULT",
-              "price": 24.63,
-              "tax": 2.24
-            },
-            {
-              "type": "CHILD",
-              "price": 21.33,
-              "tax": 1.94
-            },
-            {
-              "type": "SENIOR",
-              "price": 22.98,
-              "tax": 2.09
             }
           ]
         },
@@ -32379,7 +32336,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-30/summit/all/149767162",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -32419,6 +32376,47 @@
           "screen_width_ft": 20.0,
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-30/summit/all/149767163",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "AMC Signature Recliners",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 18.03,
+              "tax": 1.64
+            },
+            {
+              "type": "CHILD",
+              "price": 14.73,
+              "tax": 1.34
+            },
+            {
+              "type": "SENIOR",
+              "price": 16.38,
+              "tax": 1.49
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4101,
+          "theater": "AMC Summit 16",
+          "showtime_id": 149970242,
+          "datetime": "2026-12-30T19:35:00",
+          "datetime_utc": "2026-12-31T01:35:00Z",
+          "auditorium": 13,
+          "screen_width_ft": 17.8,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-30/summit/all/149970242",
           "sold_out": false,
           "almost_sold_out": false,
           "cancelled": false,
@@ -33841,13 +33839,54 @@
           "source": "AMC",
           "theater_id": 4101,
           "theater": "AMC Summit 16",
-          "showtime_id": 149968175,
-          "datetime": "2026-12-30T19:10:00",
-          "datetime_utc": "2026-12-31T01:10:00Z",
-          "auditorium": 13,
+          "showtime_id": 149970196,
+          "datetime": "2026-12-30T22:00:00",
+          "datetime_utc": "2026-12-31T04:00:00Z",
+          "auditorium": 14,
           "screen_width_ft": 17.8,
           "premium_format": "Standard",
-          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-30/summit/all/149968175",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-30/summit/all/149970196",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [
+            "International Films",
+            "AMC Signature Recliners",
+            "Reserved Seating",
+            "Telugu Spoken with English Subtitles"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 16.38,
+              "tax": 1.49
+            },
+            {
+              "type": "CHILD",
+              "price": 13.08,
+              "tax": 1.19
+            },
+            {
+              "type": "SENIOR",
+              "price": 14.73,
+              "tax": 1.34
+            }
+          ]
+        },
+        {
+          "source": "AMC",
+          "theater_id": 4101,
+          "theater": "AMC Summit 16",
+          "showtime_id": 149970378,
+          "datetime": "2026-12-31T19:15:00",
+          "datetime_utc": "2027-01-01T01:15:00Z",
+          "auditorium": 10,
+          "screen_width_ft": 28.7,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-31/summit/all/149970378",
           "sold_out": false,
           "almost_sold_out": false,
           "cancelled": false,
@@ -35254,7 +35293,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-30/summit/all/149767077",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": true,
@@ -43324,47 +43363,6 @@
               "type": "SENIOR",
               "price": 13.9,
               "tax": 1.21
-            }
-          ]
-        },
-        {
-          "source": "AMC",
-          "theater_id": 4101,
-          "theater": "AMC Summit 16",
-          "showtime_id": 149767132,
-          "datetime": "2026-12-30T22:05:00",
-          "datetime_utc": "2026-12-31T04:05:00Z",
-          "auditorium": 14,
-          "screen_width_ft": 17.8,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-30/summit/all/149767132",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [
-            "Hindi Spoken with English Subtitles",
-            "International Films",
-            "AMC Signature Recliners",
-            "Reserved Seating"
-          ],
-          "ticket_prices": [
-            {
-              "type": "ADULT",
-              "price": 16.38,
-              "tax": 1.49
-            },
-            {
-              "type": "CHILD",
-              "price": 13.08,
-              "tax": 1.19
-            },
-            {
-              "type": "SENIOR",
-              "price": 14.73,
-              "tax": 1.34
             }
           ]
         },
@@ -63739,7 +63737,7 @@
           "premium_format": "Standard",
           "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-30/summit/all/149766950",
           "sold_out": false,
-          "almost_sold_out": false,
+          "almost_sold_out": true,
           "cancelled": false,
           "has_trailers": false,
           "discount_matinee": false,
@@ -63933,6 +63931,47 @@
         },
         {
           "source": "AMC",
+          "theater_id": 4101,
+          "theater": "AMC Summit 16",
+          "showtime_id": 149767122,
+          "datetime": "2026-12-30T22:15:00",
+          "datetime_utc": "2026-12-31T04:15:00Z",
+          "auditorium": 13,
+          "screen_width_ft": 17.8,
+          "premium_format": "Standard",
+          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-30/summit/all/149767122",
+          "sold_out": false,
+          "almost_sold_out": false,
+          "cancelled": false,
+          "has_trailers": false,
+          "discount_matinee": false,
+          "discount_message": null,
+          "attributes": [
+            "Closed Caption",
+            "Audio Description",
+            "AMC Signature Recliners",
+            "Reserved Seating"
+          ],
+          "ticket_prices": [
+            {
+              "type": "ADULT",
+              "price": 18.03,
+              "tax": 1.64
+            },
+            {
+              "type": "CHILD",
+              "price": 14.73,
+              "tax": 1.34
+            },
+            {
+              "type": "SENIOR",
+              "price": 16.38,
+              "tax": 1.49
+            }
+          ]
+        },
+        {
+          "source": "AMC",
           "theater_id": 4103,
           "theater": "AMC Patton Creek 15",
           "showtime_id": 149763829,
@@ -63968,47 +64007,6 @@
               "type": "SENIOR",
               "price": 15.54,
               "tax": 1.35
-            }
-          ]
-        },
-        {
-          "source": "AMC",
-          "theater_id": 4101,
-          "theater": "AMC Summit 16",
-          "showtime_id": 149767122,
-          "datetime": "2026-12-30T22:50:00",
-          "datetime_utc": "2026-12-31T04:50:00Z",
-          "auditorium": 13,
-          "screen_width_ft": 17.8,
-          "premium_format": "Standard",
-          "purchase_url": "https://www.amctheatres.com/showtimes/all/2026-12-30/summit/all/149767122",
-          "sold_out": false,
-          "almost_sold_out": false,
-          "cancelled": false,
-          "has_trailers": false,
-          "discount_matinee": false,
-          "discount_message": null,
-          "attributes": [
-            "Closed Caption",
-            "Audio Description",
-            "AMC Signature Recliners",
-            "Reserved Seating"
-          ],
-          "ticket_prices": [
-            {
-              "type": "ADULT",
-              "price": 18.03,
-              "tax": 1.64
-            },
-            {
-              "type": "CHILD",
-              "price": 14.73,
-              "tax": 1.34
-            },
-            {
-              "type": "SENIOR",
-              "price": 16.38,
-              "tax": 1.49
             }
           ]
         },
@@ -75875,7 +75873,7 @@
       "plot": "A platoon of ants set out to save their community in the midst of a severe drought, but the hilariously inept Arnie and Barney – who are not cut out for heroics – decide to tackle the problem themselves. Their bumbling efforts lead them to uncover a shady water racket and team up with a secretive superhero mosquito. In a series of comical mishaps, they inadvertently save the meadow and become the most unlikely heroes of all.",
       "poster": "https://image.tmdb.org/t/p/w342/5PmDs2QlPas0xGgxxZM793y0XIP.jpg",
       "url": "https://www.themoviedb.org/movie/1365598",
-      "popularity": 5.5
+      "popularity": 6.1
     },
     {
       "tmdb_id": 1630464,
@@ -75889,7 +75887,7 @@
       "plot": "Across a single day in Lagos, Clarissa prepares to host a high society party at her home, as her complicated past begins to consume her, in the form of now-distant friends and loves from her youth. Simultaneously, Septimus, a young soldier, is haunted by his own memories of the horrors he has witnessed and endured. As perspectives traverse past and present, across the bourgeois and those too easily forgotten by society, a delicate portrait of contemporary Nigeria emerges.",
       "poster": "https://image.tmdb.org/t/p/w342/nQefxlLdKtbyG5BG4buMB4khvhL.jpg",
       "url": "https://www.themoviedb.org/movie/1630464",
-      "popularity": 5.1
+      "popularity": 6.0
     },
     {
       "tmdb_id": 1442761,
@@ -75922,21 +75920,6 @@
       "poster": "https://image.tmdb.org/t/p/w342/iJtcWNvcTPgfzJP1k0U7fbQ1HDZ.jpg",
       "url": "https://www.themoviedb.org/movie/920167",
       "popularity": 4.9
-    },
-    {
-      "tmdb_id": 1425472,
-      "imdb_id": "tt35606013",
-      "title": "The Rescue",
-      "release_date": "2027-01-29",
-      "runtime": 108,
-      "genres": [
-        "Western",
-        "Thriller"
-      ],
-      "plot": "A former rodeo cowboy takes matters into his own hands when his daughter is kidnapped for ransom. With her devoted dog by his side, he sets out to bring her home and will stop at nothing to find her.",
-      "poster": "https://image.tmdb.org/t/p/w342/nb7NUk2fOqeA8FLlRqG2LqKezPW.jpg",
-      "url": "https://www.themoviedb.org/movie/1425472",
-      "popularity": 4.1
     },
     {
       "tmdb_id": 1384758,
@@ -75985,7 +75968,7 @@
       "plot": "A country western star named Aubrey must return to college to earn his long-abandoned degree after a false rumor that he cheated on his girlfriend throws his career into free fall.",
       "poster": "https://image.tmdb.org/t/p/w342/dHMQSBUsIh3epsx9MbFzG6RfsGK.jpg",
       "url": "https://www.themoviedb.org/movie/1466228",
-      "popularity": 6.0
+      "popularity": 7.0
     },
     {
       "tmdb_id": 1340208,
@@ -76034,21 +76017,6 @@
       "popularity": 7.6
     },
     {
-      "tmdb_id": 1290000,
-      "imdb_id": "tt32359344",
-      "title": "Wife & Dog",
-      "release_date": "2027-02-12",
-      "runtime": null,
-      "genres": [
-        "Drama",
-        "Thriller"
-      ],
-      "plot": "Behind every great fortune lies a family willing to do anything to keep it. WIFE & DOG plunges into the seductive and treacherous world of the Fairbank family and their inner circle, where privilege is intoxicating, greed knows no bounds and succession is a blood sport. Beneath the veneer of refinement and extravagant wealth, ruthless ambition ignites an explosive battle for power, unleashing a deliciously twisted web of betrayal, violence and murder.",
-      "poster": "https://image.tmdb.org/t/p/w342/aRgu6xEsq3T7LcX0t0NzV6O5eYZ.jpg",
-      "url": "https://www.themoviedb.org/movie/1290000",
-      "popularity": 4.2
-    },
-    {
       "tmdb_id": 1480503,
       "imdb_id": "tt31339071",
       "title": "CoComelon: The Movie",
@@ -76064,7 +76032,7 @@
       "plot": "JJ embarks on the biggest adventure of his life: Kindergarten. But when, on his first day at school, JJ discovers that his beloved stuffed bear Boba has gone missing, JJ and his friends Cody, CeCe and Nina will begin a quest that will transport them into a magical land ruled by Princess Harmony, who has created a world with one rule: No singing.",
       "poster": "https://image.tmdb.org/t/p/w342/hLkIFdfDq0LuHDfRUzSU2DRiPW4.jpg",
       "url": "https://www.themoviedb.org/movie/1480503",
-      "popularity": 5.1
+      "popularity": 5.4
     },
     {
       "tmdb_id": 1517333,
@@ -76080,7 +76048,7 @@
       "plot": "Lizzy Lee, a young Korean-American woman, has spent her life following the path her family chose for her, but when she earns a spot in a globally televised competition to form the next K-pop girl group, she travels to Seoul, South Korea, to pursue the dream she must still keep hidden.",
       "poster": "https://image.tmdb.org/t/p/w342/9MED2GFhwsMJvYKEc9Wt7aB0S2a.jpg",
       "url": "https://www.themoviedb.org/movie/1517333",
-      "popularity": 5.0
+      "popularity": 4.9
     },
     {
       "tmdb_id": 1497464,
@@ -76112,22 +76080,6 @@
       "poster": "https://image.tmdb.org/t/p/w342/lLoL2xtH0STFTIBvmN0PGaQILyg.jpg",
       "url": "https://www.themoviedb.org/movie/1268053",
       "popularity": 6.4
-    },
-    {
-      "tmdb_id": 615121,
-      "imdb_id": "tt5500064",
-      "title": "The Thomas Crown Affair",
-      "release_date": "2027-03-05",
-      "runtime": 130,
-      "genres": [
-        "Crime",
-        "Romance",
-        "Thriller"
-      ],
-      "plot": "A debonair, adventuresome man believes he has pulled off the perfect multi-million dollar heist, only to match wits with an insurance investigator who will do anything to get her man.",
-      "poster": "https://image.tmdb.org/t/p/w342/sT1TQeAy1PdRfPIb6rrM2DB7DB.jpg",
-      "url": "https://www.themoviedb.org/movie/615121",
-      "popularity": 4.1
     },
     {
       "tmdb_id": 1297467,
@@ -76173,7 +76125,7 @@
       "plot": "Two sisters are forced to embark on separate courageous, dangerous paths in a fight for survival and freedom during World War II.",
       "poster": "https://image.tmdb.org/t/p/w342/b6CN8AAjev9ud7z9DXCKk0ipAsm.jpg",
       "url": "https://www.themoviedb.org/movie/458896",
-      "popularity": 5.3
+      "popularity": 6.2
     },
     {
       "tmdb_id": 1175842,
@@ -76189,7 +76141,7 @@
       "plot": "Momo is a young orphan girl who lives in the ruins of an old Roman amphitheater and becomes friends with everybody in the neighborhood. But when a powerful international corporation starts stealing everybody’s time, nobody has any time left for her, let alone their friends or families. Momo, together with Master Hora, the custodian of time, are the only ones who can go up against the time thieves before all is lost forever.",
       "poster": "https://image.tmdb.org/t/p/w342/4RK77mDqTa5TOxVaVRNecfjhkAr.jpg",
       "url": "https://www.themoviedb.org/movie/1175842",
-      "popularity": 4.4
+      "popularity": 4.5
     },
     {
       "tmdb_id": 1288438,
@@ -76222,21 +76174,6 @@
       "plot": "Someone target's Jinshi's life again and Maomao vanishes. The malice lurking in the inner palace since the prior emperor's reign finally comes to light.",
       "poster": "https://image.tmdb.org/t/p/w342/6Jr3275VxTe9nRQ6lsJOIonHEEN.jpg",
       "url": "https://www.themoviedb.org/movie/1875670",
-      "popularity": 4.4
-    },
-    {
-      "tmdb_id": 1266643,
-      "imdb_id": "tt18795088",
-      "title": "Day Drinker",
-      "release_date": "2027-03-26",
-      "runtime": null,
-      "genres": [
-        "Action",
-        "Thriller"
-      ],
-      "plot": "A private-yacht bartender encounters a mysterious, onboard guest. They soon find themselves entangled with a criminal figure and connected in ways no one saw coming.",
-      "poster": "https://image.tmdb.org/t/p/w342/avqXV3ZlyF5G0YaWjDWqipIyPVI.jpg",
-      "url": "https://www.themoviedb.org/movie/1266643",
       "popularity": 4.3
     }
   ]
